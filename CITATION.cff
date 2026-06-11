@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use or adapt this framework, please cite it using the metadata below."
+title: "Enterprise AI/ML Engineering Framework"
+version: "2.1"
+type: software
+authors:
+  - family-names: "Sudusinghe"
+    given-names: "Chathuranga"
+date-released: 2026-01-01
+license: CC-BY-4.0
+preferred-citation:
+  type: generic
+  title: "Enterprise AI/ML Engineering Framework"
+  version: "2.1"
+  authors:
+    - family-names: "Sudusinghe"
+      given-names: "Chathuranga"
+  year: 2026
