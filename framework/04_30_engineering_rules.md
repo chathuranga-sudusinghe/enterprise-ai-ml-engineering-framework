@@ -282,6 +282,7 @@ Provide enough current documentation for reviewers, users, operators, and mainta
 * Problem, data, design, evaluation, limitations, and decision records
 * Setup, usage, configuration, and troubleshooting instructions
 * Ownership, change history, and links to maintained artifacts
+* AI-assisted development disclosure when AI tools materially support planning, coding, documentation, review, design, or decision support
 
 **Gate question:**
 Go/No-Go: Can the intended audience understand, reproduce, and responsibly use the delivered system?
@@ -410,6 +411,7 @@ Protect systems and data while meeting applicable organizational, contractual, a
 * Threat, privacy, sensitive-data, and access-control reviews
 * Secret management, least privilege, logging, retention, and deletion controls
 * Required governance approvals and documented residual risks
+* Review of AI-tool usage risks, including secrets, private data, sensitive data, proprietary content, confidential information, and human approval of generated outputs
 
 **Gate question:**
 Go/No-Go: Have material security, privacy, and governance risks been addressed or explicitly accepted?
