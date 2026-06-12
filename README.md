@@ -1,55 +1,99 @@
-# Enterprise AI/ML Engineering Framework v2.1
+# Enterprise AI/ML Engineering Framework v2.1.0
 
 **A practical AI/ML engineering playbook for real-data-first, baseline-driven, production-aware AI/ML projects.**
 
 ## What this framework is
 
-The Enterprise AI/ML Engineering Framework is a practical structure for serious AI/ML projects, from problem definition and data readiness through evaluation, delivery, deployment, monitoring, and maintenance. It encourages teams to use real or representative data, establish credible baselines, record evidence, and make production decisions deliberately.
+The Enterprise AI/ML Engineering Framework is an open-source guide created by Chathuranga Sudusinghe for structuring serious AI/ML projects from problem definition through maintenance.
+
+It is designed for practitioners who need more than a model or notebook. The framework connects business or research goals, real-data inspection, credible baselines, advanced AI decisions, evaluation, documentation, delivery, production operation, and maintenance in one practical workflow.
+
+Its purpose is to help teams and individual engineers make project decisions explicit, retain reviewable evidence, and consider production concerns early. It supports engineering judgment; it does not guarantee project or production success.
 
 ## What this framework is not
 
 This framework is not an official industry standard, legal advice, compliance certification, or a replacement for organization-specific governance, security, privacy, risk, or regulatory review. It does not guarantee that a project is production-ready. Teams remain responsible for adapting the guidance to their context.
 
-## Core lifecycle
+## What this framework provides
+
+- An **8-stage AI/ML engineering lifecycle**
+- A **20-step practical execution roadmap**
+- **30 engineering rules**, each with a purpose, expected evidence, and a Go/No-Go gate question
+- A real-data-first workflow that examines source data before model development
+- Baseline-driven development that requires a fair reference before advanced AI
+- A production-aware approach to delivery, deployment, monitoring, rollback, and recovery
+- Guidance for documentation, governance, security, privacy, cost, reliability, and maintenance
+- Fillable templates, stage completion gates, metric examples, role guidance, and case study structure
+
+## Who should use this
+
+This framework may be useful for:
+
+- AI/ML engineers building end-to-end systems
+- Data scientists developing production-oriented projects
+- Software engineers moving into AI/ML engineering
+- Students building serious, evidence-based portfolio projects
+- Teams that want a practical AI/ML delivery and review checklist
+- Recruiters or hiring managers reviewing the engineering depth of a project
+- Open-source contributors improving practical AI/ML guidance
+
+## Framework lifecycle
 
 Problem → Data → Baseline → Advanced AI → Evaluation → Delivery → Production → Maintenance
 
-| Stage       | Purpose                                                                                                         |
-| ----------- | --------------------------------------------------------------------------------------------------------------- |
-| Problem     | Understand the business or research problem, success metrics, risks, and constraints.                           |
-| Data        | Confirm data requirements, access, source preservation, schema inspection, cleaning, validation, and splitting. |
-| Baseline    | Build and evaluate a fair reference method before advanced AI.                                                  |
-| Advanced AI | Justify and develop advanced AI/ML methods only when they add measurable value.                                 |
-| Evaluation  | Test, validate, compare against the baseline, analyze errors, and iterate.                                      |
-| Delivery    | Package, document, review, and prepare the system for release.                                                  |
-| Production  | Deploy or operate the system in a real-world or production-ready environment.                                   |
-| Maintenance | Monitor, retrain, recover, rollback, and continuously improve.                                                  |
+| Stage | Practical focus |
+|---|---|
+| Problem | Define the problem, users, success metrics, risks, scope, and constraints. |
+| Data | Confirm requirements, preserve sources, inspect schemas, clean, validate, and split real data. |
+| Baseline | Select, implement, and evaluate a fair reference method. |
+| Advanced AI | Add advanced AI/ML methods only when they address a measured baseline gap. |
+| Evaluation | Test the integrated system, compare fairly, analyze errors, and iterate. |
+| Delivery | Package, document, review, and prepare the project for release. |
+| Production | Deploy or operate the system in a real-world or production-ready environment. |
+| Maintenance | Monitor, collect feedback, retrain, recover, rollback, and improve. |
 
-## What v2.1 adds
-
-- Evidence expectations and stage completion gates.
-- Fillable templates for planning, evaluation, delivery, and maintenance.
-- Example metrics and thresholds that teams can adapt.
-- Role responsibilities and project sizing guidance.
-- A consistent format for practical case studies.
-
-## Repository structure
-
-- `framework/`: lifecycle guidance, engineering rules, gates, checklists, and supporting guides.
-- `templates/`: fillable project planning, evaluation, delivery, deployment, and maintenance artifacts.
-- `case_studies/`: examples and placeholders showing how the framework can be applied.
-- `docs/images/`: diagrams and other documentation images.
+Detailed guidance is available in the [framework directory](framework/).
 
 ## How to use this framework
 
-1. Choose a project size using the project size guide.
-2. Start with the problem definition and success metrics templates.
-3. Follow the eight lifecycle stages and twenty-step execution roadmap, tailoring depth to project risk and scope.
-4. Use the thirty engineering rules as quality gates and retain relevant evidence.
-5. Record exceptions, assumptions, and unresolved risks.
-6. Revisit evaluation and readiness decisions as data, models, or operating conditions change.
+1. **Start with the problem.** Define the user, decision, intended outcome, success measures, risks, and constraints.
+2. **Inspect real data before coding.** Confirm access and permissions, preserve source data, understand the schema, and identify quality or leakage risks.
+3. **Build a simple baseline first.** Select a credible reference method and make its implementation and results reproducible.
+4. **Evaluate fairly.** Use consistent datasets, splits, metrics, thresholds, and operating conditions.
+5. **Add advanced models only when justified.** Require evidence that added complexity addresses a meaningful baseline gap.
+6. **Document evidence and decisions.** Use the engineering rules, completion gates, and templates to record results, exceptions, risks, and approvals.
+7. **Prepare for delivery and production.** Review packaging, security, integration, observability, cost, reliability, rollback, and recovery.
+8. **Maintain the system deliberately.** Monitor outcomes and failures, collect feedback, reassess risks, and define retraining or retirement criteria.
 
-The framework should support engineering judgment, not replace it.
+Start with the [framework overview](framework/01_framework_overview.md), then use the [20-step roadmap](framework/03_20_main_steps.md), [30 engineering rules](framework/04_30_engineering_rules.md), and relevant [templates](templates/).
+
+## Applied case study
+
+This framework is being applied to a real AI/ML engineering project:
+
+- [Enterprise Multimodal E-Commerce Recommender](https://github.com/chathuranga-sudusinghe/enterprise-multimodal-ecommerce-recommender) — an applied case study showing how the framework can guide a real-data-first, baseline-driven, production-aware AI/ML project from project setup through dataset inspection, baseline design, evaluation, documentation, and iterative improvement.
+
+See [case_studies/](case_studies/) for framework-based case study documentation.
+
+## Repository structure
+
+| Path | Purpose |
+|---|---|
+| [framework/](framework/) | Core lifecycle, execution roadmap, engineering rules, gates, evidence checklists, metrics, roles, and project sizing guidance |
+| [templates/](templates/) | Fillable artifacts for problem definition, data readiness, baselines, evaluation, delivery, deployment, monitoring, recovery, and AI-assisted development disclosure |
+| [case_studies/](case_studies/) | Applied examples showing how the framework is used in real AI/ML engineering projects, including the Enterprise Multimodal E-Commerce Recommender case study |
+| [README.md](README.md) | Repository landing page and quick-start orientation |
+| [AI_USAGE.md](AI_USAGE.md) | AI-assisted development disclosure and human responsibility statement |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | Contribution workflow, principles, review checklist, and licensing expectations |
+| [SECURITY.md](SECURITY.md) | Responsible reporting guidance for security and privacy concerns |
+| [CHANGELOG.md](CHANGELOG.md) | Notable framework and repository changes by release |
+| [VERSIONING.md](VERSIONING.md) | Framework release and breaking-change guidance |
+
+## Release
+
+**Current release:** v2.1.0
+
+See [CHANGELOG.md](CHANGELOG.md) for release changes and [VERSIONING.md](VERSIONING.md) for the framework's versioning approach. Version numbers describe framework releases, not a software API.
 
 ## AI-assisted development disclosure
 
@@ -59,7 +103,10 @@ All AI-assisted outputs were reviewed by the human maintainer before being commi
 
 ## Licensing
 
-Code, scripts, and automation files are licensed under the MIT License in `LICENSE-CODE-MIT`. Documentation, framework text, templates, checklists, diagrams, and case studies are licensed under CC BY 4.0 as described in `LICENSE-DOCS-CC-BY-4.0` and `NOTICE`.
+- **Code, scripts, and automation files:** MIT License. See [LICENSE-CODE-MIT](LICENSE-CODE-MIT).
+- **Documentation, framework text, templates, checklists, diagrams, and case studies:** Creative Commons Attribution 4.0 International (CC BY 4.0). See [LICENSE-DOCS-CC-BY-4.0](LICENSE-DOCS-CC-BY-4.0).
+
+See [NOTICE](NOTICE) for the repository's licensing and attribution summary.
 
 ## Attribution
 
@@ -67,7 +114,7 @@ When adapting or reusing the documentation, use the following attribution and in
 
 > Based on the Enterprise AI/ML Engineering Framework by Chathuranga Sudusinghe.
 
-See `CITATION.cff` for citation metadata.
+See [CITATION.cff](CITATION.cff) for citation metadata.
 
 ## Disclaimer
 
