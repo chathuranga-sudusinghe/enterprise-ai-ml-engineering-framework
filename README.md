@@ -12,23 +12,25 @@ This framework is not an official industry standard, legal advice, compliance ce
 
 ## Core lifecycle
 
-1. Define the problem and scope.
-2. Define success, risks, and constraints.
-3. Establish data readiness.
-4. Build and evaluate a baseline.
-5. Justify and develop advanced solutions where useful.
-6. Evaluate the complete system.
-7. Prepare delivery and deployment.
-8. Monitor, maintain, and improve.
+Problem → Data → Baseline → Advanced AI → Evaluation → Delivery → Production → Maintenance
+
+| Stage       | Purpose                                                                                                         |
+| ----------- | --------------------------------------------------------------------------------------------------------------- |
+| Problem     | Understand the business or research problem, success metrics, risks, and constraints.                           |
+| Data        | Confirm data requirements, access, source preservation, schema inspection, cleaning, validation, and splitting. |
+| Baseline    | Build and evaluate a fair reference method before advanced AI.                                                  |
+| Advanced AI | Justify and develop advanced AI/ML methods only when they add measurable value.                                 |
+| Evaluation  | Test, validate, compare against the baseline, analyze errors, and iterate.                                      |
+| Delivery    | Package, document, review, and prepare the system for release.                                                  |
+| Production  | Deploy or operate the system in a real-world or production-ready environment.                                   |
+| Maintenance | Monitor, retrain, recover, rollback, and continuously improve.                                                  |
 
 ## What v2.1 adds
 
-- An eight-stage lifecycle and a twenty-step project roadmap.
-- Thirty concise engineering rules.
-- Stage completion gates and evidence checklists.
+- Evidence expectations and stage completion gates.
+- Fillable templates for planning, evaluation, delivery, and maintenance.
 - Example metrics and thresholds that teams can adapt.
 - Role responsibilities and project sizing guidance.
-- Fillable templates for project evidence and decisions.
 - A consistent format for practical case studies.
 
 ## Repository structure
@@ -42,12 +44,18 @@ This framework is not an official industry standard, legal advice, compliance ce
 
 1. Choose a project size using the project size guide.
 2. Start with the problem definition and success metrics templates.
-3. Follow the lifecycle stages in order, tailoring the depth to project risk and scope.
-4. Produce evidence for relevant engineering rules and stage gates.
+3. Follow the eight lifecycle stages and twenty-step execution roadmap, tailoring depth to project risk and scope.
+4. Use the thirty engineering rules as quality gates and retain relevant evidence.
 5. Record exceptions, assumptions, and unresolved risks.
 6. Revisit evaluation and readiness decisions as data, models, or operating conditions change.
 
 The framework should support engineering judgment, not replace it.
+
+## AI-assisted development disclosure
+
+This framework was developed through a human-led, AI-assisted workflow. ChatGPT, OpenAI Codex, DeepSeek, and GitHub Copilot supported selected planning, drafting, coding-assistance, review, and refinement activities. Visual Studio Code, Ubuntu terminal / WSL2, Git, and GitHub supported local development and repository management.
+
+All AI-assisted outputs were reviewed by the human maintainer before being committed or published. See [AI_USAGE.md](AI_USAGE.md) for the full disclosure.
 
 ## Licensing
 
