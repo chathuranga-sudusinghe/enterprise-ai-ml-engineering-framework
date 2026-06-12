@@ -8,6 +8,10 @@
 
 This framework helps teams structure serious AI/ML projects from problem definition to maintenance. It favors real or representative data, measurable baselines, explicit evidence, and production-aware decisions.
 
+## Core lifecycle
+
+Problem → Data → Baseline → Advanced AI → Evaluation → Delivery → Production → Maintenance
+
 ## Operating principles
 
 - Start with a decision-relevant problem, not a preferred model.
@@ -19,8 +23,14 @@ This framework helps teams structure serious AI/ML projects from problem definit
 
 ## Framework components
 
-The framework includes an eight-stage lifecycle, twenty-step roadmap, thirty engineering rules, completion gates, evidence checklists, example metrics, role guidance, project sizing, templates, and a case study format.
+The framework uses three connected layers:
+
+- **Eight-stage lifecycle:** short stage names that provide a shared project structure.
+- **Twenty main steps:** an execution roadmap from problem understanding through continuous improvement.
+- **Thirty engineering rules:** practical quality gates with expected evidence and Go/No-Go questions.
+
+Version 2.1 adds supporting evidence guidance, templates, metric examples, role responsibilities, stage completion gates, and case studies.
 
 ## Intended use
 
-Teams may adopt the full framework or select relevant artifacts. Completion means that required evidence has been reviewed for the project context; it does not provide certification or guarantee production readiness.
+Teams may adopt the full framework or tailor relevant artifacts to project size and risk. Completion means that expected evidence has been reviewed for the project context; it does not provide certification, replace organizational review, or guarantee production readiness.
