@@ -4,15 +4,17 @@
 
 # Eight-Stage Lifecycle
 
-| Stage | Objective | Typical evidence |
-|---|---|---|
-| 1. Problem and scope | Define the user, decision, value, boundaries, and non-goals. | Problem definition, stakeholders, assumptions |
-| 2. Success and risk | Define measurable outcomes, constraints, harms, and ownership. | Metric plan, risk register, acceptance criteria |
-| 3. Data readiness | Establish lawful, representative, reliable, and reproducible data access. | Source manifest, validation results, lineage |
-| 4. Baseline | Build the simplest credible reference solution. | Baseline design, reproducible results, error analysis |
-| 5. Advanced solution | Add complexity only when evidence supports it. | Justification, experiments, trade-off record |
-| 6. System evaluation | Evaluate model and end-to-end system behavior. | Evaluation report, robustness and failure tests |
-| 7. Delivery and deployment | Prepare integration, release, security, recovery, and operations. | Readiness reviews, runbooks, rollback plan |
-| 8. Monitoring and maintenance | Detect change, respond safely, and improve deliberately. | Monitoring plan, alerts, review schedule, incident records |
+Problem → Data → Baseline → Advanced AI → Evaluation → Delivery → Production → Maintenance
 
-Each stage ends with a context-specific completion gate. Teams may revisit earlier stages when evidence changes.
+| Stage | Purpose | Typical evidence |
+|---|---|---|
+| Problem | Understand the business or research problem, success metrics, risks, constraints, scope, and ownership. | Problem definition, success measures, risk record, scope decision |
+| Data | Confirm requirements, access, source preservation, schema, quality, preparation, validation, and splitting. | Source manifest, preserved raw source, schema profile, validation results, split record |
+| Baseline | Select, implement, and evaluate a fair reference method before advanced AI. | Baseline design, reproducible implementation, benchmark report |
+| Advanced AI | Justify and develop advanced AI/ML methods only where they add measurable value. | Justification, advanced data preparation, experiment and model artifacts |
+| Evaluation | Test the integrated system, compare it with the baseline, analyze errors, and iterate. | Test results, comparison report, slice analysis, validation decision |
+| Delivery | Package, document, review, and prepare the system for release. | Documentation, release package, readiness checklist, approval record |
+| Production | Deploy or operate the system in a real-world or production-ready environment. | Architecture, deployment record, operational checks, runbooks |
+| Maintenance | Monitor, collect feedback, retrain, recover, rollback, and continuously improve. | Dashboards, alerts, feedback records, retraining evidence, recovery tests |
+
+Each stage should end with a context-specific completion decision supported by evidence. Teams may return to earlier stages when requirements, data, results, or operating conditions change.

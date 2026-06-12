@@ -8,6 +8,10 @@
 
 Provide a repeatable path for designing, evaluating, delivering, and maintaining useful AI/ML systems.
 
+## Core lifecycle
+
+Problem → Data → Baseline → Advanced AI → Evaluation → Delivery → Production → Maintenance
+
 ## Foundation
 
 The framework is:
@@ -20,8 +24,13 @@ The framework is:
 
 ## How components fit together
 
-The lifecycle defines project stages. The roadmap turns stages into actions. Engineering rules set expected behaviors. Gates and checklists identify required evidence. Templates make that evidence consistent and reviewable.
+- The **eight-stage lifecycle** provides short, stable stage names.
+- The **twenty main steps** provide the execution roadmap within those stages.
+- The **thirty engineering rules** act as quality gates for project review.
+- Version 2.1 supporting materials cover evidence, templates, metrics, roles, stage gates, and case studies.
+
+Together, these components connect project activity to practical evidence and review decisions without treating the framework as an official standard or certification scheme.
 
 ## Tailoring
 
-Use the project size guide to select an appropriate depth. Document any omitted controls, the reason, the owner, and the resulting risk.
+Use the project size guide to select an appropriate depth. A mini project may produce lighter evidence than a flagship project, but both should preserve the lifecycle sequence and applicable quality gates. Document omitted controls, the reason, the owner, and the resulting risk.
