@@ -51,6 +51,12 @@ Problem → Data → Baseline → Advanced AI → Evaluation → Delivery → Pr
 
 The framework should support engineering judgment, not replace it.
 
+## AI-assisted development disclosure
+
+This framework was developed through a human-led, AI-assisted workflow. ChatGPT, OpenAI Codex, DeepSeek, and GitHub Copilot supported selected planning, drafting, coding-assistance, review, and refinement activities. Visual Studio Code, Ubuntu terminal / WSL2, Git, and GitHub supported local development and repository management.
+
+All AI-assisted outputs were reviewed by the human maintainer before being committed or published. See [AI_USAGE.md](AI_USAGE.md) for the full disclosure.
+
 ## Licensing
 
 Code, scripts, and automation files are licensed under the MIT License in `LICENSE-CODE-MIT`. Documentation, framework text, templates, checklists, diagrams, and case studies are licensed under CC BY 4.0 as described in `LICENSE-DOCS-CC-BY-4.0` and `NOTICE`.

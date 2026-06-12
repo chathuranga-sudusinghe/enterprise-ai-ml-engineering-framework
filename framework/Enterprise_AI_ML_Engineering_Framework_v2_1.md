@@ -20,6 +20,7 @@ Problem → Data → Baseline → Advanced AI → Evaluation → Delivery → Pr
 - Scale process depth to project impact, uncertainty, and risk.
 - Record assumptions, decisions, evidence, owners, and unresolved risks.
 - Keep human review and fallback behavior where consequences require them.
+- Disclose material AI assistance as part of modern documentation, governance, transparency, and responsible engineering practice, including the tools used, human review performed, and remaining risks.
 
 ## Framework components
 
