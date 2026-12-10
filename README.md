@@ -1,10 +1,10 @@
-# Enterprise AI/ML Engineering Framework v2.1.0
+# AI/ML Engineering Framework
 
 **A practical AI/ML engineering playbook for real-data-first, baseline-driven, production-aware AI/ML projects.**
 
 ## What this framework is
 
-The Enterprise AI/ML Engineering Framework is an open-source guide created by Chathuranga Sudusinghe for structuring serious AI/ML projects from problem definition through maintenance.
+The AI/ML Engineering Framework is a public engineering guide created by Chathuranga Sudusinghe for structuring AI/ML projects from problem definition through maintenance.
 
 It is designed for practitioners who need more than a model or notebook. The framework connects business or research goals, real-data inspection, credible baselines, advanced AI decisions, evaluation, documentation, delivery, production operation, and maintenance in one practical workflow.
 
@@ -83,7 +83,8 @@ See [case_studies/](case_studies/) for framework-based case study documentation.
 | [templates/](templates/) | Fillable artifacts for problem definition, data readiness, baselines, evaluation, delivery, deployment, monitoring, recovery, and AI-assisted development disclosure |
 | [case_studies/](case_studies/) | Applied examples showing how the framework is used in real AI/ML engineering projects, including the Enterprise Multimodal E-Commerce Recommender case study |
 | [README.md](README.md) | Repository landing page and quick-start orientation |
-| [AI_USAGE.md](AI_USAGE.md) | AI-assisted development disclosure and human responsibility statement |
+| [AGENTS.md](AGENTS.md) | Candidate project operating instructions |
+| [docs/adoption.md](docs/adoption.md) | Governance baselines, approvals, and verification status |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Contribution workflow, principles, review checklist, and licensing expectations |
 | [SECURITY.md](SECURITY.md) | Responsible reporting guidance for security and privacy concerns |
 | [CHANGELOG.md](CHANGELOG.md) | Notable framework and repository changes by release |
@@ -91,15 +92,25 @@ See [case_studies/](case_studies/) for framework-based case study documentation.
 
 ## Release
 
-**Current release:** v2.1.0
+**Current stable release:** [v2.1.0](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/releases/tag/v2.1.0). Issue [#10](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/issues/10) targets `v3.0.0` for development. Release approval remains pending.
 
 See [CHANGELOG.md](CHANGELOG.md) for release changes and [VERSIONING.md](VERSIONING.md) for the framework's versioning approach. Version numbers describe framework releases, not a software API.
 
-## AI-assisted development disclosure
+## Engineering and governance
 
-This framework was developed through a human-led, AI-assisted workflow. ChatGPT, OpenAI Codex, DeepSeek, and GitHub Copilot supported selected planning, drafting, coding-assistance, review, and refinement activities. Visual Studio Code, Ubuntu terminal / WSL2, Git, and GitHub supported local development and repository management.
+| Framework | Baseline and status |
+| --- | --- |
+| [Centralized repository governance](https://github.com/chathuranga-sudusinghe/.github/blob/41ac62fe7359991391c0762fc62d3fc160713f85/GOVERNANCE.md) | `v1.2.0` at `41ac62fe7359991391c0762fc62d3fc160713f85`, published reference. Review policy activation remains pending in the inspected record. |
+| [AI Agent Governance Framework](https://github.com/chathuranga-sudusinghe/ai-agent-governance-framework/tree/ff14ec65e23bdb44577a995c3c21a4aef453d753) | `v3.0.1` at `ff14ec65e23bdb44577a995c3c21a4aef453d753`, project adoption candidate. Verification and acceptance remain pending. |
+| [AI/ML Engineering Framework](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/releases/tag/v2.1.0) | `v2.1.0` at `7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0` is the current release. The v3.0.0 design is under development. |
 
-All AI-assisted outputs were reviewed by the human maintainer before being committed or published. See [AI_USAGE.md](AI_USAGE.md) for the full disclosure.
+See the [adoption record](docs/adoption.md) for the Issue #10 bootstrap, branch strategy and review requirements, and the [reference register](docs/references.md) for source verification and its limits.
+
+### AI-assisted development disclosure
+
+The framework is developed through human-led engineering with AI assistance. Human review and approval govern acceptance, and accountability stays with the person accepting the work. The project documents material AI assistance and how it was verified, including factual tool names when they clarify the evidence or meet a disclosure requirement.
+
+The [v2.1.0 disclosure](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/AI_USAGE.md) records historical AI assistance, human review and accountability. The [candidate AI-use declaration](AGENTS.md) documents current operating instructions and points to the project adoption record.
 
 ## Licensing
 
@@ -110,7 +121,7 @@ See [NOTICE](NOTICE) for the repository's licensing and attribution summary.
 
 ## Attribution
 
-When adapting or reusing the documentation, use the following attribution and indicate material changes:
+When adapting or reusing the documentation, use the following attribution from the v2.1.0 notice and indicate material changes:
 
 > Based on the Enterprise AI/ML Engineering Framework by Chathuranga Sudusinghe.
 

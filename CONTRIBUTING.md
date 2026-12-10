@@ -1,8 +1,8 @@
 # Contributing
 
-Thank you for considering a contribution to the Enterprise AI/ML Engineering Framework. Contributions that make the framework clearer, more practical, and easier to apply are welcome.
+Contributions that make the AI/ML Engineering Framework clearer and easier to apply are welcome.
 
-This repository is an open-source engineering resource. It is not an official industry standard, legal advice, compliance certification, or a replacement for organization-specific governance, security, privacy, or regulatory review.
+This public repository provides engineering guidance. Use the applicable standards and consult your organization's governance, security, privacy and regulatory requirements when applying it.
 
 ## Useful contributions
 
@@ -25,15 +25,15 @@ For larger additions, please explain the problem being addressed and how the pro
 - Respect licensing, copyright, citation, and attribution requirements.
 - Keep changes focused and avoid unrelated restructuring.
 - Distinguish requirements from examples or optional guidance.
+- Disclose material AI assistance and describe how a person verified the work in the applicable contribution review or project disclosure record. Include factual tool names when they clarify the evidence or meet a disclosure requirement, and follow the project’s disclosure and confidentiality requirements.
 
 ## Suggested workflow
 
-1. Fork the repository or create a focused branch.
-2. Create an issue first when the change is substantial, uncertain, or affects the framework structure.
-3. Make a small, focused change.
-4. Update relevant documentation, templates, or checklists when needed.
-5. Review the rendered Markdown and check links, headings, and formatting.
-6. Open a pull request describing the purpose, evidence, trade-offs, and affected files.
+1. Confirm the issue, acceptance criteria and scope before implementation. External contributors can propose changes from a fork. For work in the upstream repository, use the issue branch confirmed by Chathuranga Sudusinghe.
+2. Follow the applicable operating instructions. For AI-assisted work, consult the [governance adoption record](docs/adoption.md) for the approved bootstrap, applicable safeguards and verification status. The [candidate `AGENTS.md`](AGENTS.md) documents the proposed project instructions.
+3. Keep changes focused. Update affected documentation, templates or checklists within scope. Record material sources in the [reference register](docs/references.md).
+4. Review Markdown, links, headings and formatting. Record applicable checks, results, trade-offs and limitations.
+5. Prepare implementation pull requests for `dev`. Include the actual issue with a non-closing reference such as `Refs #10`. Keep `main` for approved stable releases. Chathuranga Sudusinghe verifies the applicable reviews, checks and acceptance criteria before merging or closing the issue.
 
 ## Review checklist
 
