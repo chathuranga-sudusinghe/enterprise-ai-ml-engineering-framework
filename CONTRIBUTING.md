@@ -11,15 +11,18 @@ Useful contributions include:
 - Documentation improvements
 - Clearer explanations of engineering rules
 - Practical template or checklist improvements
-- Suggestions for evidence-based case studies
+- Short, technology-independent examples of engineering decisions
 - Typo, grammar, link, and formatting fixes
 
-For larger additions, please explain the problem being addressed and how the proposal would help teams working on real AI/ML projects.
+For a defect or documentation problem, identify the affected file or section, observed behavior, expected result and impact. For an improvement or feature proposal, explain the use case, suggested change, affected requirements or templates, alternatives and trade-offs. Use a blank issue when the shared form does not fit and the chooser offers that option.
+
+Use the [project security policy](SECURITY.md) and the [account’s private reporting guidance](https://github.com/chathuranga-sudusinghe/.github/blob/dev/SECURITY.md) for sensitive reports. Keep confidential material out of issues and pull requests. See the [template decision](docs/adoption.md#github-community-templates) for the source of the shared prompts.
 
 ## Contribution principles
 
 - Prefer practical evidence and clear engineering guidance over buzzwords.
 - Do not overclaim maturity, readiness, safety, compliance, or general applicability.
+- Explain the engineering decision and verification criteria before suggesting an example. Avoid prescribing a document layout or duplicating a shared GitHub form.
 - Write original content. Do not copy text from external frameworks or publications.
 - Keep framework content clear, reusable, and understandable across different organizations and regions.
 - Respect licensing, copyright, citation, and attribution requirements.
@@ -45,7 +48,7 @@ Before opening a pull request, confirm that:
 - [ ] No third-party wording has been copied without permission.
 - [ ] Framework terminology and lifecycle stages remain consistent.
 - [ ] Relevant documentation, templates, or checklists are updated.
-- [ ] Case study claims are clearly identified as demonstrated, planned, or incomplete.
+- [ ] Examples distinguish observed results from hypothetical outcomes and permit equivalent evidence in other formats.
 - [ ] Licensing and attribution requirements are respected.
 - [ ] Markdown structure, links, and formatting have been reviewed.
 

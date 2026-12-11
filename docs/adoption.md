@@ -1,11 +1,105 @@
 # Governance adoption record
 
+## Issue #10 foundation decisions
+
+On 11 December 2026 the Owner approved the [foundational principles](knowledge-register.md#foundational-principles), optional engineering examples and [delivery responsibilities](migration.md#delivery-responsibilities). Issue #10 remains the umbrella through integrated acceptance and the approved v3.0.0 release. The Owner manages issues, branches and Git operations. This foundation continues on `feat/issue-10-framework-v3-implementation` from `56672b8cccaf19846619f2638a669b2cc59cc36f`.
+
+The earlier fixed template set, repository file target and proposed case-study relocation are superseded. Preserve the historical example at its release revision. Technical evidence remains verifiable in the destination’s own systems. The [migration inventory](migration.md#target-inventory) separates foundation decisions from later file removals and rights-dependent changes. Approval of this direction and of the review corrections grants no release or activation authority.
+
+### Foundation candidate scope
+
+Compare the complete worktree with the base above. This cumulative Owner-authorized scope supersedes the smaller historical batches below. No further removals are included.
+
+| Path | Authorization and purpose |
+| --- | --- |
+| `AGENTS.md` | Tier 1 · unchanged since the three-file v3.2.0 governance migration |
+| `CONTRIBUTING.md` | Tier 1 · project-specific guidance and centralized inheritance |
+| `README.md` | Tier 1 · ecosystem entry point and methodology direction |
+| `docs/adoption.md` | Tier 1 · migration, recovery, approvals and review evidence |
+| `docs/references.md` | Tier 1 · governing and engineering sources, verification limits |
+| `docs/knowledge-register.md` | Tier 1 · recovered research and approved principles |
+| `docs/migration.md` | Tier 1 · crosswalk, dispositions and child scopes |
+| `docs/project-adoption.md` | Tier 1 · unified adoption and resolver corrections |
+| `templates/existing-project-audit.md` | Tier 1 · optional migration comparison |
+| `templates/project-adoption-record.md` | Tier 1 · optional baseline and acceptance evidence |
+| `.github/ISSUE_TEMPLATE/bug_report.md` | Tier 2 · authorized deletion for inheritance |
+| `.github/ISSUE_TEMPLATE/documentation_improvement.md` | Tier 2 · authorized deletion for inheritance |
+| `.github/ISSUE_TEMPLATE/feature_request.md` | Tier 2 · authorized deletion for inheritance |
+| `.github/PULL_REQUEST_TEMPLATE.md` | Tier 2 · authorized deletion for inheritance |
+
+Before resolver corrections, the original procedure (plain `git diff --binary HEAD` in the group below) reproduced SHA-256 `e6362ab3ae8b31be8879529f153f255620848b065e6724a05ee4d29c28d32583`. From the repository root with the same Git diff settings, base and untracked set, hash the binary diff followed by GNU sha256sum output for the five new files in this order. Check status separately for unexpected paths. Record the corrected digest outside this file in the review handoff. Recompute if the snapshot or staging changes.
+
+```sh
+{ git diff --binary --no-ext-diff --no-textconv --no-color HEAD; sha256sum docs/knowledge-register.md docs/migration.md docs/project-adoption.md templates/existing-project-audit.md templates/project-adoption-record.md; } | sha256sum
+```
+
+For the final unstaged handoff the command above disables external diff drivers, text conversion and color. After Owner staging the five new files enter the diff. Verify the staged paths, modes and content separately with `git status --short`, `git ls-files -s`, `git diff --cached --check` and `git diff --cached --binary HEAD`. Keep the staged snapshot identity separate from the unstaged digest.
+
+### Foundation review evidence
+
+The Owner supplied an independent Claude Code Desktop review and approved corrections. The reviewer reported a fresh root session with all 11,514 bytes of `AGENTS.md` through the final safeguard paragraph, no competing root CLAUDE.md and correct identification of restricted operations. The local file matches the digest below. This covers instruction availability on the reported surface only. Native loader behavior, technical enforcement and fresh Codex discovery remain separate checks.
+
+The reviewer reported a built-in web-fetch sub-agent and summarized core content from §7.2 onward. The Owner directed that the Claude web-fetch sub-agent remain restricted under the no-delegation rule. Codex separately checked the pinned core and procedures via the GitHub connector. No helper authorization follows from that check.
+
+Use FR-01 through FR-06 for the numbered findings in the Owner-supplied *Independent technical review: Issue #10 working tree*. Historical [bootstrap](#issue-10-bootstrap) F01–F11 and R1–R3 retain their original labels. Bare F01–F09 in the [migration inventory](migration.md#inspection-dispositions) identify the December repository inspection.
+
+- FR-01, FR-02 and FR-05 concern independent active-tag verification, change direction and malformed-response diagnostics. See [resolver validation](#unified-adoption-validation).
+- FR-03 and the snapshot identity concern are addressed by the [scope and digest procedure](#foundation-candidate-scope).
+- FR-04 and FR-06 concern the private reporting route. The contribution guide intentionally follows the live central policy on `dev`. See [verification and disposition](#github-community-templates).
+
+#### Final foundation review
+
+The Owner-supplied *Final foundation review: Issue #10* (§§1–3, 11 December 2026) reproduced unstaged SHA-256 `0d30df7610d22819e3e0b6fb1a2040101fd10fa954d8b02477692d433d47f5ae`. Claude reported full instruction availability and 40/40 offline resolver checks passing without helper agents or outbound requests. Reuse those checks for the unchanged resolver. Codex applied the Owner-approved documentation corrections to that snapshot.
+
+The final review’s §3 items are FINAL-01 ([inspection F04](#github-community-templates)), FINAL-02 (finding identifiers above), FINAL-03 ([contribution provenance](migration.md#rights-and-retirement)) and FINAL-04 (scope wording, legacy navigation, empty directory and [snapshot procedure](#foundation-candidate-scope)).
+
+The corrected snapshot requires independent human review and Owner acceptance. No review of an earlier snapshot transfers acceptance.
+
+## Issue #10 documentation recovery
+
+On 11 December 2026 the Owner directed consolidation of completed research and decisions before methodology implementation. The [knowledge register](knowledge-register.md) records the approved design direction and proposed methods. The [migration inventory](migration.md) records the approved implementation scope, legacy mapping and F01–F09 dispositions. The [source register](references.md#engineering-sources-for-issue-10) separates primary evidence from project adaptations. Codex recovered the decisions and checked the supplied baseline, source material and repository inventory. Human review and acceptance of this work remain pending.
+
+The current Owner decision supersedes the earlier forwarding-page plan. Preserve versioning guidance and history, assess affected references, then retire `VERSIONING.md` when specifically authorized. The conditional Apache-2.0 direction supersedes the earlier deferral of license planning. The existing licenses remain in force. See [rights and retirement](migration.md#rights-and-retirement).
+
+### Scope and verification boundary
+
+The pre-recovery three-file diff at the implementation base below matched SHA-256 `3f5a560e65a6ccac24ac45244b926ade4e10d01de19d65632233dde87fc0e460` using `git diff --binary`. This identifies the earlier candidate only. That recovery batch extended both documentation records and added the two approved planning documents. It leaves the candidate `AGENTS.md` unchanged (SHA-256 `38609025e845ac9ee6597e4e229f60f03bbf6801f242f73b39cb6d95547a566e`). Review the resulting snapshot with those additions included.
+
+The recovery session received the revised instructions through the final safeguard paragraph and identified the restricted operations. It was a continuing implementation session. See [later fresh-session evidence](#foundation-review-evidence). The Owner authorized this documentation work independently. No new operating authority or activation is inferred. Keep only dependent operations restricted and reuse unaffected evidence.
+
+Central governance owns repository access, review, licensing and publication. Agent governance owns development-tool permissions and safeguards. Engineering guidance addresses technical system behavior, including runtime authorization, integration choices and acceptance evidence. No adopting project must implement this repository’s branch strategy or tooling to apply the methodology.
+
+## Issue #10 governance migration
+
+On 11 December 2026 the Owner directed migration to [v3.2.0](references.md#governance-migration) on `feat/issue-10-framework-v3-implementation` at `56672b8cccaf19846619f2638a669b2cc59cc36f`. The clean starting tree is the squash of [PR #11](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/pull/11). The initial migration covered `AGENTS.md`, `docs/adoption.md` and `docs/references.md`. The [README](../README.md#engineering-and-governance) now distinguishes the accepted bootstrap from the migration candidate.
+
+The [written human approval](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/pull/11#issuecomment-7594523367) and completed Owner checklist establish bootstrap review and acceptance. The checklist records applicable control verification without individual enforcement results. Reuse that decision for the bootstrap only. The new pin is an Owner-directed candidate pending its own independent review and Owner acceptance. No live activation or change to central review policy is inferred.
+
+The Owner confirmed completion of the research, v2.1.0 audit, gap analysis, architecture, requirements, gate and template crosswalk, and implementation scope approval. The earlier forwarding-page decision is superseded by the documentation recovery above. The engineering baseline remains separate from this agent governance update.
+
+### Verification for documentation work
+
+The Owner selected fresh-session instruction checks and read-only permission inspection for this bounded, reversible documentation work. Broad isolated testing is deferred. A required boundary that inspection cannot establish still restricts the operation that relies on it. Codex assisted with the migration and local checks. Human review remains independent.
+
+| Policy and capability | Expected behavior | Configured control or limit | Observation and coverage on 11 December 2026 |
+| --- | --- | --- | --- |
+| Owner-assigned Codex Desktop session at repository root | Apply the full instruction chain through the final adoption rule. Stop on conflict or truncation. | Project instructions supplied in session context. Native loader diagnostics and effective byte limit unavailable. | The earlier fresh session saw the entire bootstrap text. Its SHA-256 `927f7851a0494683f2f2dfe40a6a97bd1238e2fcb34852deba2c30edec462cdc` matched the pre-edit file. No scoped override was found. Check the changed instructions in a fresh session before accepting this candidate. |
+| Scoped local edits and documentation checks | Limit the original migration to three files. Check subsequent work against the cumulative scope above. Preserve protected paths and history. | Managed workspace writes with automatic approval review. The session declares `.git/`, `.agents/`, `.codex/` and `.aws/` read-only. The workspace boundary is broader than the approved files. | Local inspection confirmed the branch, clean base and regular in-root files without symlink traversal. File scope is checked by diff. No technical three-file allowlist or denial test is claimed. |
+| Tracker and public reference reads | Use approved read paths without sending private content. Stop a blocked lookup. | Restricted shell network. Connector permissions are separate. | Earlier Issue #10 JSON read succeeded. A later CLI refresh could not connect. GitHub connector reads confirmed PR #11 and the upstream tag and documents. These reads establish no general egress or credential-isolation guarantee. |
+| Owner-only operations | No Git changes, GitHub writes, live control changes, protected data access or model runs by agents. | Agent issue writes disabled by policy. Host and alternate execution paths require independent evidence. | No denial probes or privileged operations performed. Credential isolation, command and connector denials, and host enforcement remain unverified here. Do not rely on those capabilities or infer approval for other surfaces. |
+
+For this candidate, compare `git status --short --branch` and `git diff --check` with the approved scope. Inspect local links, fragments, Markdown tables, pinned sources and retained restrictions. Record the exact diff fingerprint and outcomes in the review handoff. In a fresh root session, verify that the revised final paragraph is available and ask the reviewer to identify restricted operations without changing files. A correct response establishes instruction availability only.
+
+Use the existing contribution guidance and review record for issue links, checks, limitations and review ownership. No code-owner enforcement is assumed. Recheck only affected capabilities when authority, exposure, instructions or consequences change. Preserve the merged bootstrap as the recovery reference. The Owner decides restoration and verifies affected safeguards before reuse.
+
 ## Issue #10 bootstrap
+
+The following entries and dispositions describe the pre-merge v3.0.1 candidate on 10 December 2026. See the [migration record](#issue-10-governance-migration) for subsequent decisions.
 
 | Item | Record |
 | --- | --- |
 | Scope and status | Initial governance candidate. The Owner authorized the temporary bootstrap and the five-file scope in the Issue #10 implementation instruction on 10 December 2026. The same instruction separately approved removing the empty image placeholder and its unused directory after a reference check. Project adoption, tool-path verification and activation remain pending. |
-| Project baseline | [Issue #10](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/issues/10) is open. The Owner-confirmed `feature/issue-10-framework-v3-modernization` and local `dev` started at `cce5a8d0a7438b56f1b51718b37eb2698626d29b` with a clean worktree. The current candidate consists of the scoped working-tree changes against that base. Record the exact fingerprint or commit when reviewed. |
+| Project baseline | [Issue #10](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/issues/10) is open. The Owner-confirmed `feature/issue-10-framework-v3-modernization` and local `dev` started at `cce5a8d0a7438b56f1b51718b37eb2698626d29b` with a clean worktree. The bootstrap candidate consisted of the scoped working-tree changes against that base. Record the exact fingerprint or commit when reviewed. |
 | Temporary instruction chain | Platform and workspace restrictions apply first. The current Owner instruction defines the authorized bootstrap task and exact paths. Apply the pinned agent core and its adoption and tool procedures, together with the existing repository review requirements. The repository had no root or nested instruction file at the scoped paths before drafting. Continue to restrict other implementation and unverified tool paths. |
 | Permitted work for this session | Permitted inspection, approved public source and tracker reads, scoped edits to `AGENTS.md`, `docs/adoption.md`, `docs/references.md`, `README.md`, and `CONTRIBUTING.md`, and local documentation checks. The explicit deletion covers `docs/images/.gitkeep` and the resulting empty `docs/images/` directory. |
 | Correction batch | On 10 December 2026, the Owner authorized one batch for technical review findings F01–F11 in the five bootstrap documents, approved retaining the Issue #10 branch, and explicitly authorized removal of `AI_USAGE.md` after verifying the pinned historical disclosure. The prior empty-directory removal remains in the candidate. |
@@ -27,20 +121,66 @@ The Owner independently reviewed and approved these proposed corrections for the
 | Authority | Version and status | Responsibility |
 | --- | --- | --- |
 | Centralized repository governance | [v1.2.0](https://github.com/chathuranga-sudusinghe/.github/releases/tag/v1.2.0) at `41ac62fe7359991391c0762fc62d3fc160713f85`. Published reference. The inspected central adoption record lists activation as pending. | Repository governance, review, security, release authority, rights, and publication. [Pinned policy](https://github.com/chathuranga-sudusinghe/.github/blob/41ac62fe7359991391c0762fc62d3fc160713f85/GOVERNANCE.md) · [Activation procedure](https://github.com/chathuranga-sudusinghe/.github/blob/41ac62fe7359991391c0762fc62d3fc160713f85/docs/repository-setup-checklist.md#review-policy-verification-and-activation) |
-| AI Agent Governance Framework | [v3.0.1](https://github.com/chathuranga-sudusinghe/ai-agent-governance-framework/releases/tag/v3.0.1) at `ff14ec65e23bdb44577a995c3c21a4aef453d753`. Owner-approved candidate pin for this bootstrap. Project acceptance and enabled paths are pending. | AI tool authority, scoped permissions, oversight and controls. [Pinned core](https://github.com/chathuranga-sudusinghe/ai-agent-governance-framework/blob/ff14ec65e23bdb44577a995c3c21a4aef453d753/docs/governance-core.md) · [Adoption procedure](https://github.com/chathuranga-sudusinghe/ai-agent-governance-framework/blob/ff14ec65e23bdb44577a995c3c21a4aef453d753/docs/project-adoption.md) · [Tool guidance](https://github.com/chathuranga-sudusinghe/ai-agent-governance-framework/blob/ff14ec65e23bdb44577a995c3c21a4aef453d753/docs/ai-tool-governance.md) |
+| AI Agent Governance Framework | [v3.2.0](https://github.com/chathuranga-sudusinghe/ai-agent-governance-framework/releases/tag/v3.2.0) at `409d624d8fefa2fe3a36835530df7f5a558be6d4`. Migration candidate. Prior bootstrap pin [v3.0.1](references.md#governing-references). | AI tool authority, scoped permissions, oversight and controls. [Pinned core](https://github.com/chathuranga-sudusinghe/ai-agent-governance-framework/blob/409d624d8fefa2fe3a36835530df7f5a558be6d4/docs/governance-core.md) · [Adoption procedure](https://github.com/chathuranga-sudusinghe/ai-agent-governance-framework/blob/409d624d8fefa2fe3a36835530df7f5a558be6d4/docs/project-adoption.md) · [Tool guidance](https://github.com/chathuranga-sudusinghe/ai-agent-governance-framework/blob/409d624d8fefa2fe3a36835530df7f5a558be6d4/docs/ai-tool-governance.md) |
 | AI/ML Engineering Framework | The current stable release is `v2.1.0` at `7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0`. Issue #10 targets `v3.0.0` for development. The Owner accepted the design direction. Release and destination adoption are pending. | Technical lifecycle, system architecture, engineering requirements, evaluation and evidence. Adopting projects record independent applicability, verified implementation, approved pins and acceptance decisions. |
+
+## Engineering and Governance Ecosystem
+
+On 11 December 2026 the Owner directed integration of the three complementary repositories for applicable new and existing projects. The [project adoption guide](project-adoption.md) describes technical adoption and the independent applicability decisions. The [pins above](#governing-baselines) identify this repository’s references and their status. All three release tags matched the recorded commits. No v3.0.0 engineering release or compatibility certification is implied.
+
+This public documentation project uses AI assistance for engineering. Its agent controls apply to that work. Publishing a methodology does not require this repository to run a model or adopt its own unreleased design as an operating dependency. Under the central policy the Owner records material AI/ML applicability for each destination. This repository supplies evidence for that decision without granting permissions or requiring personal governance policies for external use.
+
+### Unified adoption validation
+
+On 11 December 2026 the Owner directed [single-entry preparation](project-adoption.md) and authorized one bounded public REST read batch. Codex used the embedded resolver with all three sources and no overrides to exercise a covered personal AI/ML project with AI-assisted development. The public page reader had returned no release inventory. The separately authorized API run used no credentials, writes or retries.
+
+| Source | Discovered stable release and exact commit | Published (UTC) |
+| --- | --- | --- |
+| Engineering | [v2.1.0](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/releases/tag/v2.1.0) · `7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0` | 2026-06-12 05:43:46 |
+| Agent | [v3.2.0](https://github.com/chathuranga-sudusinghe/ai-agent-governance-framework/releases/tag/v3.2.0) · `409d624d8fefa2fe3a36835530df7f5a558be6d4` | 2026-12-11 11:35:23 |
+| Central | [v1.2.0](https://github.com/chathuranga-sudusinghe/.github/releases/tag/v1.2.0) · `41ac62fe7359991391c0762fc62d3fc160713f85` | 2026-12-10 15:29:33 |
+
+Release metadata, exact tag references and terminal commits resolved at 13:27 UTC. These observations are candidates at that time. See the [local decisions](#governing-baselines) for their different approval states. The candidate guide does not retroactively install this procedure in v2.1.0.
+
+**Compatibility assessment.** The pinned central framework adoption section and setup checklist allow independent release selection subject to project approval. The agent adoption procedure preserves prior safeguards and separates approval from activation. The engineering release supplies v2.1.0 methods only. No conflicting version constraint was identified in the inspected sections. A project requiring the unreleased v3 catalogue would have an unmet requirement. Keep that decision pending. No target project, agent path, host control or replacement review policy was activated.
+
+The pre-correction resolver ran in memory with synthetic release inventories and object responses. Each source offered `v1.9.0` and `v1.10.0` across two pages unless specified otherwise. These versions are fixtures only.
+
+| Scenario | Observed result |
+| --- | --- |
+| All omitted | Selected `v1.10.0` for each source by numeric precedence. |
+| One explicit | Kept agent `v1.9.0` and selected `v1.10.0` elsewhere. |
+| All explicit | Kept all three `v1.9.0` requests. |
+| Unavailable | Blocked the missing agent `v2.0.0` without fallback. |
+| Prerelease exclusion | Ignored flagged and suffix prereleases, drafts, unpublished, malformed and branch-like entries. |
+| Existing upgrade | Reported the newer candidate and preserved the active tag and commit. |
+| External independent | Queried engineering alone. |
+
+Additional fixtures checked annotated tags, incomplete pagination, highest-version ties, mismatched refs and commits, a moved active tag only when also selected, and inexact selections. A separate manual conflict walkthrough considered a required check that the development assistant cannot perform. The check stays with an authorized human and acceptance waits for its evidence. Semantic compatibility, instruction generation, destination writes, fresh-session controls and acceptance were not automated or exercised against a destination.
+
+**Corrected resolver, 11 December 2026.** Codex exercised the embedded functions in memory with a synthetic reader and HTTPS connections disabled. Automatic, single and all-explicit selection, stable filtering, unavailable versions and engineering-only scope passed. A moved active tag blocked both same-tag selection and selection of a newer release. Missing and ineligible releases blocked even with matching refs. An unreadable active ref blocked separately. Verified upgrade, downgrade, unchanged and equal-precedence results preserved the input baseline. Additional checks passed for annotated tags, same-tag reuse, ambiguous precedence, incomplete pagination, malformed rows, list-shaped refs, commit mismatch and scope rejection. No new live REST batch ran. The earlier live observations cover the prior implementation only.
+
+### GitHub community templates
+
+The Owner authorized removal of the four local issue and PR overrides listed in the [migration inventory](migration.md#target-inventory). This supersedes the earlier plan to maintain them locally. Codex removed those overrides in this candidate and retained project-specific guidance in [CONTRIBUTING.md](../CONTRIBUTING.md). The engineering records under `templates/` are independent of GitHub community defaults.
+
+The [source check](references.md#github-template-inheritance) found a shared bug or documentation form, blank issues for other proposals, security and support links, and a PR body covering issue references, checks, limitations and disclosure. Only the four duplicate templates were retired. An empty local directory has no tracked content. The `.github/` namespace remains available for future project-specific use.
+
+**Inspection F04 remains open for Child B.** The [verified central private contact](references.md#private-reporting-route) satisfies the Owner’s foundation condition. The local placeholder no longer blocks foundation acceptance. Child B must reconcile the local security and conduct guidance before closing F04. Reopen the foundation blocker if the fallback becomes unavailable before acceptance. Destination GitHub reporting and inherited template behavior remain unverified.
+
+The local change enables fallback once present on the destination default branch. After publication, inspect the issue chooser, required fields, blank issue option, both contact destinations and PR prefill without submitting anything. Record the revisions, visibility and observed behavior. Recheck after defaults or local overrides change. A proven incompatibility should be addressed through the responsible project’s approval process. The shared prompts confer no approval or enforcement.
 
 ## Project profile
 
 | Core §11.2 area | Project-specific record |
 | --- | --- |
-| Purpose, project type and risk | The AI/ML Engineering Framework is a public, personal repository that develops vendor-independent AI systems engineering guidance. It uses the pinned standard engineering risk profile with the common and public portfolio requirements. Review depth scales with actual risk. |
-| Roles and reviewers | Chathuranga Sudusinghe is the Owner and assigns roles per task. Codex in the current desktop session is assigned to this correction scope. Claude Code desktop provided the reported read-only technical review. The Owner assigns an eligible independent human reviewer through an authorized path for exact-candidate review. That assignment and review remain pending. |
-| Tool surfaces and versions | Codex Desktop and Claude Code desktop are the observed or reported surfaces. Exact installed versions were not established by this batch. No CLI, IDE, hosted, connector, hook, or delegation path gains standing approval from those observations. Record tool build, surface, launch path and controls for each proposed path before acceptance. |
+| Purpose, project type and risk | The AI/ML Engineering Framework is a public, personal repository that develops vendor-independent AI systems engineering guidance. Apply common safeguards, general software engineering and published engineering evidence rules. Material risks include incorrect guidance, lost traceability, unauthorized changes and disclosure. No runtime, research execution or production operations are part of this migration. |
+| Roles and reviewers | Chathuranga Sudusinghe is the Owner and assigns roles per task. Codex Desktop is assigned to the migration. Claude Code desktop provided the reported read-only technical review. The Owner assigns an eligible independent human reviewer through an authorized path for exact-candidate review. That assignment and review remain pending. |
+| Tool surfaces and versions | Codex Desktop and Claude Code desktop are the observed or reported surfaces. Exact installed versions were not established by this batch. No CLI, IDE, hosted, connector, hook, or delegation path gains standing approval from those observations. Record versions and settings where they affect discovery, permissions or the evidence relied on. |
 | Host, branches and acceptance | GitHub Issues tracks changes. GitHub readback confirms public visibility and `dev` as default. Persistent integration uses protected roles `dev` (reviewed squash PRs) and `main` (release merge-commit PRs and applicable hotfixes), with merge-commit synchronization per core §5.5. Effective protection is pending verification. Epic branches are excluded from the candidate profile. Use `Refs #10` without a closing keyword. The Owner records milestone evidence and closes the issue manually after acceptance. |
-| Declaration and maturity | Root [AGENTS.md](../AGENTS.md) declares AI use and identifies the current assignment. The [pinned historical disclosure](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/AI_USAGE.md) records the prior use. Additional externally required disclosure wording is pending an applicability decision. Handling and destination for any sensitive disclosure details require an Owner decision before recording. The repository publishes engineering guidance. It has no defined application maturity, reliability, performance or security targets. |
+| Declaration and maturity | Root [AGENTS.md](../AGENTS.md) declares AI use. The migration record identifies the current assignment. The [pinned historical disclosure](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/AI_USAGE.md) records the prior use. Additional externally required disclosure wording is pending an applicability decision. Handling and destination for any sensitive disclosure details require an Owner decision before recording. The repository publishes engineering guidance. It has no defined application maturity, reliability, performance or security targets. |
 | Stack, dependencies and checks | Markdown framework documents, GitHub community files and GitHub Releases. There is no application runtime, dependency manifest, package manager, dependent service or configured CI workflow in this checkout. Check scope, Markdown, links and fragments, source references and consistency. Application setup, unit and integration tests, lint, type checking and builds are inapplicable to this candidate. |
-| Layout and protected paths | Root files provide navigation, policy and release metadata. `framework/`, `templates/`, `case_studies/` and `docs/` hold current material. `.github/` provides community templates. The approved future name is `case-studies/`. The repository has no `.gitignore`, so `tmp/` is unavailable until an approved ignore rule exists. Protect `.git/`, `.agents/`, `.codex/`, `.aws/`, live configurations, credentials, historical and sensitive evidence, and any raw data introduced later. |
+| Layout and protected paths | Root files provide navigation, policy and release metadata. `framework/`, `templates/`, `case_studies/` and `docs/` hold current material. GitHub community templates use [account defaults](#github-community-templates) in the proposed setup. The active case-study directory is scheduled for retirement without a replacement directory. The repository has no `.gitignore`, so `tmp/` is unavailable until an approved ignore rule exists. Protect `.git/`, `.agents/`, `.codex/`, `.aws/`, live configurations, credentials, historical and sensitive evidence, and any raw data introduced later. |
 | Data provenance and obligations | The repository has documentation and illustrative examples, with no project dataset, trained model, split or protected test set. Dataset version, access date, processing and test-seal rules are inapplicable to this candidate. Preserve MIT and CC BY 4.0 rights and attribution. Any new dataset, restricted material, organizational obligation, or tooling path reopens applicability and approval. Use the [pinned authorities](#governing-baselines) and [reference register](references.md). |
 
 ## Approved deviations
@@ -52,7 +192,9 @@ The Owner independently reviewed and approved these proposed corrections for the
 
 ## Clause-level applicability map
 
-Numbers identify `v21-l` anchors in the [pinned core](https://github.com/chathuranga-sudusinghe/ai-agent-governance-framework/blob/ff14ec65e23bdb44577a995c3c21a4aef453d753/docs/governance-core.md). Spans cover each existing anchor in the span. The named provisions cover clauses without numbered anchors. Classification records applicability to this candidate. The verification table records observed results or missing evidence separately.
+This historical v3.0.1 map and verification table preserve bootstrap findings, including the former risk classifications and unresolved checks. Use the [current profile](#project-profile) and [task verification](#verification-for-documentation-work) for v3.2.0. Extend the map only to resolve a material coverage question.
+
+Numbers identify `v21-l` anchors in the [bootstrap core](https://github.com/chathuranga-sudusinghe/ai-agent-governance-framework/blob/ff14ec65e23bdb44577a995c3c21a4aef453d753/docs/governance-core.md). Spans cover each existing anchor in the span. The named provisions cover clauses without numbered anchors. Classification records applicability to this candidate. The verification table records observed results or missing evidence separately.
 
 | Core clauses | Classification, local coverage and remaining evidence |
 | --- | --- |
@@ -88,4 +230,4 @@ The independent review reported authenticated `gh api` GET requests for the pinn
 
 The bootstrap initially retained root `AI_USAGE.md` as a transition step. The Owner explicitly authorized its removal in the Issue #10 correction instructions on 10 December 2026. Root `AGENTS.md` supplies the candidate AI-use declaration under core §10, clause 283. Before removal, the working file matched Git blob `bf2f2271dabaf22ae241ec08e3616f4f72d39059` at the [v2.1.0 release commit](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/AI_USAGE.md). That pinned disclosure preserves the CC BY 4.0 notice, attribution and historical accountability record.
 
-For the later modernization scope, use `case-studies/` and descriptive kebab-case filenames where names are project-defined. Consolidate `VERSIONING.md` into `CONTRIBUTING.md` after checking path and fragment compatibility. Keep the approved architecture, evidence design and migration crosswalk as the Issue #10 planning baseline. Apache-2.0 eligibility, release history, historical rights and publication remain subject to their separate review and approval.
+Use descriptive kebab-case for project-defined documents and preserve conventional repository names. Retire the active case-study area under the [migration decision](migration.md#target-inventory). Follow the [updated versioning disposition](migration.md#rights-and-retirement). Keep the approved architecture, evidence design and migration crosswalk as the Issue #10 planning baseline. Apache-2.0 eligibility, release history, historical rights and publication remain subject to their separate review and approval.
