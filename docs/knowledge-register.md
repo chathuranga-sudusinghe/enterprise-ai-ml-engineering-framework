@@ -6,7 +6,7 @@
 
 On 11 December 2026 the Owner reconfirmed completion of the research, audit, gap analysis, architecture, crosswalk and implementation planning. The approved direction makes the delivered system and its intended use the unit of engineering. Counts from v2.1.0 describe the migration inventory only. Tools, provider choices and versions belong in project evidence where relevant.
 
-The S records bound the source claims. The K entries below recover the engineering interpretation. The bold identifiers are proposed catalogue families, not implemented requirements or compliance claims. The checks are future verification methods. No test result, deployment, adoption or release follows from this register. Keep definitions in the future catalogue and use references from profiles, gates and templates.
+The S records bound the source claims. The K entries below record the engineering interpretation. The linked identifiers lead to the requirement definitions in the Child A methodology. The checks below describe methods and expected evidence. No runtime test result, deployment, adoption or release follows from this register.
 
 ## Foundational principles
 
@@ -29,85 +29,91 @@ REQ owns intended use, ARCH owns trade-offs, RISK owns safeguard criteria and EV
 
 ### K-REQ
 
-[S-REQ](references.md#s-req) → **REQ**. Start with the decision, affected people, current process, non-goals and measurable outcome. Link constraints and harms to an accountable owner.
+[S-REQ](references.md#s-req) → **[REQ](../framework/requirements.md#req)**. Start with the decision, affected people, current process, non-goals and measurable outcome. Link constraints and harms to an accountable owner.
 
 **Decision evidence.** Follow a need in both directions through its criterion, design, test and decision. Reject an orphan or unmeasurable criterion at design review.
 
 ### K-ARCH
 
-[S-ARCH](references.md#s-arch) → **ARCH**. Map system context, state and trust boundaries, dependencies, owners and failure behavior. Compare doing nothing, simpler alternatives and replacement options.
+[S-ARCH](references.md#s-arch) → **[ARCH](../framework/requirements.md#arch)**. Map system context, state and trust boundaries, dependencies, owners and failure behavior. Compare doing nothing, simpler alternatives and replacement options.
 
 **Decision evidence.** Walk a quality scenario through current, target and transition views. Record stimulus, environment, measurable response, rejected options and residual risk before design acceptance.
 
 ### K-DATA
 
-[S-DATA](references.md#s-data) → **DATA**. For datasets, streams or knowledge sources, connect permission and intended use to lineage, schema, quality, representation and retention. Use authorized representative evidence when originals cannot be copied.
+[S-DATA](references.md#s-data) → **[DATA](../framework/requirements.md#data)**. For datasets, streams or knowledge sources, connect permission and intended use to lineage, schema, quality, representation and retention. Use authorized representative evidence when originals cannot be copied.
 
 **Decision evidence.** Trace one source version through transformations and splits. Check missing, stale, shifted and unauthorized inputs. Record reconstruction limits and the readiness decision.
 
+[RAG](../framework/requirements.md#rag) applies these provenance checks to retrieval sources.
+
 ### K-EXPERIMENT
 
-[S-EXPERIMENT](references.md#s-experiment) → **EXP**. For trained models, deep learning and comparative trials, choose a credible existing process or simple comparator. Freeze the comparison contract and justify extra complexity with a measured gap or testable hypothesis.
+[S-EXPERIMENT](references.md#s-experiment) → **[EXP](../framework/requirements.md#exp)**. For trained models, deep learning and comparative trials, choose a credible existing process or simple comparator. Freeze the comparison contract and justify extra complexity with a measured gap or testable hypothesis.
 
-**Decision evidence.** Record inputs, split identity, configuration, variation, compute and exceptions. Reconcile comparability before interpreting gains. Use EVAL for confirmation.
+**Decision evidence.** Record inputs, split identity, configuration, variation, compute and exceptions. Reconcile comparability before interpreting gains. Use [EVAL](../framework/requirements.md#eval) for confirmation.
 
 ### K-INTEGRATION
 
-[S-INTEGRATION](references.md#s-integration) → **INT**. Describe versioned interface semantics, error behavior, identity and compatibility independently of the provider. Trace dependencies and candidate artifacts to their source.
+[S-INTEGRATION](references.md#s-integration) → **[INT](../framework/requirements.md#int)**. Describe versioned interface semantics, error behavior, identity and compatibility independently of the provider. Trace dependencies and candidate artifacts to their source.
 
 **Decision evidence.** Exercise a compatible substitute, malformed input and a failed dependency. Record contract results, provenance scope and migration implications for integration review.
 
+[PROTO](../framework/requirements.md#proto) applies these contract checks to the selected protocol.
+
 ### K-EVAL
 
-[S-EVAL](references.md#s-eval) → **EVAL**. Separate component verification, intended-use validation, workflow behavior, system quality and business outcomes. Declare populations, slices, thresholds, guardrails and uncertainty before confirmation.
+[S-EVAL](references.md#s-eval) → **[EVAL](../framework/requirements.md#eval)**. Separate component verification, intended-use validation, workflow behavior, system quality and business outcomes. Declare populations, slices, thresholds, guardrails and uncertainty before confirmation.
 
 **Decision evidence.** Record pass, fail and unavailable evidence for the exact revision. Inspect adverse slices and error costs. Reopen affected decisions after correction. Apply the protected evaluation design below.
 
 ### K-GEN
 
-[S-GEN](references.md#s-gen) → **GEN, RAG**. For generated output, capture model, prompt, configuration, output contract and fallback. With retrieval, add corpus rights, index revision, access filters, freshness and provenance.
+[S-GEN](references.md#s-gen) → **[GEN](../framework/requirements.md#gen), [RAG](../framework/requirements.md#rag)**. For generated output, capture model, prompt, configuration, output contract and fallback. With retrieval, add corpus rights, index revision, access filters, freshness and provenance.
 
 **Decision evidence.** Evaluate generation separately from retrieval. Include absent, conflicting, stale and inaccessible evidence. Compare judge results with human review and record abstention and escalation failures.
 
 ### K-MODAL
 
-[S-MODAL](references.md#s-modal) → **MODAL**. For combined or converted modalities, identify pairing assumptions, alignment, missingness and groups at risk of exclusion.
+[S-MODAL](references.md#s-modal) → **[MODAL](../framework/requirements.md#modal)**. For combined or converted modalities, identify pairing assumptions, alignment, missingness and groups at risk of exclusion.
 
 **Decision evidence.** Compare each relevant modality with the combined workflow under missing, mismatched and degraded inputs. Limit acceptance to supported combinations.
 
 ### K-AUTH
 
-[S-AUTH](references.md#s-auth) → **AUTH, PROTO**. For actions, check identity, scope, state and approval at execution outside the model. Bound time, retries and side effects. Define message, tool and peer contracts for the selected protocol.
+[S-AUTH](references.md#s-auth) → **[AUTH](../framework/requirements.md#auth), [PROTO](../framework/requirements.md#proto)**. For actions, check identity, scope, state and approval at execution outside the model. Bound time, retries and side effects. Define message, tool and peer contracts for the selected protocol.
 
 **Decision evidence.** Use inert cases for denied authority, stale approval, replay, incompatible peers, interrupted state and recovery. Inspect the audit record before authorizing a workflow. MCP is an example.
 
 ### K-RISK
 
-[S-RISK](references.md#s-risk) → **RISK**. Identify threats, privacy and rights obligations, foreseeable misuse, affected groups, human fallback and owners throughout design and operation.
+[S-RISK](references.md#s-risk) → **[RISK](../framework/requirements.md#risk)**. Identify threats, privacy and rights obligations, foreseeable misuse, affected groups, human fallback and owners throughout design and operation.
 
 **Decision evidence.** Map each material harm to prevention, detection, response, observed effectiveness and a residual-risk decision. Escalate unresolved authority or missing critical evidence.
 
+[AUTH](../framework/requirements.md#auth) applies risk controls to runtime actions.
+
 ### K-PROD
 
-[S-PROD](references.md#s-prod) → **REL, DEP, OPS**. Identify the candidate, deployment target and conditions of reliance separately. Set quality, cost, latency and reliability budgets tied to user needs.
+[S-PROD](references.md#s-prod) → **[REL](../framework/requirements.md#rel), [DEP](../framework/requirements.md#dep), [OPS](../framework/requirements.md#ops)**. Identify the candidate, deployment target and conditions of reliance separately. Set quality, cost, latency and reliability budgets tied to user needs.
 
 **Decision evidence.** Review artifact identity for release, staged exposure and recovery rehearsal for deployment, then indicators over a stated window for operational acceptance. Record outcome attribution separately.
 
 ### K-CHANGE
 
-[S-CHANGE](references.md#s-change) → **CHANGE**. For a changed dependency, population, operating envelope or retirement, find affected consumers, evidence, permissions and retained assets.
+[S-CHANGE](references.md#s-change) → **[CHANGE](../framework/requirements.md#change)**. For a changed dependency, population, operating envelope or retirement, find affected consumers, evidence, permissions and retained assets.
 
 **Decision evidence.** Verify migration or rollback, continuity, revocation, retention or disposal and handover. Identify who closes obligations and what triggers reassessment.
 
 ### K-FLOW
 
-[S-FLOW](references.md#s-flow) → **INT, REL, ADOPT**. Select integration and release strategy from team dependencies, feedback time, supported versions, reversibility and control coverage.
+[S-FLOW](references.md#s-flow) → **[INT](../framework/requirements.md#int), [REL](../framework/requirements.md#rel), [ADOPT](../framework/requirements.md#adopt)**. Select integration and release strategy from team dependencies, feedback time, supported versions, reversibility and control coverage.
 
 **Decision evidence.** Compare delay, conflict and recovery evidence against a stated need. Verify continuity of review, artifact identity and rollback across the chosen path.
 
 ### K-ADOPT
 
-[S-ADOPT](references.md#s-adopt) → **ADOPT**. For a new project, select scope, pins, owners and profiles. For an existing project, inventory the actual state, map gaps and prioritize remediation before accepting transition.
+[S-ADOPT](references.md#s-adopt) → **[ADOPT](../framework/requirements.md#adopt)**. For a new project, select scope, pins, owners and profiles. For an existing project, inventory the actual state, map gaps and prioritize remediation before accepting transition.
 
 **Design decision.** Use one [adoption entry point](project-adoption.md) to collect the applicable decisions. [Release and tag evidence](references.md#release-discovery-and-version-ordering) establishes candidate identity. Compatibility needs revision-specific review. An explicit target, a discovered update and an authorized baseline can all differ.
 
@@ -115,7 +121,7 @@ REQ owns intended use, ARCH owns trade-offs, RISK owns safeguard criteria and EV
 
 ## How engineering decisions connect
 
-The following dependencies explain the proposed methodology. They can recur within a change or across releases. Child A will formalize the methods and applicable criteria against the source register.
+The following dependencies explain the design. They can recur within a change or across releases. The Child A [lifecycle](../framework/lifecycle.md) and [decision criteria](../framework/verification-and-acceptance.md#decision-criteria) put the dependencies into practice.
 
 - A business decision and its failure costs determine the comparator, stakeholder criteria and acceptable exposure ([K-REQ](#k-req), [K-RISK](#k-risk)). If a simpler workflow suffices, record why added complexity was declined.
 - Architecture allocates quality targets and authority across people, software interfaces, knowledge sources and infrastructure. Trace data rights, freshness and representation into the experiment or retrieval design. Unavailable or unsuitable inputs can change the design or narrow the claim ([K-ARCH](#k-arch), [K-DATA](#k-data), [K-EXPERIMENT](#k-experiment)).
@@ -124,6 +130,8 @@ The following dependencies explain the proposed methodology. They can recur with
 - Compare operational signals with the original outcome and guardrails. A failed assumption can reopen design, suspend exposure or trigger rollback. Verify continuity, disposition of retained assets and revoked authority at retirement ([K-PROD](#k-prod), [K-CHANGE](#k-change)).
 
 ## Lifecycle and acceptance architecture
+
+The table below preserves the design rationale. Use the methodology's [decision criteria](../framework/verification-and-acceptance.md#decision-criteria) for project acceptance.
 
 Trace every consequential claim through **source → requirement → project applicability → design or implementation → revision-specific evidence → decision**. Use bidirectional links so a changed interface, model, policy, dependency or operating condition identifies which evidence and decisions need reassessment. Keep architecture and risk review active throughout incremental delivery.
 
@@ -146,7 +154,7 @@ An illustrative retrieval workflow starts with a need to answer only from materi
 
 ### Composable capability profiles
 
-Start with a common core of requirements, proportionate architecture, risk, evidence and adoption. Add overlays based on actual capabilities. Document applicability and required depth in the project’s adoption record.
+The table below preserves the rationale for the overlays. Use the methodology's [capability overlays](../framework/profiles.md#capability-overlays) to select applicable requirements and tailor verification. Document those decisions in the project’s adoption record.
 
 | Overlay trigger | Added engineering evidence |
 |---|---|

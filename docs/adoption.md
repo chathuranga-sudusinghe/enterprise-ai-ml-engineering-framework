@@ -69,6 +69,50 @@ The recovery session received the revised instructions through the final safegua
 
 Central governance owns repository access, review, licensing and publication. Agent governance owns development-tool permissions and safeguards. Engineering guidance addresses technical system behavior, including runtime authorization, integration choices and acceptance evidence. No adopting project must implement this repository’s branch strategy or tooling to apply the methodology.
 
+## Issue #13 Child A methodology
+
+[Issue #13](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/issues/13) implements the [technical methodology](../framework/README.md) from the approved Issue #10 research. The Owner confirmed `feat/issue-13-system-engineering-methodology` from the PR #12 integration revision `9d53badfd2d74025c981cb83d858ef69af4c0c55`. The starting worktree was clean. The scope covers the five technical documents and supporting traceability and evidence updates. Codex assisted with drafting and local documentation checks.
+
+The [inspection dispositions](migration.md#inspection-dispositions) link F01, F05 and F07 to the criteria and illustrative walkthroughs. Child B retains evidence guidance, adoption trials and modernization. Child C retains rights, citation and release readiness. No runtime evaluation, adoption trial, governance activation, or publication is evidenced by this candidate. Exact-candidate independent human review and Owner acceptance remain pending.
+
+Local checks compared the changed paths and historical crosswalk with the foundation. They checked Markdown tables, local links and fragments, and the bidirectional paths from catalogue requirements through knowledge entries to source records. The documentation walkthroughs checked the dispositions for missing capability evidence (F01), combined and skipped activities with reassessment (F05), and exposure of protected evaluation evidence during selection (F07). These checks establish internal consistency of the written methodology. They do not establish deployment readiness, policy enforcement or adoption usability.
+
+### Independent review follow-up
+
+Claude's earlier review gave a conditional pass. The worktree before corrective edits reproduced the later source-audit fingerprint beginning `e48823c0`, and its tracked diff and the five framework file hashes matched the review. The implementation fingerprint beginning `999b29eb` described an earlier snapshot. The Owner approved corrections C1, M1, L1–L6 and N1 for Issue #13. Human re-review and Owner acceptance apply to the corrected candidate.
+
+The review reported 16 requirement families. The reviewed catalogue contains 17 distinct level-two family headings in document order: REQ, ARCH, RISK, DATA, EXP, INT, EVAL, GEN, RAG, MODAL, AUTH, PROTO, REL, DEP, OPS, CHANGE and ADOPT. The correction retains all 17 and uses project criteria to identify obligations within each family.
+
+Local follow-up checks matched the file inventory, verified Markdown structure and local links, traced every family through its knowledge and source records, and checked the legacy gate destinations and the mappings used in the F01 walkthrough. The security walkthrough illustrates withholding deployment for a failed critical access control. F05 and F07 remain documentation walkthroughs. No runtime evidence resulted from the follow-up.
+
+### Candidate fingerprint procedure
+
+Run the following from the repository root after completing edits. This inventory contains the five new methodology files and four supporting updates. The script hashes each repository-relative path as UTF-8, a NUL byte, the file's raw bytes, and another NUL byte, in sorted path order. Record the resulting SHA-256 in the review handoff outside these files so recording it does not change the candidate.
+
+```bash
+python3 - <<'PY'
+from hashlib import sha256
+from pathlib import Path
+
+paths = sorted([
+    "docs/adoption.md",
+    "docs/knowledge-register.md",
+    "docs/migration.md",
+    "docs/references.md",
+    "framework/README.md",
+    "framework/lifecycle.md",
+    "framework/profiles.md",
+    "framework/requirements.md",
+    "framework/verification-and-acceptance.md",
+])
+
+digest = sha256()
+for path in paths:
+    digest.update(path.encode("utf-8") + b"\0" + Path(path).read_bytes() + b"\0")
+print(digest.hexdigest())
+PY
+```
+
 ## Issue #10 governance migration
 
 On 11 December 2026 the Owner directed migration to [v3.2.0](references.md#governance-migration) on `feat/issue-10-framework-v3-implementation` at `56672b8cccaf19846619f2638a669b2cc59cc36f`. The clean starting tree is the squash of [PR #11](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/pull/11). The initial migration covered `AGENTS.md`, `docs/adoption.md` and `docs/references.md`. The [README](../README.md#engineering-and-governance) now distinguishes the accepted bootstrap from the migration candidate.
