@@ -4,13 +4,13 @@
 
 ## Decision status
 
-On 11 December 2026 the Owner reconfirmed completion of the research, audit, gap analysis, architecture, crosswalk and implementation planning. The approved direction makes the delivered system and its intended use the unit of engineering. Counts from v2.1.0 describe the migration inventory only. Tools, provider choices and versions belong in project evidence where relevant.
+On 11 December 2026 Chathuranga Sudusinghe reconfirmed the completed research, audit, gap analysis, architecture, crosswalk and implementation plan. The resulting design centers on the delivered system and its intended use. The migration inventory records the v2.1.0 counts for historical reference. Record specific tools, providers and versions when they matter to the evidence.
 
-The S records bound the source claims. The K entries below record the engineering interpretation. The linked identifiers lead to the requirement definitions in the Child A methodology. The checks below describe methods and expected evidence. No runtime test result, deployment, adoption or release follows from this register.
+The S entries document the research findings and their limits. The K entries explain how the framework applies those findings and link to the affected requirements. The checks describe what evidence a project would need. Results and release decisions belong in the corresponding project records.
 
 ## Foundational principles
 
-The Owner approved these design principles for Issue #10 on 11 December 2026. They guide engineering decisions across the work. They prescribe no sequence, category list or document count.
+Chathuranga Sudusinghe approved these design principles for Issue #10 on 11 December 2026. Use them to choose work and evidence that fit the system.
 
 - **Research-driven methodology.** Start with the problem and available evidence. Separate source findings, their limits and the proposed adaptation. Revisit a source when its applicability changes.
 - **Integrated system engineering.** Judge the whole workflow, including people, software, data, models, infrastructure and failure paths, against the intended outcome.
@@ -23,7 +23,7 @@ The Owner approved these design principles for Issue #10 on 11 December 2026. Th
 
 ## Traceability and ownership
 
-For each consequential claim, record the source and finding, requirement ID, applicability rationale, decision owner, method, implementation revision, expected criterion, observed evidence and acceptance disposition. Index evidence by requirement and decision so a changed dependency can identify decisions to revisit. Mark a gap with its impact, owner and next action. Retain superseded and negative results.
+For each important claim, record the source and finding, requirement ID, why it applies, who can make the decision, the method, the implementation revision, the criterion, the evidence and the decision. Link evidence to requirements and decisions so you can find what needs rechecking when a dependency changes. For each gap, record the impact, who will follow up and what they need to do. Keep earlier decisions and negative results.
 
 REQ owns intended use, ARCH owns trade-offs, RISK owns safeguard criteria and EVAL owns the evaluation contract. Capability-specific checks extend these shared definitions. DATA supplies EXP and RAG with provenance. INT supplies PROTO and REL with interface and artifact identity. CHANGE follows their dependencies back to affected decisions. ADOPT records selection and exceptions.
 
@@ -121,7 +121,7 @@ REQ owns intended use, ARCH owns trade-offs, RISK owns safeguard criteria and EV
 
 ## How engineering decisions connect
 
-The following dependencies explain the design. They can recur within a change or across releases. The Child A [lifecycle](../framework/lifecycle.md) and [decision criteria](../framework/verification-and-acceptance.md#decision-criteria) put the dependencies into practice.
+These dependencies can recur within a change or across releases. The [lifecycle](../framework/lifecycle.md) and [decision criteria](../framework/verification-and-acceptance.md#decision-criteria) put them into practice.
 
 The Issue #15 refinements apply additional verified guidance through existing families. REQ and EVAL use [accessibility and user communication sources](references.md#accessibility-and-user-communication) to check the workflow people actually use. DATA and RISK apply [minimization](references.md#data-minimization) to processing and evidence without weakening authorized auditability. EVAL, GEN, RAG and AUTH use the [AI security sources](references.md#ai-security-and-adversarial-resilience) to connect representative adversarial conditions to safeguards and decisions. OPS and CHANGE use the [maintenance and alerting sources](references.md#model-maintenance-and-alert-routing) to distinguish a trigger from authorization to change or promote a candidate.
 

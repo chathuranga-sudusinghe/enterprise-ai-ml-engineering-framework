@@ -1,21 +1,16 @@
-Enterprise AI/ML Engineering Framework v2.1
+AI/ML Engineering Framework
 Copyright (c) 2026 Chathuranga Sudusinghe
 
-Licensing by content type
--------------------------
-
-Code, scripts, and automation files:
-MIT License. See LICENSE-CODE-MIT.
-
-Documentation, framework text, templates, checklists, diagrams, and case
-studies:
-Creative Commons Attribution 4.0 International (CC BY 4.0). See
-LICENSE-DOCS-CC-BY-4.0.
-
-Suggested attribution
----------------------
+Historical attribution
+----------------------
 
 "Based on the Enterprise AI/ML Engineering Framework by Chathuranga
 Sudusinghe."
 
-When adapting the material, also indicate that changes were made.
+The v3 methodology adapts material from the v2.1.0 edition. The earlier
+release remains available under its original MIT and CC BY 4.0 terms.
+Its original notices and citation are preserved at this commit:
+https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/tree/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0
+
+When reusing or adapting the historical edition, follow its applicable
+license and indicate changes where required.

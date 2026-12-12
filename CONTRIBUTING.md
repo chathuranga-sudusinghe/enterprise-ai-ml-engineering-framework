@@ -1,8 +1,6 @@
 # Contributing
 
-Contributions that make the AI/ML Engineering Framework clearer and easier to apply are welcome.
-
-This public repository provides engineering guidance. Use the applicable standards and consult your organization's governance, security, privacy and regulatory requirements when applying it.
+Contributions that make the AI/ML Engineering Framework clearer and easier to apply are welcome. Explain the engineering problem and give readers enough evidence to assess the advice.
 
 ## Useful contributions
 
@@ -16,31 +14,25 @@ Useful contributions include:
 
 For a defect or documentation problem, identify the affected file or section, observed behavior, expected result and impact. For an improvement or feature proposal, explain the use case, suggested change, affected requirements or templates, alternatives and trade-offs. Use a blank issue when the shared form does not fit and the chooser offers that option.
 
-Use the [project security policy](SECURITY.md) and the [account’s private reporting guidance](https://github.com/chathuranga-sudusinghe/.github/blob/dev/SECURITY.md) for sensitive reports. Keep confidential material out of issues and pull requests. See the [template decision](docs/adoption.md#github-community-templates) for the source of the shared prompts.
+Use the [project security policy](SECURITY.md) for sensitive reports. Keep confidential material out of issues and pull requests. The [adoption record](docs/adoption.md#github-community-templates) identifies the shared issue and pull request templates.
 
 ### Project-specific reporting
 
-For unsafe framework guidance or examples, send a sanitized summary through the private route. Identify the affected file or revision, likely impact and a safe example if available. Report issues confined to a third-party system to its maintainer. For conduct concerns, use the [account conduct reporting and escalation routes](https://github.com/chathuranga-sudusinghe/.github/blob/dev/CODE_OF_CONDUCT.md). The [local conduct policy](CODE_OF_CONDUCT.md) describes moderation in this project.
+For unsafe guidance or examples, send a sanitized summary through the private route. Include the affected file or revision, likely impact and a safe example if available. Report issues confined to a third-party system to its maintainer. Use the [code of conduct](CODE_OF_CONDUCT.md) for conduct concerns and escalation.
 
 ## Contribution principles
 
-- Prefer practical evidence and clear engineering guidance over buzzwords.
-- Do not overclaim maturity, readiness, safety, compliance, or general applicability.
-- Explain the engineering decision and verification criteria before suggesting an example. Avoid prescribing a document layout or duplicating a shared GitHub form.
-- Write original content. Do not copy text from external frameworks or publications.
-- Keep framework content clear, reusable, and understandable across different organizations and regions.
-- Respect licensing, copyright, citation, and attribution requirements.
-- Keep changes focused and avoid unrelated restructuring.
-- Distinguish requirements from examples or optional guidance.
-- Disclose material AI assistance and describe how a person verified the work in the applicable contribution review or project disclosure record. Include factual tool names when they clarify the evidence or meet a disclosure requirement, and follow the project’s disclosure and confidentiality requirements.
+- Explain the engineering decision, the evidence needed to verify it and where the advice applies. Distinguish requirements from optional examples and allow equivalent project records.
+- Match claims about maturity, readiness, safety or compliance to the available evidence. Label hypothetical results and state important limits.
+- Write original text, cite material sources and preserve required attribution. Respect licensing and copyright.
+- In the contribution review or applicable disclosure record, describe material AI assistance and the human checks. Name tools when they clarify the evidence or are required. Follow applicable confidentiality rules.
 
 ## Suggested workflow
 
 1. Confirm the issue, acceptance criteria and scope before implementation. External contributors can propose changes from a fork. For work in the upstream repository, use the issue branch confirmed by Chathuranga Sudusinghe.
-2. Follow the applicable operating instructions. For AI-assisted work, consult the [governance adoption record](docs/adoption.md) for the approved bootstrap, applicable safeguards and verification status. The [candidate `AGENTS.md`](AGENTS.md) documents the proposed project instructions.
-3. Keep changes focused. Update affected documentation, templates or checklists within scope. Record material sources in the [reference register](docs/references.md).
-4. Review Markdown, links, headings and formatting. Record applicable checks, results, trade-offs and limitations.
-5. Prepare implementation pull requests for `dev`. Include the actual issue with a non-closing reference such as `Refs #10`. Keep `main` for approved stable releases. Chathuranga Sudusinghe verifies the applicable reviews, checks and acceptance criteria before merging or closing the issue.
+2. Follow the [repository operating instructions](AGENTS.md). The [adoption record](docs/adoption.md#governing-baselines) identifies the accepted baseline and pending update.
+3. Update the affected guidance within scope. Record material sources in the [reference register](docs/references.md), and document checks, results, trade-offs and limits.
+4. Target implementation pull requests to `dev` with a non-closing reference to the relevant issue, such as `Refs #10`. Follow the [existing independent human review procedure](docs/adoption.md#owner-verification-of-branch-and-tag-protection) while replacement review activation is pending. Chathuranga Sudusinghe verifies reviews, checks and acceptance before merging or closing the issue. The `main` branch serves approved stable releases.
 
 ## Review checklist
 
@@ -70,13 +62,8 @@ Version numbers identify public releases of the framework and its supporting mat
 
 The v2.1.0-to-v3.0.0 transition changes how teams select applicable engineering obligations and connect evidence to acceptance decisions. Review the [migration crosswalk](docs/migration.md#legacy-disposition) against the active baseline before adopting a published v3 release. Existing approval and recovery records remain useful within their verified scope.
 
-For a public release, record the date, notable changes, affected versions and migration implications in [CHANGELOG.md](CHANGELOG.md) and the release record. Update relevant version references and preserve accurate licensing and attribution. The [historical versioning guide](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/VERSIONING.md) records the original release-line examples.
+Prepare the dated changelog and citation for the approved edition. In the release notes, record notable changes, affected versions, migration implications, verification, limitations and licensing. Publish from the accepted commit on `main` under the [release procedure](docs/adoption.md#release-acceptance-and-publication). The [historical versioning guide](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/VERSIONING.md) records the original release-line examples.
 
 ## Licensing
 
-By contributing, you agree that your contribution may be distributed under the repository's applicable license:
-
-- Code, scripts, and automation files: MIT License
-- Documentation, framework text, templates, checklists, diagrams, and case studies: Creative Commons Attribution 4.0 International (CC BY 4.0)
-
-Contributors must have the right to submit their work. Where attribution is required, include it clearly and indicate material adaptations.
+For this edition, contributions intentionally submitted for inclusion are subject to §5 of the [Apache License 2.0](LICENSE). Submit material you have the right to contribute. Identify any third-party material, its applicable terms and permissions, required notices, and changes. See [NOTICE](NOTICE) for project attribution and the [migration record](docs/migration.md#rights-and-retirement) for historical grants.
