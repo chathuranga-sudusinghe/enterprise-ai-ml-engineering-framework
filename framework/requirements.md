@@ -2,7 +2,7 @@
 
 The catalogue defines technical obligations for the intended system. Select applicable requirements using the [profiles](profiles.md). Each catalogue ID identifies a family. Give each applicable obligation a project criterion with a stable identifier or link and stated check conditions. Record partial applicability at that level so a failure or exception can be traced to the affected obligation and decision. Revisit applicability and the criteria when the intended use, design, risks or operating conditions change.
 
-For a consequential claim, link the source finding and its limits through the framework rationale, requirement ID, applicability, design or implementation, criterion, observed evidence and decision. Links must work in both directions. Record the assessed revision, method, limitations, owner and disposition so reviewers can follow the chain from a failed check back to the affected decision, or from a changed dependency forward to evidence that needs renewal. The [knowledge register](../docs/knowledge-register.md#traceability-and-ownership) interprets the findings in the [source register](../docs/references.md#engineering-sources-for-issue-10). The requirements below are framework adaptations.
+For an important claim, link the source finding and its limits to the framework rationale, requirement ID, applicability, design or implementation, criterion, observed result and decision. Make the links work in both directions. Record the version assessed, how it was checked, the limits of the result, who was responsible and what was decided. That record helps reviewers trace a failed check back to the affected decision or identify which evidence a dependency change makes stale. These requirements apply the [research findings](../docs/references.md#engineering-sources-for-issue-10) as explained in the [design rationale](../docs/knowledge-register.md#traceability-and-ownership).
 
 Each verification prompt describes evidence to inspect or produce under the project's applicable authority. Use the [decision criteria](verification-and-acceptance.md#decision-criteria) to assess the result. Reuse existing artifacts and retain negative and superseded results. Every example template is optional.
 
@@ -56,7 +56,7 @@ Breck et al. describe pipelines that can keep running despite unexpected inputs 
 
 **Comparators and experiments** · [K-EXPERIMENT](../docs/knowledge-register.md#k-experiment)
 
-Choose a credible simple comparator or current process. Define the comparison contract before interpreting results. Include the hypothesis, comparable populations, splits, metrics, constraints and stopping criteria. Record relevant versions, configuration, variation, compute, deviations and reasons for added complexity. Apply independent confirmation through [EVAL](#eval).
+Choose a credible simple comparator or current process. Define the comparison contract before interpreting results. Include the hypothesis, comparable populations, splits, metrics, constraints and stopping criteria. Record relevant versions, configuration, variation, compute, deviations and reasons for added complexity. Apply the [EVAL](#eval) protected confirmation provisions when development or candidate selection could bias a confirmatory claim.
 
 **Verify.** Check whether inputs, conditions and measurement support comparison and reproduction. Retain adverse and inconclusive results. Limit conclusions when material differences or uncertainty remain.
 
@@ -192,7 +192,7 @@ Lifecycle guidance places AI work within the broader system lifecycle. ML mainte
 
 **Applicability and accountable adoption** · [K-ADOPT](../docs/knowledge-register.md#k-adopt) · [K-FLOW](../docs/knowledge-register.md#k-flow)
 
-Use the [unified adoption entry point](../docs/project-adoption.md) to select applicable guidance, resolved versions, owners and verification boundaries. Record the common core and overlays, consequential exclusions and reasons, and reassessment triggers. For existing projects, inventory the current state and assign gaps, migrations and unresolved obligations before accepting transition.
+Use the [adoption guide](../docs/project-adoption.md) to choose applicable guidance, verify the versions and identify who is responsible and what can be checked. Record the core requirements and overlays that apply, the reasons for significant exclusions and when to reconsider them. For an existing project, document the current state and assign responsibility for gaps, migration work and open requirements before accepting the transition.
 
 Before a material engineering decision, verify the applicable authoritative source or reuse recorded verification when its relevance and currency still hold. Record the source version or edition, section, verification date, applicability and limits. Recheck when the relevant capability, risk, obligation or source changes.
 

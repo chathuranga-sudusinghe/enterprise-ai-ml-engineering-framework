@@ -1,36 +1,34 @@
 # Project adoption
 
-**Start here with one request:** “Prepare adoption of the AI/ML Engineering Framework for this project.” The destination and its existing records supply the context. An authorized preparer follows this guide once, discovers the applicable sources and returns a consolidated decision with links to the project’s evidence. The project's accountable approver resolves material uncertainties and decides approvals within the applicable authority.
+Use this guide to adopt the framework in a new project or assess a change to an existing one. Have an authorized person or tool check the applicable guidance and versions, and bring the proposal and evidence together for the person who can approve adoption.
 
-This guide belongs to the [v3 development candidate](migration.md). Record the guide revision separately from the selected engineering release. Opening a link does not execute a lookup. A person or authorized tool initiates preparation. The [optional resolver](#read-only-resolver) automates public release and commit discovery without installing anything in the destination.
+Check the [release status](../README.md#release). Record this guide's revision separately from the engineering release you select. For unpublished guidance, follow the [preview procedure](#review-unreleased-methodology). The [optional resolver](#read-only-resolver) can check public release tags and commits without installing anything in the project.
 
-Use your existing records or the [optional adoption example](../templates/project-adoption-record.md). Adapt, combine, replace or omit the examples. A traceable decision may span several systems. Preserve the evidence required by the applicable authorities, including exact pins, regardless of format. See [evidence without a prescribed format](knowledge-register.md#evidence-without-a-prescribed-format).
-
-Existing project evidence can satisfy the v3 methodology without a template, prescribed format or fixed set of artifacts. Use the [v2.1.0 crosswalk](migration.md#template-crosswalk) when mapping evidence previously recorded on a retired form.
+Use existing project records. Adapt or omit the [optional adoption example](../templates/project-adoption-record.md) as needed. Link evidence wherever it is maintained, including exact versions and any evidence required by the applicable policies. The [v2.1.0 crosswalk](migration.md#template-crosswalk) shows how to reuse evidence from retired forms.
 
 ## Decide what applies
 
-Start with the destination revision, ownership, intended behavior, existing approvals and use of development assistants. Assess the three rows together. For projects within the central policy's scope, consider all three automatically. Record a reason for any exclusion. If scope is unclear, report the affected decision and continue independent checks.
+Start with the project revision, responsibilities, intended behavior, existing approvals and use of development assistants. For projects covered by the central policy, consider all three sources together and explain any exclusions. If scope is unclear, flag the affected decision and continue checks that can proceed independently.
 
-| Key and discovery source | When applicable | What the preparer extracts at the resolved commit |
+| Key and release source | When applicable | What to read at the verified commit |
 | --- | --- | --- |
 | [engineering](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/releases) | Material AI/ML behavior, deliverables or claims, including evaluation, or voluntary methodology use | Released engineering methods, applicability, evidence, decision criteria and migration limits |
 | [agent](https://github.com/chathuranga-sudusinghe/ai-agent-governance-framework/releases) | Covered AI assistance during engineering, review or validation | Project adoption procedure, core safeguards, applicable tool guidance and verification needs |
 | [central](https://github.com/chathuranga-sudusinghe/.github/releases) | Projects within the personal repository policy’s scope | Governance, setup and pending-adoption procedures, rights, review and publication boundaries |
 
-This guide coordinates the request. Central governance remains the policy authority for covered projects. Use the applicable central policy to confirm the assessment and the selected agent procedure to prepare local instructions. A reference back to this framework identifies technical responsibilities. Reuse the same record and resolved revision rather than starting another discovery cycle.
+For covered projects, use the central policy to confirm scope and the selected AI-use procedure to prepare local instructions. Reuse the verified versions and the same adoption record when the sources refer to each other.
 
-External teams default to engineering alone and use their own governance, platform and tools. Only add companion sources if expressly adopted. Developing a prediction service without assistants still calls for system evidence. Using an assistant on ordinary software does not by itself trigger product AI requirements. Runtime action controls and development permissions require distinct checks.
+External teams can use the engineering guidance with their own platform, tools and policies. Include companion sources when expressly adopted. Assess the system's runtime behavior and action permissions separately from development-tool use. A prediction service needs system evidence, and an assistant used to build ordinary software calls for development-tool checks where applicable.
 
 ## Resolve versions
 
-Optional inputs are exact release tags keyed by `engineering`, `agent` or `central`. A missing key means automatic discovery. An active pin is a comparison baseline, never an implicit override. Flag selections outside the assessed scope.
+You can request an exact release tag for each applicable source using `engineering`, `agent` or `central`. Discover the latest stable release for any omitted source in scope. Use the active pin for comparison and flag any selection outside the assessed scope.
 
 1. For each applicable repository, use an authorized reader to enumerate the complete published release inventory, including pagination. Keep publication evidence and retrieval time. Exclude drafts, unpublished entries, prereleases, branch heads and tags without releases.
 2. For automatic selection, interpret **latest stable** as the highest numeric SemVer major, minor and patch among eligible releases. Accept an optional lowercase `v` tag prefix. Reject malformed cores, leading zeroes and prerelease suffixes even when GitHub labels the release stable. Build metadata does not rank versions. Report equal highest precedence as ambiguous unless an exact tag selects one. Never infer order from dates, response order or a branch name.
 3. For an explicit selection require the exact published stable tag, including prefix and metadata. An unavailable, ineligible or unverifiable choice stays blocked. Do not change a requested tag, downgrade an incompatible candidate or substitute a different repository. Report the highest stable alternatives separately for upgrade awareness.
 4. Verify the active pin independently, even when selecting a different candidate. Distinguish a missing or ineligible release from a moved or unreadable tag. Read the exact `refs/tags/<tag>` reference for each distinct tag. Follow annotated tag objects to a commit and verify the full commit identifier against that repository. Reject other targets, partial results, inconsistent identities and a changed target for an active tag. Preserve the release URL, original tag and commit. Use commit-addressed documents thereafter.
-5. Report each unresolved input, failed read or conflict with the affected operation and evidence needed. A partial set cannot be accepted as a complete applicable bundle. Repeat affected checks before approval if the source or destination changed. See [source limitations](references.md#release-discovery-and-version-ordering).
+5. For each failed lookup or unresolved conflict, state which decision it blocks and what evidence would resolve it. Keep adoption pending until all required releases are verified. Repeat affected checks before approval if the source or project changed. See [source limitations](references.md#release-discovery-and-version-ordering).
 
 ### Review unreleased methodology
 
@@ -38,11 +36,13 @@ Record the exact development revision or worktree fingerprint as **preview only*
 
 Where an applicable policy specifies a pending-adoption procedure, use it. Otherwise, record the unavailable edition, affected work, interim restrictions, accountable person and the event that will reopen selection. Recheck publication, the exact revision and affected evidence before approving adoption.
 
-## Prepare a single candidate
+<a name="prepare-a-single-candidate"></a>
+
+## Prepare the adoption proposal
 
 ### New project
 
-Establish intended use, affected people, measurable outcomes, constraints, a credible alternative and risks. Select applicable requirements from the resolved edition. Connect a consequential requirement to design, verification evidence and an acceptance owner. Choose an [integration strategy](knowledge-register.md#integration-strategy-selection) compatible with the destination’s controls. Identify who may approve release, deployment and operational reliance.
+Establish intended use, affected people, measurable outcomes, constraints, a credible alternative and risks. Select applicable requirements from the verified edition. Connect an important requirement to the design, its verification evidence and the person who can accept the result. Choose an [integration strategy](knowledge-register.md#integration-strategy-selection) that fits the project’s controls. Identify who may approve release, deployment and operational reliance.
 
 Reuse the backlog, design records or reviews you already have to prepare this decision. The [v3 evidence example](../framework/evidence.md#worked-example) illustrates a trace from a criterion to a result and decision. Apply the criteria of the selected stable edition for adoption, or the exact preview edition for an explicitly unreleased review.
 
@@ -54,22 +54,22 @@ Use an existing change or migration review if it already records impact, evidenc
 
 ### Instructions and community defaults
 
-Where agent governance applies, inspect the existing root and scoped instruction chain. Derive a proposed `AGENTS.md` or minimal migration diff from the selected agent release. Include its immutable authority, local roles and approvals, allowed tasks and checks, protected inputs and paths, stop conditions, disclosure, review and recovery references. Preserve stricter local safeguards. Resolve conflicts before affected use. Verify representative fresh-session loading and effective technical boundaries independently under the selected procedure. An unverified assistant cannot authorize its own bootstrap.
+Where agent governance applies, inspect the existing root and scoped instruction chain. Derive a proposed `AGENTS.md` or minimal migration diff from the selected agent release. Include its commit-pinned authority, local roles and approvals, allowed tasks and checks, protected inputs and paths, stop conditions, disclosure, review and recovery references. Preserve stricter local safeguards. Resolve conflicts before affected use. Verify representative fresh-session loading and effective technical boundaries independently under the selected procedure. An unverified assistant cannot authorize its own bootstrap.
 
 For eligible GitHub destinations, inspect account ownership, public defaults, actual default branches and local issue, chooser and PR overrides. Compare security and support routes. Prefer [inherited community templates](references.md#github-template-inheritance) where compatible. Verify the chooser, links and PR prefill without submitting. Record a needed exception for approval. Local instructions, engineering templates and licenses do not transfer through this mechanism.
 
 ## Compatibility and updates
 
-| Check on the exact candidate | Evidence required to proceed |
+| Check the proposed versions and project changes | Evidence required to proceed |
 | --- | --- |
 | Central policy ↔ destination | Scope, effective policy, permitted releases, rights, review and activation conditions agree with local authority. |
 | Central policy ↔ agent governance | Applicable instructions and permissions preserve mandatory controls on the intended paths. Resolve any conflicting approval or delegation rule. |
-| Engineering ↔ governance | The selected engineering edition supplies the claimed methods. Required checks have authorized performers and evidentiary support. Assign restricted execution to the responsible human. |
+| Engineering ↔ governance | The selected edition supports the proposed methods. Identify who may run each required check and what evidence they must collect. Assign restricted checks to the person authorized to run them. |
 | Candidate ↔ active baseline | Identify changed requirements, consumers, invalidated evidence, transition tests and a restorable prior state. |
 
-Record supported, conflicting, unverified or inapplicable for each relevant check with the decisive section and reason. Matching numbers or successful API responses cannot prove compatibility. Retain existing safeguards, isolate conflicts and route unresolved decisions to the relevant authority. Never infer permission from the candidate. Handle an unavailable required release as [pending](#review-unreleased-methodology).
+For each check, record the source section, reason and result. A result can be supported, conflicting, unverified or inapplicable. Assess what the source actually requires and how it applies to this project. Retain existing safeguards, refer unresolved conflicts to the person who can decide them and keep [adoption pending](#review-unreleased-methodology) if a required release is unavailable. A proposal does not authorize changes.
 
-Return one consolidated candidate with exact pins, proposed changes, evidence, restrictions and decisions needed. Read-only preparation may produce a draft in chat. Save the record and apply proposed files only within approved scope. Keep deletions, settings, credentials, enforcement changes and publication with their authorized operators. Obtain applicable independent review and explicit acceptance of the exact snapshot. Record activation separately, with its date and rollback route. Reassess the affected rows when a release, capability, risk or obligation changes.
+Bring the exact versions, proposed changes, evidence, restrictions and open decisions together in one proposal. Read-only preparation can return a draft in chat. Save records and apply files only within the approved scope. Leave deletions, settings, credentials, enforcement changes and publication to the people authorized to handle them. Obtain any required independent review and explicit acceptance of the exact revision. Record activation separately with its date and recovery plan. Reassess the affected decisions when a release, capability, risk or obligation changes.
 
 ## Read-only resolver
 
