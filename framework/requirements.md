@@ -94,7 +94,9 @@ Identify the model or service, prompts or instructions, settings, output contrac
 
 Keep untrusted user input, retrieved content and tool output within their data roles. Prevent embedded instructions from overriding trusted system instructions or authorizing actions. Validate generated output before a downstream component interprets it or uses it to act.
 
-**Verify.** Assess task success, unsupported output and applicable safety, abstention and fallback behavior. Exercise direct and indirect prompt-injection cases where applicable and verify that untrusted instructions cannot grant authority or bypass downstream controls. When automated judges supply decision evidence, check their agreement and relevant failure modes against suitable human judgments.
+Keep credentials and secrets outside model-visible context. Enforce critical safeguards independently of hidden instructions. Where uncontrolled inference could materially affect cost or availability, enforce resource limits and define safe behavior when they are reached.
+
+**Verify.** Assess task success, unsupported output and applicable safety, abstention and fallback behavior. Exercise direct and indirect prompt-injection cases where applicable and verify that untrusted instructions cannot grant authority or bypass downstream controls. Inspect the context assembly for excluded secrets and check applicable resource limits and limit-hit behavior under approved conditions. When automated judges supply decision evidence, check their agreement and relevant failure modes against suitable human judgments.
 
 NIST describes how generative AI risks can vary with context. In the RAG setting studied by ARES, the authors use human annotations to account for prediction errors from automated judges. The framework applies these findings through task-specific checks and local validation of any automated judge used as decision evidence. [S-GEN](../docs/references.md#s-gen) · [AI security and adversarial resilience sources](../docs/references.md#ai-security-and-adversarial-resilience)
 
