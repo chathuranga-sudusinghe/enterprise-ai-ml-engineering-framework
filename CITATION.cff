@@ -1,16 +1,20 @@
 cff-version: 1.2.0
-message: "If you cite the v3.0.0 candidate before publication, include the exact revision you used."
+message: "Cite the published v3.0.0 edition using this record. For development material, include the exact revision."
 title: "AI/ML Engineering Framework"
 version: "3.0.0"
+date-released: "2026-12-12"
 authors:
   - family-names: "Sudusinghe"
     given-names: "Chathuranga"
 license: Apache-2.0
 repository-code: "https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework"
+url: "https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/releases/tag/v3.0.0"
 preferred-citation:
   type: manual
   title: "AI/ML Engineering Framework"
   version: "3.0.0"
+  year: 2026
+  url: "https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/v3.0.0/framework/README.md"
   authors:
     - family-names: "Sudusinghe"
       given-names: "Chathuranga"

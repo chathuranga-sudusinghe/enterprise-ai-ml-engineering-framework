@@ -108,8 +108,8 @@ External teams can adopt the engineering methodology independently under their o
 
 ## Releases and contributions
 
-- **Stable release.** [v2.1.0](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/releases/tag/v2.1.0), with its [commit-pinned release tree](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/tree/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0).
-- **Preview.** v3.0.0 release readiness is tracked in [Issue #18](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/issues/18) under [Issue #10](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/issues/10). See the [unreleased changes](CHANGELOG.md#unreleased) and [migration guide](docs/migration.md#what-changes-for-adopters).
+- **v3.0.0.** See the [changelog](CHANGELOG.md#300---2026-12-12) and [migration guide](docs/migration.md#what-changes-for-adopters). The [v3.0.0 release page](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/releases/tag/v3.0.0) becomes available upon publication. [Issue #18](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/issues/18) tracks release preparation under [Issue #10](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/issues/10).
+- **v2.1.0.** See the [published release](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/releases/tag/v2.1.0) and its [commit-pinned release tree](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/tree/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0).
 
 Use the [contribution guide](CONTRIBUTING.md) to report documentation problems or propose changes. Follow the [security policy](SECURITY.md) for private reporting.
 
@@ -121,7 +121,7 @@ Chathuranga Sudusinghe created and maintains the framework and leads its researc
 
 ## Licensing
 
-The project material in the v3.0.0 candidate is licensed under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for copyright and historical attribution.
+The v3.0.0 project material is licensed under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for copyright and historical attribution.
 
 The published v2.1.0 edition retains its original [MIT](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/LICENSE-CODE-MIT) and [CC BY 4.0](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/LICENSE-DOCS-CC-BY-4.0) terms.
 
@@ -131,7 +131,7 @@ For material from the historical edition, preserve applicable notices and change
 
 > Based on the Enterprise AI/ML Engineering Framework by Chathuranga Sudusinghe.
 
-Use [CITATION.cff](CITATION.cff) and the exact revision when citing the v3 preview. The [historical citation](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/CITATION.cff) records the published v2.1.0 edition.
+Use [CITATION.cff](CITATION.cff) to cite the v3.0.0 edition. When citing development material, include the exact revision. The [historical citation](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/CITATION.cff) records the published v2.1.0 edition.
 
 ## Disclaimer
 
