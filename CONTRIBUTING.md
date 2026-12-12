@@ -9,14 +9,18 @@ This public repository provides engineering guidance. Use the applicable standar
 Useful contributions include:
 
 - Documentation improvements
-- Clearer explanations of engineering rules
-- Practical template or checklist improvements
+- Clearer explanations of engineering requirements
+- Practical improvements to evidence guidance or optional adoption examples
 - Short, technology-independent examples of engineering decisions
 - Typo, grammar, link, and formatting fixes
 
 For a defect or documentation problem, identify the affected file or section, observed behavior, expected result and impact. For an improvement or feature proposal, explain the use case, suggested change, affected requirements or templates, alternatives and trade-offs. Use a blank issue when the shared form does not fit and the chooser offers that option.
 
 Use the [project security policy](SECURITY.md) and the [account’s private reporting guidance](https://github.com/chathuranga-sudusinghe/.github/blob/dev/SECURITY.md) for sensitive reports. Keep confidential material out of issues and pull requests. See the [template decision](docs/adoption.md#github-community-templates) for the source of the shared prompts.
+
+### Project-specific reporting
+
+For unsafe framework guidance or examples, send a sanitized summary through the private route. Identify the affected file or revision, likely impact and a safe example if available. Report issues confined to a third-party system to its maintainer. For conduct concerns, use the [account conduct reporting and escalation routes](https://github.com/chathuranga-sudusinghe/.github/blob/dev/CODE_OF_CONDUCT.md). The [local conduct policy](CODE_OF_CONDUCT.md) describes moderation in this project.
 
 ## Contribution principles
 
@@ -46,13 +50,27 @@ Before opening a pull request, confirm that:
 - [ ] The change is focused and does not include unrelated edits.
 - [ ] Claims are proportionate to the available evidence.
 - [ ] No third-party wording has been copied without permission.
-- [ ] Framework terminology and lifecycle stages remain consistent.
+- [ ] Framework terminology, lifecycle decisions and evidence references remain consistent.
 - [ ] Relevant documentation, templates, or checklists are updated.
 - [ ] Examples distinguish observed results from hypothetical outcomes and permit equivalent evidence in other formats.
 - [ ] Licensing and attribution requirements are respected.
 - [ ] Markdown structure, links, and formatting have been reviewed.
 
 Maintainers may request revisions to improve clarity, scope, evidence, consistency, or licensing compliance.
+
+## Framework versioning
+
+Version numbers identify public releases of the framework and its supporting materials. Classify proposed changes by what adopting projects must do.
+
+| Change | Compatibility impact |
+| --- | --- |
+| Correction | Wording, links or minor example refinements that preserve the existing obligations, applicability and evidence expectations. |
+| Compatible extension | New optional examples or guidance that leaves existing adoption decisions valid. |
+| Change requiring migration | Restructured lifecycle decisions or changed requirements, applicability, acceptance or evidence expectations that require adopters to reassess prior decisions. |
+
+The v2.1.0-to-v3.0.0 transition changes how teams select applicable engineering obligations and connect evidence to acceptance decisions. Review the [migration crosswalk](docs/migration.md#legacy-disposition) against the active baseline before adopting a published v3 release. Existing approval and recovery records remain useful within their verified scope.
+
+For a public release, record the date, notable changes, affected versions and migration implications in [CHANGELOG.md](CHANGELOG.md) and the release record. Update relevant version references and preserve accurate licensing and attribution. The [historical versioning guide](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/VERSIONING.md) records the original release-line examples.
 
 ## Licensing
 

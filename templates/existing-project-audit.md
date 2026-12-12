@@ -1,21 +1,20 @@
 # Existing project audit — optional example
 
-Use only where comparison with an active baseline is useful. Refer to existing pins and approval evidence. See the [existing-project procedure](../docs/project-adoption.md#existing-project). Adapt, combine, replace or omit this example while preserving verifiable evidence.
+Use this example when a migration has changes that need separate impact and restoration review. A project change review can serve the same purpose. Link its result from the [optional adoption record](project-adoption-record.md) or your existing adoption decision. [Existing-project procedure](../docs/project-adoption.md#existing-project)
 
-- Project revision, assessment date, owners and candidate record:
-- Active decisions, instruction chain, control coverage and approved exceptions:
-- Known-good configuration and recovery evidence:
-- Existing deliverables, consumers, constraints and adverse findings:
+- Assessed revision, date and transition owner:
+- Link to the active baseline, prior approvals and the proposed adoption decision:
+- Known-good recovery point and evidence that it can be restored:
 
 ## Change assessment
 
-| Source or obligation | Active behavior and evidence | Proposed difference and reason | Affected claim, capability or consumer | Coverage and evidence to recheck |
+| Affected obligation or decision | Change and reason | Affected claim or consumer | Prior evidence still valid or invalidated | Recheck needed |
 | --- | --- | --- | --- | --- |
 | Engineering and acceptance criteria | | | | |
 | Agent authority and instruction migration | | | | |
 | Repository policy and template overrides | | | | |
 
-Distinguish upgrades, requested downgrades, equal-precedence tag changes, missing or ineligible releases, and moved or unverified references. Mark coverage as covered, partial, missing or inapplicable with reasons. Distinguish untested settings from observed behavior.
+Use the adoption decision to record pin resolution, eligibility and approval. In the assessment, record why prior evidence still applies or needs renewal, including gaps, adverse results and any change that would invalidate the recovery point.
 
 ## Transition and restoration
 
@@ -25,5 +24,5 @@ Distinguish upgrades, requested downgrades, equal-precedence tag changes, missin
 
 - Prioritized work and explicitly deferred changes:
 - Preserved evidence, invalidated results and affected decisions:
-- Compatibility recommendation, remaining blockers and next review trigger:
-- Link to transition authority and the final decision:
+- Readiness recommendation, remaining blockers and next review trigger:
+- Link to the adoption decision that records the accountable outcome:

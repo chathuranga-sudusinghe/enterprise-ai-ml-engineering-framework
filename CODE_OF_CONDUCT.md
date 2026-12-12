@@ -32,8 +32,4 @@ Moderation decisions should be fair, proportionate, and focused on community saf
 
 ## Reporting
 
-Concerns may be reported privately to the maintainer:
-
-**Chathuranga Sudusinghe**
-
-A private contact route should be used when available. Reports will be handled with reasonable care and confidentiality, subject to practical and legal limits.
+Use the private maintainer contact in the [account code of conduct](https://github.com/chathuranga-sudusinghe/.github/blob/dev/CODE_OF_CONDUCT.md). Share a brief summary and safe links, and request a secure channel before including sensitive material. If the contact is implicated or the route is unsafe, use the escalation route in that policy. Reports will be handled with reasonable care and confidentiality, subject to practical and legal limits.

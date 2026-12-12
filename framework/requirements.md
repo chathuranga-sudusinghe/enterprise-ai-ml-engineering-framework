@@ -12,9 +12,11 @@ Each verification prompt describes evidence to inspect or produce under the proj
 
 Define the decision or workflow, affected people, the current process, intended and excluded uses, responsibilities and material constraints. Specify measurable outcome criteria and guardrails for failure costs and harms. Where relevant, allocate cost, latency, capacity and reliability budgets. Define how the outcome would be measured against current practice and who owns each claim.
 
-**Verify.** Trace a stakeholder need to a design choice and a measurable check, then back from the check to the intended decision. Return criteria with unclear populations, ownership or measurement to discovery.
+For user-facing workflows, identify applicable accessibility requirements and how users and affected people will learn the intended uses, material limitations and available help, fallback or recourse. Specify when disclosure of AI use is warranted by context, risk or applicable obligations.
 
-Lifecycle and requirements guidance connects stakeholder needs to engineering work. The outcome and guardrail criteria are the framework’s application of that connection. [S-REQ](../docs/references.md#s-req)
+**Verify.** Trace a stakeholder need to a design choice and a measurable check, then back from the check to the intended decision. Check applicable accessibility criteria on representative end-to-end workflows, including fallback where relevant. Verify that the intended audience can find and use the relevant notices and reporting or recourse routes. Return criteria with unclear populations, ownership or measurement to discovery.
+
+Lifecycle and requirements guidance connects stakeholder needs to engineering work. The outcome and guardrail criteria are the framework’s application of that connection. Select relevant accessibility criteria for the actual interface and tailor disclosure and recourse to the use. [S-REQ](../docs/references.md#s-req) · [Accessibility and user communication sources](../docs/references.md#accessibility-and-user-communication)
 
 ## ARCH
 
@@ -32,11 +34,11 @@ Architecture description and scenario-based trade-off analysis serve different p
 
 Identify material threats, foreseeable misuse, privacy and rights obligations, affected groups and harms. Assign prevention, detection, response and human fallback. Specify the approved operating envelope and the conditions for stopping or escalating. Record residual risks and who can accept them.
 
-Review access to sensitive data, services and environments. Apply least privilege to people, service identities and workloads. Define how credentials and secrets are stored, distributed, rotated and revoked. Specify security events to record, how logs are protected from unauthorized access or modification, and retention and authorized deletion criteria for sensitive data and logs. Apply [AUTH](#auth) where the system can take actions.
+Review access to sensitive data, services and environments. Apply least privilege to people, service identities and workloads. Define how credentials and secrets are stored, distributed, rotated and revoked. Specify security events to record. Limit personal data in telemetry, logs and shared evidence to what the documented purpose requires while preserving necessary auditability. Protect logs from unauthorized access or modification and set retention and authorized deletion criteria. Apply [AUTH](#auth) where the system can take actions.
 
-**Verify.** Trace each material harm to its criteria, controls and observed effectiveness. Review access grants and denial cases, the applicable credential lifecycle and security-log evidence, and whether retention and deletion controls work as specified. Redact secrets and sensitive data from verification evidence. Escalate unresolved authority and missing or failed critical safeguards before authorizing the affected use.
+**Verify.** Trace each material harm to its criteria, controls and observed effectiveness. Review access grants and denial cases, the applicable credential lifecycle and security-log evidence, and whether minimization, retention and deletion controls work as specified. Redact secrets and sensitive data from verification evidence. Escalate unresolved authority and missing or failed critical safeguards before authorizing the affected use.
 
-Contextual AI risk management and secure development guidance support selecting safeguards and reviewing their effectiveness for the intended use. [S-RISK](../docs/references.md#s-risk)
+Contextual AI risk management and secure development guidance support selecting safeguards and reviewing their effectiveness for the intended use. Privacy guidance also applies minimization to log design and review. [S-RISK](../docs/references.md#s-risk) · [Data minimization source](../docs/references.md#data-minimization)
 
 ## DATA
 
@@ -44,9 +46,11 @@ Contextual AI risk management and secure development guidance support selecting 
 
 Identify intended uses and permissions for datasets, streams and knowledge sources. Inspect early using authorized inputs. Record source and version, schema and semantics, lineage through transformations and splits, quality, freshness, representativeness, retention and recovery. Preserve authorized source records or traceable references and explain access, copying or reconstruction limits for restricted and streamed inputs.
 
-**Verify.** Follow a source through its consumers and check applicable missing, stale, shifted, leaking or unauthorized inputs. Review label meaning and quality where labels are used, and assess known collection biases and their effect on the intended populations. Document readiness and limit the use or claim where evidence is incomplete.
+Identify the personal data necessary for each purpose and limit collection, processing, disclosure and retention accordingly. Account for relevant prompts, retrieved context, tool inputs and outputs, and derived records where the workflow uses them. Escalate a conflict with required retention or audit evidence to the applicable authority.
 
-Breck et al. describe pipelines that can keep running despite unexpected inputs or training–serving skew. The framework extends input readiness checks to rights, lineage and the conditions of intended use. [S-DATA](../docs/references.md#s-data) · [K-DATA](../docs/knowledge-register.md#k-data)
+**Verify.** Follow a source through its consumers and check applicable missing, duplicate, stale, shifted, leaking or unauthorized inputs. Where personal data is involved, verify the rationale and effective limits for fields, uses and destinations. Review label meaning and quality where labels are used, and assess known collection biases and their effect on the intended populations. Document readiness and limit the use or claim where evidence is incomplete.
+
+Breck et al. describe pipelines that can keep running despite unexpected inputs or training–serving skew. The framework extends input readiness checks to rights, lineage and the conditions of intended use. [S-DATA](../docs/references.md#s-data) · [K-DATA](../docs/knowledge-register.md#k-data) · [Data minimization source](../docs/references.md#data-minimization)
 
 ## EXP
 
@@ -76,9 +80,11 @@ Secure development, provenance and fast integration feedback address different r
 
 Before confirmation, define the candidate, use conditions, evaluation populations and slices, metrics, thresholds, guardrails, uncertainty and error costs. Separate component, integration and workflow checks, intended-use validation, operational observations and business outcomes. For confirmatory claims subject to selection effects, protect the independent holdout or prospective observation window and record access, exposure and reuse under the [protected evaluation procedure](verification-and-acceptance.md#protected-evaluation).
 
+When the threat assessment identifies material adversarial exposure, define resilience and safe-failure criteria for the affected model, interface or workflow. Have authorized evaluators exercise representative abuse and degraded conditions and record coverage, limitations and results against those criteria.
+
 **Verify.** Use revision-specific pass, fail and unavailable results. Inspect consequential slices and whether independence was preserved. A failed system criterion blocks the corresponding acceptance even if a component improves. Carry limitations forward and recheck decisions affected by a correction.
 
-Product quality extends beyond model accuracy, and selection can bias performance estimates. The framework uses separate system criteria and protects independent confirmation. [S-EVAL](../docs/references.md#s-eval) · [S-EXPERIMENT](../docs/references.md#s-experiment)
+Product quality extends beyond model accuracy, and selection can bias performance estimates. The framework uses separate system criteria and protects independent confirmation. Adversarial risk differs across predictive and generative systems, so use the system's assessed threats to decide which resilience evidence is applicable. [S-EVAL](../docs/references.md#s-eval) · [S-EXPERIMENT](../docs/references.md#s-experiment) · [AI security and adversarial resilience sources](../docs/references.md#ai-security-and-adversarial-resilience)
 
 ## GEN
 
@@ -86,19 +92,23 @@ Product quality extends beyond model accuracy, and selection can bias performanc
 
 Identify the model or service, prompts or instructions, settings, output contract, safety limits, and fallback or escalation. Define task-specific quality and failure criteria for the conditions of intended use.
 
-**Verify.** Assess task success, unsupported output and applicable safety, abstention and fallback behavior. When automated judges supply decision evidence, check their agreement and relevant failure modes against suitable human judgments.
+Keep untrusted user input, retrieved content and tool output within their data roles. Prevent embedded instructions from overriding trusted system instructions or authorizing actions. Validate generated output before a downstream component interprets it or uses it to act.
 
-NIST describes how generative AI risks can vary with context. In the RAG setting studied by ARES, the authors use human annotations to account for prediction errors from automated judges. The framework applies these findings through task-specific checks and local validation of any automated judge used as decision evidence. [S-GEN](../docs/references.md#s-gen)
+Keep credentials and secrets outside model-visible context. Enforce critical safeguards independently of hidden instructions. Where uncontrolled inference could materially affect cost or availability, enforce resource limits and define safe behavior when they are reached.
+
+**Verify.** Assess task success, unsupported output and applicable safety, abstention and fallback behavior. Exercise direct and indirect prompt-injection cases where applicable and verify that untrusted instructions cannot grant authority or bypass downstream controls. Inspect the context assembly for excluded secrets and check applicable resource limits and limit-hit behavior under approved conditions. When automated judges supply decision evidence, check their agreement and relevant failure modes against suitable human judgments.
+
+NIST describes how generative AI risks can vary with context. In the RAG setting studied by ARES, the authors use human annotations to account for prediction errors from automated judges. The framework applies these findings through task-specific checks and local validation of any automated judge used as decision evidence. [S-GEN](../docs/references.md#s-gen) · [AI security and adversarial resilience sources](../docs/references.md#ai-security-and-adversarial-resilience)
 
 ## RAG
 
 **Retrieval and knowledge systems** · [K-GEN](../docs/knowledge-register.md#k-gen) · [K-DATA](../docs/knowledge-register.md#k-data)
 
-Track corpus rights, index and source revisions, provenance, access enforcement and freshness. Define retrieval quality and coverage separately from grounding and answer relevance when generation is present. Define behavior for absent, stale, conflicting or inaccessible evidence.
+Track corpus rights, index and source revisions, provenance, access enforcement and freshness. Define approved sources and who may update the corpus or index. Define retrieval quality and coverage separately from grounding and answer relevance when generation is present. Define behavior for absent, stale, conflicting, inaccessible or suspect evidence.
 
-**Verify.** Check retrieval and access independently of answer quality. Verify that revoked or out-of-scope material stays inaccessible and that missing evidence produces the agreed fallback. A comparator result alone supplies no evidence for those criteria.
+**Verify.** Check retrieval and access independently of answer quality. Verify that revoked or out-of-scope material stays inaccessible and that missing evidence produces the agreed fallback. Where corpus or index poisoning is a material risk, check that unauthorized or unverified changes are contained and can be removed or reversed. Apply GEN to untrusted retrieved content used in generation. A comparator result alone supplies no evidence for those criteria.
 
-ARES evaluates retrieved-context relevance, answer faithfulness and answer relevance as separate dimensions. Breck et al. describe input anomalies and training–serving skew. The framework uses these findings to define separate evaluation and input-readiness checks, and adds retrieval access checks as a local safeguard. [S-GEN](../docs/references.md#s-gen) · [S-DATA](../docs/references.md#s-data) · [K-GEN](../docs/knowledge-register.md#k-gen)
+ARES evaluates retrieved-context relevance, answer faithfulness and answer relevance as separate dimensions. Breck et al. describe input anomalies and training–serving skew. The framework applies these findings through separate evaluation and input-readiness checks, with access and integrity safeguards for retrieval sources. [S-GEN](../docs/references.md#s-gen) · [S-DATA](../docs/references.md#s-data) · [K-GEN](../docs/knowledge-register.md#k-gen) · [AI security and adversarial resilience sources](../docs/references.md#ai-security-and-adversarial-resilience)
 
 ## MODAL
 
@@ -116,9 +126,11 @@ The image–text study associated training distribution with robustness in its s
 
 Enforce identity, scope, current state and required human approval at the execution boundary outside the model. Bound execution time, retries and side effects. Provide auditable decisions, safe interruption and recovery.
 
-**Verify.** Use authorized inert cases to check denied authority, expired approval, repeated requests and interrupted actions. Inspect audit evidence and recovery. A correct recommendation supplies no action authority.
+Validate model-proposed actions and arguments against the approved tool contract and current permissions before execution. Where persisted memory influences actions, define who may write or retrieve it, check its provenance, and provide a way to isolate or restore affected state. Treat memory, tool output and peer messages as data at the authorization boundary.
 
-Tool misuse and excess privileges are distinct risks. The framework uses contextual risk guidance to set externally enforced execution limits and approval checks. [S-AUTH](../docs/references.md#s-auth) · [S-RISK](../docs/references.md#s-risk)
+**Verify.** Use authorized inert cases to check denied authority, expired approval, repeated requests and interrupted actions. Where applicable, confirm that untrusted tool or peer messages and altered memory cannot widen permissions or bypass approval. Inspect audit evidence and recovery. A correct recommendation supplies no action authority.
+
+Tool misuse, excess privilege and memory or peer manipulation call for checks at different boundaries. The framework uses contextual risk guidance to set externally enforced execution limits and approval checks. [S-AUTH](../docs/references.md#s-auth) · [S-RISK](../docs/references.md#s-risk) · [AI security and adversarial resilience sources](../docs/references.md#ai-security-and-adversarial-resilience)
 
 ## PROTO
 
@@ -158,9 +170,11 @@ Staged rollout and failure-management guidance support bounding exposure and pla
 
 Define operating conditions, reliability and quality indicators, capacity, cost and latency budgets where relevant, observation window, responders and escalation triggers. Specify how to detect material changes such as input drift, unsafe outcomes or dependency failure.
 
-**Verify.** Compare actual operational observations with the agreed criteria for the deployed revision. Record limits and residual risk. Keep business outcome claims separate and identify their comparison and measurement design.
+Where alerts are needed, identify the primary and backup or escalation destinations and the acknowledgement expectation for actionable alerts. For maintained data, models and knowledge sources, define investigation triggers, criteria for a refresh, retraining, replacement or continued use, and who owns that decision. Route changes through [CHANGE](#change).
 
-Google’s SRE guidance uses service indicators and time windows to evaluate reliability objectives. AWS guidance addresses recovery from failures. The framework uses operational observations for the reliance decision and asks for separate measurement evidence for business outcomes. [S-PROD](../docs/references.md#s-prod) · [K-PROD](../docs/knowledge-register.md#k-prod)
+**Verify.** Compare actual operational observations with the agreed criteria for the deployed revision. Exercise applicable alert routes with an authorized test notification and verify delivery, acknowledgement and escalation. Review how material drift or stale data is triaged. Record limits and residual risk. Keep business outcome claims separate and identify their comparison and measurement design.
+
+Google’s SRE guidance uses service indicators and time windows to evaluate reliability objectives. AWS guidance addresses recovery from failures. The framework uses operational observations for the reliance decision and asks for separate measurement evidence for business outcomes. [S-PROD](../docs/references.md#s-prod) · [K-PROD](../docs/knowledge-register.md#k-prod) · [Model maintenance and alerting sources](../docs/references.md#model-maintenance-and-alert-routing)
 
 ## CHANGE
 
@@ -168,9 +182,11 @@ Google’s SRE guidance uses service indicators and time windows to evaluate rel
 
 Identify which consumers, permissions, artifacts and accepted decisions depend on a changed input, interface, operating condition or assumption. Plan proportionate revalidation and continuity. For retirement, account for migration, retained assets, retention or authorized disposal, revocation and handover.
 
-**Verify.** Follow dependencies in both directions and check that changed evidence leads to an explicit disposition of affected decisions. Verify applicable migration or recovery, revocation, retention or disposal and ownership handover before closing continuing obligations.
+Treat a data, model or index refresh, retraining, or a consequential provider model change as a change to the assessed system. Identify the affected revisions, prior evidence that can still be used and criteria to recheck. Resolve the applicable revalidation and acceptance decisions before promotion. Follow EVAL's protected-confirmation boundary and preserve a recovery path to the accepted configuration.
 
-Lifecycle guidance places AI work within the broader system lifecycle. ML maintenance research identifies dependency and feedback risks that inform the framework’s change review. [S-CHANGE](../docs/references.md#s-change) · [Delivery and maintenance evidence](../docs/references.md#delivery-and-maintenance-evidence)
+**Verify.** Follow dependencies in both directions and check that changed evidence leads to an explicit disposition of affected decisions. For a refreshed candidate, verify the required new evidence and approvals against its exact revision before promotion. Verify applicable migration or recovery, revocation, retention or disposal and ownership handover before closing continuing obligations.
+
+Lifecycle guidance places AI work within the broader system lifecycle. ML maintenance research identifies dependency and feedback risks that inform the framework’s change review. [S-CHANGE](../docs/references.md#s-change) · [Delivery and maintenance evidence](../docs/references.md#delivery-and-maintenance-evidence) · [Model maintenance and alerting sources](../docs/references.md#model-maintenance-and-alert-routing)
 
 ## ADOPT
 

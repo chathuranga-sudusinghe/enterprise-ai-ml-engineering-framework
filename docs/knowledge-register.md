@@ -123,6 +123,8 @@ REQ owns intended use, ARCH owns trade-offs, RISK owns safeguard criteria and EV
 
 The following dependencies explain the design. They can recur within a change or across releases. The Child A [lifecycle](../framework/lifecycle.md) and [decision criteria](../framework/verification-and-acceptance.md#decision-criteria) put the dependencies into practice.
 
+The Issue #15 refinements apply additional verified guidance through existing families. REQ and EVAL use [accessibility and user communication sources](references.md#accessibility-and-user-communication) to check the workflow people actually use. DATA and RISK apply [minimization](references.md#data-minimization) to processing and evidence without weakening authorized auditability. EVAL, GEN, RAG and AUTH use the [AI security sources](references.md#ai-security-and-adversarial-resilience) to connect representative adversarial conditions to safeguards and decisions. OPS and CHANGE use the [maintenance and alerting sources](references.md#model-maintenance-and-alert-routing) to distinguish a trigger from authorization to change or promote a candidate.
+
 - A business decision and its failure costs determine the comparator, stakeholder criteria and acceptable exposure ([K-REQ](#k-req), [K-RISK](#k-risk)). If a simpler workflow suffices, record why added complexity was declined.
 - Architecture allocates quality targets and authority across people, software interfaces, knowledge sources and infrastructure. Trace data rights, freshness and representation into the experiment or retrieval design. Unavailable or unsuitable inputs can change the design or narrow the claim ([K-ARCH](#k-arch), [K-DATA](#k-data), [K-EXPERIMENT](#k-experiment)).
 - Select model, generation, retrieval, modality and action checks from the capabilities actually used. Combine them with interface, privacy, security and workflow tests. A strong component result cannot override an unsafe action or failed system criterion ([K-GEN](#k-gen), [K-MODAL](#k-modal), [K-AUTH](#k-auth), [K-EVAL](#k-eval)).
@@ -151,6 +153,8 @@ A reviewer must be able to reconstruct the applicable obligation, criterion, sco
 ### Example decision path
 
 An illustrative retrieval workflow starts with a need to answer only from material the requester can access. [S-AUTH](references.md#s-auth) and [K-AUTH](#k-auth) motivate the AUTH check, while [K-GEN](#k-gen) supplies RAG quality checks. At design review, identify the component that enforces access. At integration, use a synthetic revoked-access case against an identified index and policy revision. Record the expected denial, actual response, accessible citations and audit event. A disclosed restricted passage blocks acceptance of that revision even if average relevance improves. A changed access policy reopens that decision. This is a proposed test, with no observed result.
+
+For an illustrative image classifier, suppose a revised camera introduces input conditions absent from the accepted evidence. [OPS](../framework/requirements.md#ops) routes the observation to the service owner and [CHANGE](../framework/requirements.md#change) identifies which earlier decisions the camera change affects. Compare the changed workflow against the accepted baseline for the affected conditions, using protected confirmation where applicable. Keep the prior operating limits until the relevant decision is supported. This is a documentation walkthrough. [Model maintenance rationale](references.md#model-maintenance-and-alert-routing)
 
 ### Composable capability profiles
 
