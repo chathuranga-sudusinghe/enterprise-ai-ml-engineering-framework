@@ -89,7 +89,9 @@ Local follow-up checks matched the file inventory, verified Markdown structure a
 
 Before the human review, the Owner accepted the wording-corrected worktree with SHA-256 `1cb6d63224e619490b9f28388a5079c01daf77307aca17190f5988fd293ee91a`. The documented procedure reproduced that fingerprint at PR #14 head `450ea694c541092daa102304a5b54e3ab8f709c7` before the follow-up edits.
 
-The [independent human review of PR #14](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/pull/14#pullrequestreview-6308880474) requested changes on 12 December 2026. It identified a missing deployment prerequisite and an ambiguous acceptance status. The Owner approved implementation of both corrections. The corrected lifecycle and criteria require integrated verification and intended-use acceptance before deployment for operational use, with a separate bounded authorization for validation deployments. Independent human re-review and final Owner acceptance of the corrected snapshot are pending.
+The [independent human review of PR #14](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/pull/14#pullrequestreview-6308880474) requested changes on 12 December 2026. It identified a missing deployment prerequisite and an ambiguous acceptance status. The Owner approved implementation of both corrections. The corrected lifecycle and criteria require integrated verification and intended-use acceptance before deployment for operational use, with a separate bounded authorization for validation deployments.
+
+The [human re-review](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/pull/14#pullrequestreview-6308965355) approved `e1cbf61a21213d5c08f955dfc4b196f16e028c90`. The Owner accepted that corrected candidate. PR #14 integrated the same content at `182644bbe04281ea890e716b559e51d0c124da57`, and the Owner closed #13 as completed. Merge verification matched the accepted tree and reproduced candidate SHA-256 `6d7109c289ce6d2edaa264646294238e9c8c7fae653aebe3f05f498320a5808b`.
 
 ### Candidate fingerprint procedure
 
@@ -115,6 +117,97 @@ paths = sorted([
 digest = sha256()
 for path in paths:
     digest.update(path.encode("utf-8") + b"\0" + Path(path).read_bytes() + b"\0")
+print(digest.hexdigest())
+PY
+```
+
+## Issue #15 Child B modernization
+
+[Issue #15](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/issues/15) builds on Child A at `182644bbe04281ea890e716b559e51d0c124da57`. The Owner confirmed `feat/issue-15-adaptive-evidence-modernization` and the clean starting checkout. Codex assisted with drafting, documentation checks and rehearsal. [Issue #10](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/issues/10) remains the integration and release umbrella.
+
+The historical pre-retirement candidate added `framework/evidence.md` and updated `framework/README.md`, `README.md`, `CONTRIBUTING.md`, `CHANGELOG.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `docs/project-adoption.md`, `docs/migration.md`, `docs/adoption.md` and `docs/references.md`. That snapshot hashed each sorted UTF-8 path, a NUL byte, the raw file bytes and another NUL byte using SHA-256. Use the [current fingerprint procedure](#authorized-retirement-and-fingerprint) for post-retirement candidates.
+
+The 12 December 2026 pre-retirement follow-up reproduced the earlier candidate digest and inspected the 49 tracked baseline paths plus the new evidence guide. It refined the entry point, reporting guidance and `templates/existing-project-audit.md`. The [preflight inventory](migration.md#exact-retirement-candidates) and [retirement outcome](migration.md#retirement-outcome) record proposed and completed retirements. No license, notice, citation or release metadata changed during that follow-up.
+
+Pre-retirement local validation checked Markdown links and fragments, pinned historical crosswalk targets and preservation of the Child A technical documents and rights records. It found no active local Markdown links into the 27 legacy paths after the navigation changes. The former case-study index named its legacy format in inline code at that point. The local security and conduct files still have active inbound links. Destination inheritance and known external inbound links require separate evidence.
+
+### Adoption rehearsal and independent trial
+
+The historical implementation rehearsal followed the [unified guide](project-adoption.md) for these fictional cases. It inspected documentation and example fields, with no resolver execution, live adoption or model evaluation. The observations preserve what the rehearsal found, including the release selection ambiguity. Use the revised trial brief below for independent observation.
+
+| Case | Task | Rehearsal observation |
+| --- | --- | --- |
+| New project using existing artifacts | An external team proposes a read-only retrieval assistant. Use its backlog and design review to prepare applicability, a release selection, one criterion and the decision owner. | The guide directs the team to engineering-only applicability and stable release selection. The evidence walkthrough shows how revocation evidence can block acceptance. A format can be chosen from existing records. |
+| New project with the optional adoption record | Repeat the decision using the optional adoption record. | Its ledger separates requested and proposed pins and can show that the new project has no active pin. Its decision history can record approval separately from activation. |
+| Existing v2.1.0 project using existing artifacts | Use the team's change review and approval history to assess a proposed v3 transition. Identify the active pin, recovery point and a criterion that needs rechecking. | The guide keeps the v2.1.0 approval and evidence as the recovery baseline. The crosswalk identifies an affected decision. A v3 development revision can be reviewed as proposed material. Release selection remains pending until an eligible stable release exists. |
+| Existing v2.1.0 project with both optional examples | Repeat the migration assessment using the audit example and the adoption record. | The audit fields capture scope, affected evidence, interim limits and restoration. The adoption ledger captures the active and proposed versions and the resulting decision. Both contain compatibility fields, so the guide now directs the adopter to link the assessment from the decision record. |
+
+#### Independent trial brief
+
+This section is for the facilitator. Give independent participants the exact v3 engineering and adoption guidance as **unreleased preview material**, identified by its fingerprint. Start them at [project adoption](project-adoption.md). Supply only the assigned task, its fictional input records and, for a with-examples variant, the specified examples. Keep this repository's adoption record, rehearsal observations, reviewer walkthroughs and scoring notes out of the participant materials. The fixed release fixture is [published v2.1.0](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/releases/tag/v2.1.0) at `7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0`, with no eligible v3 release in the fixture. Use the supplied inventory in place of a live resolver. The exercise authorizes a documentation decision only.
+
+| Fictional inputs | Without the optional examples | With the optional examples |
+| --- | --- | --- |
+| New external project. A predictor prioritizes service requests. The backlog gives intended users, intended use and an overall error target. A design review records an acceptable overall result and no result for one intended intake channel. There is no active pin. | Use the backlog and design review to prepare applicability, the release status, one linked criterion and the accountable decision. Use existing records. | Use the same inputs and task. Make the optional adoption record available and let the participant choose how to use it. |
+| Existing v2.1.0 forecasting project. Supply the active pin, accepted deployment record and restorable prior bundle. A change review proposes replacing a source feed and refreshing the model. The new data's coverage during peak periods is unconfirmed. | Use current records to assess the v3 transition, affected evidence, restrictions and restoration. Record the release status and approval needed. | Use the same inputs and task. Make both examples available and let the participant choose whether to use one, both or neither. |
+
+Use the [moderated testing rationale](references.md#s-adopt). Prefer separate participants for first attempts at each variant. Where a participant repeats a task, alternate variant order across participants where feasible and report practice effects and any order imbalance. Keep prompts and input records identical within each scenario except for example availability. Observe the first attempt without directing participants to a source, criterion or outcome. Record any such hint as assistance and keep the assisted work distinguishable.
+
+Record the participant, candidate fingerprint, variant, run order, first unassisted decisions, assistance, omissions, rework and limitations. After the task, assess whether the participant identified applicable guidance, kept preview and stable pins distinct, traced a criterion to evidence and an accountable decision, and identified approval and recovery where applicable. For the existing project, check that v2.1.0 remains the governing baseline and the preview informs transition assessment only. Ask which example contributed unique evidence, duplicated existing records or could be combined with the other. Record observed behavior before forming a retirement recommendation. Independent results remain pending.
+
+### Owner-operated GitHub previews
+
+1. Open the repository’s **New issue** chooser while signed in. Inspect the inherited bug and documentation form, the required fields, the blank issue option, and the security and support links. Open only the preview screens.
+2. Open the **Compare & pull request** preview with an available head and `dev` as base. Check the prefilled summary, non-closing issue reference, verification, limitations and review prompts. Leave without creating a pull request.
+3. Inspect the destination security and conduct links and their actual routes. Record the central source revision, destination revision, date and what is displayed. Check whether the private reporting action is available and whether the published maintainer and conduct escalation routes are reachable. Do not submit a report.
+4. Before proposing removal of a local policy, obtain separate evidence for effective inheritance on the intended destination configuration and preserve project reporting requirements and direct links. Evidence from another repository can support the expected behavior. It does not establish destination inheritance.
+
+### Remaining evidence
+
+- The [migration inventory](migration.md#retirement-outcome) records the 14 removals, immutable historical destinations and the thirteen numbered templates retained pending independent adoption-trial evidence.
+- F04 and F09 source observations and destination limits appear in the [reference register](references.md#private-reporting-route). A signed-in GitHub preview can check actual issue fields, blank issue access, both contact destinations and PR prefill without submitting anything. Repository private reporting availability remains unverified.
+- The [retained-material inventory](migration.md#proposed-retained-structure-for-child-c) and [rights and citation worklist](migration.md#child-c-rights-citation-and-attribution-worklist) separate the v3 materials and historical evidence from Child C's rights and publication work. Independent human review and Owner acceptance of Child B remain pending.
+
+### Draft review authorization
+
+On 12 December 2026 the Owner reviewed the local candidate identified by SHA-256 `d1258d131180a11fff5f7b47105e0c81947c20e2db668971da8ff7a8572376e4` and authorized its publication, with this approval record, as a draft pull request from `feat/issue-15-adaptive-evidence-modernization` into `dev` for [Issue #15](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/issues/15). The draft supports independent human adoption trials and technical review. Record the publication candidate's fingerprint in the draft PR and use it with the exact head commit to identify review evidence.
+
+Final acceptance, numbered template retirement, merge and release remain subject to their applicable decisions. Independent trials, human technical review, signed-in GitHub checks and visual verification of the rendered README diagram remain pending.
+
+### Authorized retirement and fingerprint
+
+The Owner approved the exact 27-path batch for the pre-retirement fingerprint `896fe30ad45d789bde14c8df97cc3d57e24f5698388f0138a3afef35d380a54f`, subject to the recorded conditions. Only the eleven legacy framework documents, two case study files and `VERSIONING.md` met those conditions. This was a local worktree change. The thirteen template trials and signed-in previews remain pending. See the [inbound checks, migration guidance and integrated coverage](migration.md#retirement-outcome).
+
+The initial post-removal inspection read all 36 material files and verified the unchanged Child A technical documents, all seventeen requirement families and eight principles, rights records and local policies at that snapshot. The subsequent independent review of `31788c41e79421e72be443f7d1d12a07e2e0e8268c9a1d484c6bb54a35394133` identified trial and coverage gaps. The Owner approved targeted, source-backed amendments within [Issue #15](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/issues/15). See the [source-to-requirement rationale](knowledge-register.md#how-engineering-decisions-connect) and the [new trial brief](#independent-trial-brief). Independent trials, human re-review and Owner acceptance of the amended candidate remain pending.
+
+Run the following from the repository root for the post-retirement fingerprint. This supersedes the earlier path-and-content-only method for this candidate. It hashes each change status, repository-relative path and content in sorted path order, with NUL separators. A deleted path contributes its baseline bytes. A modified or added path contributes its working bytes. Record the digest outside the files it covers.
+
+```bash
+python3 - <<'PY'
+from hashlib import sha256
+from pathlib import Path
+from subprocess import check_output
+
+base = "182644bbe04281ea890e716b559e51d0c124da57"
+delta = check_output(("git", "diff", "--no-renames", "--name-status", "-z", base, "--"))
+fields = delta.split(b"\0")[:-1]
+assert len(fields) % 2 == 0
+changes = {fields[i + 1]: fields[i] for i in range(0, len(fields), 2)}
+untracked = check_output(("git", "ls-files", "--others", "--exclude-standard", "-z"))
+for path in untracked.split(b"\0")[:-1]:
+    assert path not in changes
+    changes[path] = b"A"
+
+digest = sha256()
+for path, status in sorted(changes.items()):
+    assert status in (b"A", b"M", b"D"), (status, path)
+    name = path.decode("utf-8")
+    if status == b"D":
+        assert not Path(name).exists()
+        content = check_output(("git", "show", f"{base}:{name}"))
+    else:
+        content = Path(name).read_bytes()
+    digest.update(status + b"\0" + path + b"\0" + content + b"\0")
 print(digest.hexdigest())
 PY
 ```
@@ -230,7 +323,7 @@ The local change enables fallback once present on the destination default branch
 | Host, branches and acceptance | GitHub Issues tracks changes. GitHub readback confirms public visibility and `dev` as default. Persistent integration uses protected roles `dev` (reviewed squash PRs) and `main` (release merge-commit PRs and applicable hotfixes), with merge-commit synchronization per core §5.5. Effective protection is pending verification. Epic branches are excluded from the candidate profile. Use `Refs #10` without a closing keyword. The Owner records milestone evidence and closes the issue manually after acceptance. |
 | Declaration and maturity | Root [AGENTS.md](../AGENTS.md) declares AI use. The migration record identifies the current assignment. The [pinned historical disclosure](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/AI_USAGE.md) records the prior use. Additional externally required disclosure wording is pending an applicability decision. Handling and destination for any sensitive disclosure details require an Owner decision before recording. The repository publishes engineering guidance. It has no defined application maturity, reliability, performance or security targets. |
 | Stack, dependencies and checks | Markdown framework documents, GitHub community files and GitHub Releases. There is no application runtime, dependency manifest, package manager, dependent service or configured CI workflow in this checkout. Check scope, Markdown, links and fragments, source references and consistency. Application setup, unit and integration tests, lint, type checking and builds are inapplicable to this candidate. |
-| Layout and protected paths | Root files provide navigation, policy and release metadata. `framework/`, `templates/`, `case_studies/` and `docs/` hold current material. GitHub community templates use [account defaults](#github-community-templates) in the proposed setup. The active case-study directory is scheduled for retirement without a replacement directory. The repository has no `.gitignore`, so `tmp/` is unavailable until an approved ignore rule exists. Protect `.git/`, `.agents/`, `.codex/`, `.aws/`, live configurations, credentials, historical and sensitive evidence, and any raw data introduced later. |
+| Layout and protected paths | Root files provide navigation, policy and release metadata. `framework/`, `templates/` and `docs/` hold current material. GitHub community templates use [account defaults](#github-community-templates) in the proposed setup. The case study is available at its [historical destination](migration.md#retirement-outcome). The repository has no `.gitignore`, so `tmp/` is unavailable until an approved ignore rule exists. Protect `.git/`, `.agents/`, `.codex/`, `.aws/`, live configurations, credentials, historical and sensitive evidence, and any raw data introduced later. |
 | Data provenance and obligations | The repository has documentation and illustrative examples, with no project dataset, trained model, split or protected test set. Dataset version, access date, processing and test-seal rules are inapplicable to this candidate. Preserve MIT and CC BY 4.0 rights and attribution. Any new dataset, restricted material, organizational obligation, or tooling path reopens applicability and approval. Use the [pinned authorities](#governing-baselines) and [reference register](references.md). |
 
 ## Approved deviations

@@ -1,120 +1,82 @@
 # AI/ML Engineering Framework
 
-**A practical AI/ML engineering playbook for real-data-first, baseline-driven, production-aware AI/ML projects.**
+The AI/ML Engineering Framework is a research-driven, adaptive methodology for designing, verifying, delivering and operating AI/ML systems. It brings software, data, AI, infrastructure and operations together around the intended use and the evidence needed to rely on the delivered system. It is technology-independent, so teams can apply the same engineering criteria across different tools, vendors and architectures.
 
-**[Adopt the framework](docs/project-adoption.md)** for a new or existing project. One request prepares the applicable engineering, agent and repository governance decisions. Omit versions for stable release discovery or specify individual tags. External adopters can use engineering alone. This unified procedure is part of the v3 development candidate.
+Use it for predictive ML, deep learning, generative AI, agentic AI, multimodal AI and systems that combine these capabilities. Select applicable requirements based on what the system does, who is affected and the consequences of failure. Combine [capability profiles](framework/profiles.md) when system components interact.
 
-## Methodology direction
+**Start with [project adoption](docs/project-adoption.md) or explore the [v3 development methodology](framework/README.md).**
 
-Start with the decision a system supports and the evidence needed to trust it. Trace the intended outcome through system design, implementation and verification to accountable acceptance. Revisit the decision when inputs, risk or operating conditions change. The [v3 design principles](docs/knowledge-register.md#foundational-principles) guide this work. The numbered material below describes the stable v2.1.0 edition.
+## Engineering methodology
 
-Engineering templates are optional examples. Adapt, combine, replace or omit them. Use existing project evidence when a reviewer can verify the applicable criterion, revision, result, limitations and decision. No engineering document layout or repository structure is prescribed.
+```mermaid
+flowchart TB
+    accTitle: Centralized AI/ML engineering methodology
+    accDescr: Outcomes, integrated engineering and verification inform one another. Authorized operations feed lessons back into the work. Shared concerns apply throughout.
+    subgraph Practice["Centralized AI/ML engineering methodology"]
+        Direction["Intended outcomes, research and requirements"]
+        subgraph Engineering["Integrated system architecture and engineering"]
+            direction TB
+            Software["Software<br/>engineering"]
+            Data["Data<br/>engineering"]
+            Predictive["Predictive ML<br/>and deep learning"]
+            Generative["Generative AI"]
+            Agentic["Agentic AI"]
+            Multimodal["Multimodal AI"]
+            Infrastructure["Cloud and<br/>infrastructure"]
+            DevOps["DevOps"]
+            MLOps["MLOps"]
 
-## What this framework is
+            %% Invisible links align the domain boxes.
+            Software ~~~ Generative ~~~ Infrastructure
+            Data ~~~ Agentic ~~~ DevOps
+            Predictive ~~~ Multimodal ~~~ MLOps
+        end
+        Verify["Integrated verification and acceptance"]
+        Operate["Authorized deployment, operations and monitoring"]
+        Direction <--> Engineering
+        Engineering <--> Verify
+        Verify --> Operate
+        Operate -->|Feedback and continuous improvement| Direction
+    end
+    Practice -.- Shared["Cross-cutting concerns<br/>Security · Privacy · Risk · Reliability · Accessibility<br/>Governance · Quality · Evidence · Accountability"]
+```
 
-The AI/ML Engineering Framework is a public engineering guide created by Chathuranga Sudusinghe for structuring AI/ML projects from problem definition through maintenance.
+Engineering activities can overlap and decisions reopen as evidence changes. Deployment for operational use requires accepted integrated verification and intended-use validation for the exact candidate. Separately authorized [controlled validation deployments](framework/verification-and-acceptance.md#controlled-validation-deployments) can collect evidence within bounded conditions.
 
-It is designed for practitioners who need more than a model or notebook. The framework connects business or research goals, real-data inspection, credible baselines, advanced AI decisions, evaluation, documentation, delivery, production operation, and maintenance in one practical workflow.
+### Foundational principles
 
-Its purpose is to help teams and individual engineers make project decisions explicit, retain reviewable evidence, and consider production concerns early. It supports engineering judgment; it does not guarantee project or production success.
+- Start from the problem and available research. Assess the whole workflow, including the people, components and failure paths.
+- Specify observable behavior and replaceable interfaces. Adapt the work to capabilities and operating conditions, and scale verification to risk.
+- Agree on criteria and link each acceptance decision to evidence for the exact candidate. Preserve meaningful failures and limitations.
+- Reuse existing records and keep templates optional. Use one adoption entry point for the engineering and governance decisions that apply.
 
-## What this framework is not
+The [knowledge register](docs/knowledge-register.md#foundational-principles) records the approved principles and design rationale. The [reference register](docs/references.md#engineering-research-continuity) identifies source findings, how they informed the methodology and where their evidence is limited.
 
-This framework is not an official industry standard, legal advice, compliance certification, or a replacement for organization-specific governance, security, privacy, risk, or regulatory review. It does not guarantee that a project is production-ready. Teams remain responsible for adapting the guidance to their context.
+## Adopt the framework
 
-## What v2.1.0 provides
+- **New projects.** Define the intended use, affected people and success criteria. Select the applicable requirements and verification depth. Use [existing project evidence](framework/evidence.md) to connect criteria, results and accountable decisions.
+- **Existing projects.** Record the current release and approvals, then compare the proposed edition against that baseline. Use the [migration guide](docs/migration.md#what-changes-for-adopters) to decide which evidence remains valid, what needs rechecking and how to restore the accepted baseline.
 
-- An **8-stage AI/ML engineering lifecycle**
-- A **20-step practical execution roadmap**
-- **30 engineering rules**, each with a purpose, expected evidence, and a Go/No-Go gate question
-- A real-data-first workflow that examines source data before model development
-- Baseline-driven development that requires a fair reference before advanced AI
-- A production-aware approach to delivery, deployment, monitoring, rollback, and recovery
-- Guidance for documentation, governance, security, privacy, cost, reliability, and maintenance
-- Optional examples, stage completion gates, metrics and role guidance
-
-## Who should use this
-
-This framework may be useful for:
-
-- AI/ML engineers building end-to-end systems
-- Data scientists developing production-oriented projects
-- Software engineers moving into AI/ML engineering
-- Students building serious, evidence-based portfolio projects
-- Teams that want a practical AI/ML delivery and review checklist
-- Recruiters or hiring managers reviewing the engineering depth of a project
-- Open-source contributors improving practical AI/ML guidance
-
-## Framework lifecycle
-
-The following sequence and usage guidance describe v2.1.0. The [v3 design](docs/knowledge-register.md#how-engineering-decisions-connect) derives decisions from system dependencies and risk without fixing a stage count.
-
-Problem → Data → Baseline → Advanced AI → Evaluation → Delivery → Production → Maintenance
-
-| Stage | Practical focus |
-|---|---|
-| Problem | Define the problem, users, success metrics, risks, scope, and constraints. |
-| Data | Confirm requirements, preserve sources, inspect schemas, clean, validate, and split real data. |
-| Baseline | Select, implement, and evaluate a fair reference method. |
-| Advanced AI | Add advanced AI/ML methods only when they address a measured baseline gap. |
-| Evaluation | Test the integrated system, compare fairly, analyze errors, and iterate. |
-| Delivery | Package, document, review, and prepare the project for release. |
-| Production | Deploy or operate the system in a real-world or production-ready environment. |
-| Maintenance | Monitor, collect feedback, retrain, recover, rollback, and improve. |
-
-Detailed guidance is available in the [framework directory](framework/).
-
-## How to use this framework
-
-1. **Start with the problem.** Define the user, decision, intended outcome, success measures, risks, and constraints.
-2. **Inspect real data before coding.** Confirm access and permissions, preserve source data, understand the schema, and identify quality or leakage risks.
-3. **Build a simple baseline first.** Select a credible reference method and make its implementation and results reproducible.
-4. **Evaluate fairly.** Use consistent datasets, splits, metrics, thresholds, and operating conditions.
-5. **Add advanced models only when justified.** Require evidence that added complexity addresses a meaningful baseline gap.
-6. **Document evidence and decisions.** Link results, exceptions, risks and approvals to the applicable rules and decisions.
-7. **Prepare for delivery and production.** Review packaging, security, integration, observability, cost, reliability, rollback, and recovery.
-8. **Maintain the system deliberately.** Monitor outcomes and failures, collect feedback, reassess risks, and define retraining or retirement criteria.
-
-Start with the [framework overview](framework/01_framework_overview.md), then use the [20-step roadmap](framework/03_20_main_steps.md), [30 engineering rules](framework/04_30_engineering_rules.md), and any useful [examples](templates/).
-
-## Repository structure
-
-| Path | Purpose |
-|---|---|
-| [framework/](framework/) | Core lifecycle, execution roadmap, engineering rules, gates, evidence checklists, metrics, roles, and project sizing guidance |
-| [templates/](templates/) | Optional adoption examples and legacy forms retained during migration |
-| [case_studies/](case_studies/) | Historical, incomplete example retained until [Child B retirement](docs/migration.md#target-inventory) |
-| [README.md](README.md) | Repository landing page and quick-start orientation |
-| [AGENTS.md](AGENTS.md) | Candidate project operating instructions |
-| [docs/adoption.md](docs/adoption.md) | Governance baselines, approvals, and verification status |
-| [CONTRIBUTING.md](CONTRIBUTING.md) | Contribution workflow, principles, review checklist, and licensing expectations |
-| [SECURITY.md](SECURITY.md) | Responsible reporting guidance for security and privacy concerns |
-| [CHANGELOG.md](CHANGELOG.md) | Notable framework and repository changes by release |
-| [VERSIONING.md](VERSIONING.md) | Framework release and breaking-change guidance |
-
-## Release
-
-**Current stable release:** [v2.1.0](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/releases/tag/v2.1.0). Issue [#10](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/issues/10) targets `v3.0.0` for development. Release approval remains pending.
-
-See [CHANGELOG.md](CHANGELOG.md) for release changes and [VERSIONING.md](VERSIONING.md) for the framework's versioning approach. Version numbers describe framework releases, not a software API.
+Follow the [unified adoption guide](docs/project-adoption.md) to resolve published releases or record an unreleased review separately. Use the optional adoption examples when they help. The numbered forms are [retained v2.1.0 material](docs/migration.md#optional-adoption-examples) pending independent adoption trials.
 
 ## Engineering and governance
 
-The **Engineering and Governance Ecosystem** connects three decisions. The [unified procedure](docs/project-adoption.md#decide-what-applies) assesses all three together. These repository pins describe local history and status only.
+This framework defines what the delivered system must demonstrate. Where applicable, [Centralized Repository Governance](https://github.com/chathuranga-sudusinghe/.github) governs repository review and publication, and the [AI Agent Governance Framework](https://github.com/chathuranga-sudusinghe/ai-agent-governance-framework) governs development-assistant use and oversight.
 
-| Question | Responsible framework | Baseline for this repository |
-| --- | --- | --- |
-| Who can review, change and publish the repository? | [Centralized Repository Governance](https://github.com/chathuranga-sudusinghe/.github) | v1.2.0 reference. Review policy activation is pending in the pinned record. |
-| What may an AI assistant do during engineering work? | [AI Agent Governance Framework](https://github.com/chathuranga-sudusinghe/ai-agent-governance-framework) | v3.2.0 migration candidate. The v3.0.1 bootstrap was accepted. |
-| What must the delivered system demonstrate? | [AI/ML Engineering Framework](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework) | v2.1.0 stable. v3.0.0 is in development. |
+External teams can adopt the engineering methodology under their own governance. This repository records its [exact pins, approvals and activation status](docs/adoption.md#governing-baselines) in the adoption record.
 
-Compare candidates with active approvals in your own records or use the [optional example](templates/project-adoption-record.md). See [this repository’s pins and decisions](docs/adoption.md#governing-baselines) and the [source register](docs/references.md) for verification limits.
+<a name="release"></a>
 
-### AI-assisted development disclosure
+## Releases and contributions
 
-The framework is developed through human-led engineering with AI assistance. Human review and approval govern acceptance, and accountability stays with the person accepting the work. The project documents material AI assistance and how it was verified, including factual tool names when they clarify the evidence or meet a disclosure requirement.
+- **Stable release.** [v2.1.0](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/releases/tag/v2.1.0), with its [immutable release tree](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/tree/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0).
+- **In development.** v3.0.0 under [Issue #10](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/issues/10). See the [changelog](CHANGELOG.md) and [compatibility and versioning guidance](CONTRIBUTING.md#framework-versioning).
 
-The [v2.1.0 disclosure](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/AI_USAGE.md) records historical AI assistance, human review and accountability. The [candidate AI-use declaration](AGENTS.md) documents current operating instructions and points to the project adoption record.
+Use the [contribution guide](CONTRIBUTING.md) to report documentation problems or propose changes. Follow the [security policy](SECURITY.md) for private reporting.
+
+### AI-assisted development
+
+Development is human-led and AI-assisted. Accountable humans review and approve changes. See the [current AI-use declaration](AGENTS.md) and the [v2.1.0 disclosure](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/AI_USAGE.md).
 
 ## Licensing
 

@@ -1,14 +1,16 @@
 # Project adoption
 
-**Start here with one request:** “Prepare adoption of the AI/ML Engineering Framework for this project.” The destination and its existing records supply the context. An authorized preparer follows this guide once, discovers the applicable sources and returns a consolidated decision with links to the project’s evidence. The Owner decides material uncertainties and approvals without assembling three separate procedures.
+**Start here with one request:** “Prepare adoption of the AI/ML Engineering Framework for this project.” The destination and its existing records supply the context. An authorized preparer follows this guide once, discovers the applicable sources and returns a consolidated decision with links to the project’s evidence. The project's accountable approver resolves material uncertainties and decides approvals within the applicable authority.
 
 This guide belongs to the [v3 development candidate](migration.md). Record the guide revision separately from the selected engineering release. Opening a link does not execute a lookup. A person or authorized tool initiates preparation. The [optional resolver](#read-only-resolver) automates public release and commit discovery without installing anything in the destination.
 
 Use your existing records or the [optional adoption example](../templates/project-adoption-record.md). Adapt, combine, replace or omit the examples. A traceable decision may span several systems. Preserve the evidence required by the applicable authorities, including exact pins, regardless of format. See [evidence without a prescribed format](knowledge-register.md#evidence-without-a-prescribed-format).
 
+The numbered forms are [retained v2.1.0 material](migration.md#optional-adoption-examples) pending independent adoption trials. Existing project evidence can satisfy the v3 methodology without a template, prescribed format or fixed set of artifacts.
+
 ## Decide what applies
 
-Start with the destination revision, ownership, intended behavior, existing approvals and use of development assistants. Assess the three rows together. In a covered personal AI/ML project consider all three automatically. Record a reason for any exclusion. If scope is unclear, report the affected decision and continue independent checks.
+Start with the destination revision, ownership, intended behavior, existing approvals and use of development assistants. Assess the three rows together. For projects within the central policy's scope, consider all three automatically. Record a reason for any exclusion. If scope is unclear, report the affected decision and continue independent checks.
 
 | Key and discovery source | When applicable | What the preparer extracts at the resolved commit |
 | --- | --- | --- |
@@ -30,15 +32,25 @@ Optional inputs are exact release tags keyed by `engineering`, `agent` or `centr
 4. Verify the active pin independently, even when selecting a different candidate. Distinguish a missing or ineligible release from a moved or unreadable tag. Read the exact `refs/tags/<tag>` reference for each distinct tag. Follow annotated tag objects to a commit and verify the full commit identifier against that repository. Reject other targets, partial results, inconsistent identities and a changed target for an active tag. Preserve the release URL, original tag and commit. Use commit-addressed documents thereafter.
 5. Report each unresolved input, failed read or conflict with the affected operation and evidence needed. A partial set cannot be accepted as a complete applicable bundle. Repeat affected checks before approval if the source or destination changed. See [source limitations](references.md#release-discovery-and-version-ordering).
 
+### Review unreleased methodology
+
+Record the exact development revision or worktree fingerprint as **preview only**, separately from release pins. Use it to assess the proposed methodology and its migration impact. Leave release selection pending when the needed edition is unavailable. Preserve the existing approved baseline where one exists and keep the preview out of activation decisions.
+
+Where an applicable policy specifies a pending-adoption procedure, use it. Otherwise, record the unavailable edition, affected work, interim restrictions, accountable person and the event that will reopen selection. Recheck publication, the exact revision and affected evidence before approving adoption.
+
 ## Prepare a single candidate
 
 ### New project
 
 Establish intended use, affected people, measurable outcomes, constraints, a credible alternative and risks. Select applicable requirements from the resolved edition. Connect a consequential requirement to design, verification evidence and an acceptance owner. Choose an [integration strategy](knowledge-register.md#integration-strategy-selection) compatible with the destination’s controls. Identify who may approve release, deployment and operational reliance.
 
+Reuse the backlog, design records or reviews you already have to prepare this decision. The [v3 evidence example](../framework/evidence.md#worked-example) illustrates a trace from a criterion to a result and decision. Apply the criteria of the selected stable edition for adoption, or the exact preview edition for an explicitly unreleased review.
+
 ### Existing project
 
 Assess the current baseline using existing records or the [optional audit example](../templates/existing-project-audit.md). Preserve active pins, instructions, controls, historical evidence and the recovery point. Compare the discovered stable releases and any requested targets to the active set. Report upgrades, requested downgrades, changed tag targets and gaps separately. Use the [legacy mapping](migration.md#legacy-disposition) for a proposed v2.1.0 transition. Reuse evidence only within its original coverage. Prioritize remediation by exposure and consequence. Keep the approved baseline until the exact migration is authorized, verified and accepted.
+
+Use an existing change or migration review if it already records impact, evidence gaps and restoration. The optional audit covers that narrower assessment. Link it from the consolidated adoption decision, where the applicable pins, compatibility conclusions and approvals belong.
 
 ### Instructions and community defaults
 
@@ -55,7 +67,7 @@ For eligible GitHub destinations, inspect account ownership, public defaults, ac
 | Engineering ↔ governance | The selected engineering edition supplies the claimed methods. Required checks have authorized performers and evidentiary support. Assign restricted execution to the responsible human. |
 | Candidate ↔ active baseline | Identify changed requirements, consumers, invalidated evidence, transition tests and a restorable prior state. |
 
-Record supported, conflicting, unverified or inapplicable for each relevant check with the decisive section and reason. Matching numbers or successful API responses cannot prove compatibility. Retain existing safeguards, isolate conflicts and route unresolved decisions to the relevant authority. Never infer permission from the candidate. For an unavailable required release, follow the effective policy’s pending-adoption procedure.
+Record supported, conflicting, unverified or inapplicable for each relevant check with the decisive section and reason. Matching numbers or successful API responses cannot prove compatibility. Retain existing safeguards, isolate conflicts and route unresolved decisions to the relevant authority. Never infer permission from the candidate. Handle an unavailable required release as [pending](#review-unreleased-methodology).
 
 Return one consolidated candidate with exact pins, proposed changes, evidence, restrictions and decisions needed. Read-only preparation may produce a draft in chat. Save the record and apply proposed files only within approved scope. Keep deletions, settings, credentials, enforcement changes and publication with their authorized operators. Obtain applicable independent review and explicit acceptance of the exact snapshot. Record activation separately, with its date and rollback route. Reassess the affected rows when a release, capability, risk or obligation changes.
 
