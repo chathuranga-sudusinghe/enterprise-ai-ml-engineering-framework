@@ -24,9 +24,11 @@ Canary guidance supports bounded exposure, service-objective guidance supports m
 | Activity | Prerequisite | Decision and feedback |
 | --- | --- | --- |
 | Prepare release | Identified artifact with applicable integration, evaluation and review evidence. | Decide whether it can be distributed or promoted. Resolve candidate or provenance gaps before release. See [REL](requirements.md#rel). |
-| Deploy the candidate | Accepted release, when applicable, and target-specific readiness evidence. | Authorize a bounded rollout to a named environment if health, exposure and recovery criteria are satisfied. Pause or recover if rollout conditions fail. See [DEP](requirements.md#dep). |
+| Deploy for operational use | Accepted integrated verification and intended-use validation for the exact candidate, plus target-specific readiness. Also require release acceptance where a formal release process applies. | Authorize a bounded rollout to a named environment if health, exposure and recovery criteria are satisfied. Pause or recover if rollout conditions fail. See [EVAL](requirements.md#eval) and [DEP](requirements.md#dep). |
 | Operate and assess reliance | Known deployed revision and configuration, appropriate indicators and assigned responders. | Decide whether the system meets reliance criteria over a stated window. Operational evidence may reopen design, limit exposure or require rollback. Track business outcome evidence separately. See [OPS](requirements.md#ops). |
 | Change or retire | Known consumers, dependent evidence, retained assets and continuing obligations. | Revalidate affected decisions, verify migration or recovery, or confirm continuity and closure of retirement obligations. See [CHANGE](requirements.md#change). |
+
+A [controlled validation deployment](verification-and-acceptance.md#controlled-validation-deployments) can collect evidence before intended-use acceptance. Obtain authorization for the validation scope, safeguards and exposure limits. Return its findings to integrated verification and intended-use validation before requesting deployment for operational use.
 
 ## Combining, skipping and reopening work
 

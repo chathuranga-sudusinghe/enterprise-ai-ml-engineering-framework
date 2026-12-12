@@ -23,11 +23,15 @@ Assign responsibility by decision. Identify who represents the intended users, w
 | Comparator or experiment acceptance | Applicable [EXP](requirements.md#exp) and [EVAL](requirements.md#eval) criteria establish a credible comparator, comparable conditions and limits on conclusions. | Correct the comparison, obtain additional evidence or retain only an exploratory claim. |
 | Integrated verification and intended-use validation | [EVAL](requirements.md#eval), [INT](requirements.md#int), [RISK](requirements.md#risk) and applicable overlays establish the exact candidate's contracts, safeguards, workflow performance and intended-use criteria. | Return to the affected requirement or activity. Strong component results cannot compensate for a failed consequential system criterion. |
 | Release acceptance | Applicable verification results, [REL](requirements.md#rel) evidence, known limitations and identified approval establish whether an artifact can be distributed or promoted. | Hold the release or reassess the distribution scope, artifact and evidence. |
-| Deployment authorization | [DEP](requirements.md#dep) establishes target-specific configuration, permissions, allowed exposure, health and recovery. Check the relationship to the accepted artifact where release applies. | Hold or pause deployment. Recover if exposure conditions fail. |
+| Deployment authorization | For operational use, the exact candidate needs accepted integrated verification and intended-use validation under [EVAL](requirements.md#eval), plus release acceptance when a formal release applies. [DEP](requirements.md#dep) establishes target readiness, permissions, exposure, health and recovery. For validation only, assess readiness against the [controlled validation criteria](#controlled-validation-deployments). | Hold or pause deployment if the applicable prerequisites are missing or fail. Recover if exposure conditions fail. |
 | Operational acceptance | [OPS](requirements.md#ops) observations for the deployed revision over the agreed window justify reliance within operating bounds, with responders and residual risks identified. | Defer reliance, limit exposure or recover. Reopen design or operational criteria as appropriate. |
 | Change or retirement | [CHANGE](requirements.md#change) establishes impact, revalidation, continuity, revocation, asset disposition and handover where applicable. | Keep continuing obligations open. Correct gaps and check that affected decisions remain valid. |
 
 Review related decisions together when convenient and preserve their distinct dispositions. A release can be accepted while deployment to a particular environment remains unauthorized. A successful rollout can precede the observation needed for operational acceptance.
+
+### Controlled validation deployments
+
+Authorize a validation deployment separately when evidence must be collected in the target environment or a representative one. Record the exact revision, validation objectives, environment, permitted participants and data, exposure and time limits, safeguards, monitoring, stop and recovery criteria, and accountable authorization. Require evidence that the critical safeguards for the validation scope work before exposing participants or systems. Keep the authorized use within those limits and return the observations to the integrated verification and intended-use decision. Operational use requires a separate deployment decision after intended-use acceptance and any applicable release acceptance.
 
 ## Protected evaluation
 
@@ -59,6 +63,8 @@ Assume reviewers see protected results for candidate A and use them to select ca
 ### Release, deployment and reliance
 
 Assume a reviewed artifact is approved for distribution, but the destination lacks evidence that recovery works under its configuration. Record release acceptance and withhold deployment authorization. Once the applicable recovery evidence is supplied and rollout is authorized, assess operational reliance over the agreed window. A processing-time improvement supports an efficiency claim in that window. An improvement to the underlying business outcome needs its own evidence.
+
+Assume an internal workflow has no formal release step and still lacks intended-use evidence. A controlled deployment may collect that evidence under separately approved safeguards, exposure limits and stop criteria. Withhold authorization for operational use until integrated verification and intended-use validation are accepted for the candidate and the target meets deployment readiness criteria. Assess ongoing reliance after the authorized rollout.
 
 ### Security evidence at deployment
 
