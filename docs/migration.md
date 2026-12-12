@@ -16,7 +16,7 @@ The Owner selected Issue #10 as the umbrella. Keep it open through integrated ac
 | --- | --- |
 | Foundation · integrated via PR #12 | Preserve the research, ecosystem, review history and approved GitHub template removals. Correct the resolver, reconcile this inventory, verify the candidate and record outstanding restrictions. |
 | A · Research-driven system engineering, after foundation integration | Derive technical requirements, iterative decisions, applicability and verification methods from the knowledge register. Connect architecture, software, AI, infrastructure and operations. Trace consequential claims to sources, criteria and decision evidence. Resolve F01, F05 and F07 without assuming stage or rule counts. |
-| B · Adaptive evidence and modernization, after A | Explain how existing artifacts satisfy A’s criteria. Trial new and existing adoption with and without examples. Verify legacy coverage, links and history before retiring superseded files. Complete navigation, versioning consolidation and applicable inheritance checks. Reconcile the F04 placeholder under the [foundation disposition](adoption.md#github-community-templates). Address F06, F08 and F09. |
+| B · Adaptive evidence and modernization, after A | Explain how existing artifacts satisfy A’s criteria. The original trials for new and existing adoption are now optional under the [Owner decision](adoption.md#owner-decision-on-adoption-and-retirement). Verify legacy coverage, links and history before retiring superseded files. Complete navigation, versioning consolidation and applicable inheritance checks. Reconcile the F04 placeholder under the [foundation disposition](adoption.md#github-community-templates). Address F06, F08 and F09. |
 | C · Rights, citation and release readiness, after B’s material inventory | Rights investigation can start earlier. Verify provenance, licensing authority, notices, attribution and citation syntax (F02). Reconcile release metadata and migration impact. Record unresolved blockers before integrated acceptance. Publication remains Owner-operated. |
 
 ### What changes for adopters
@@ -59,11 +59,11 @@ Use the [evidence principle](knowledge-register.md#evidence-without-a-prescribed
 | `data-readiness-and-lineage.md`, `experiment-and-baseline.md`, `evaluation-plan-and-report.md` | Prefer identified source manifests, experiment records and evaluation results to copying measurements into extra forms. |
 | `acceptance-decision.md`, `operations-and-retirement-plan.md` | Show how approval records, service evidence, recovery exercises and decommissioning records support separate decisions. |
 
-Child B should retain an example only where it helps an adopter make or verify a decision. Revisit overlap during the usability exercises. The numbered forms are retained v2.1.0 material pending the [independent trial](adoption.md#independent-trial-brief). Apply v3 applicability and protected evaluation when reviewing v3. Legacy size labels and a fixed evaluation dataset alone cannot demonstrate those decisions.
+The two optional examples help with different adoption decisions. Existing project records can replace either or both. The numbered forms are archived v2.1.0 material. Apply v3 applicability and protected evaluation when reviewing v3. Legacy size labels and a fixed evaluation dataset alone cannot demonstrate those decisions.
 
 ## Legacy disposition
 
-The Owner superseded the case-study relocations and authorized the exact retirement batch under Issue #15 subject to its evidence conditions. The eleven framework paths below were removed from the active tree. The thirteen numbered templates remain while independent adoption-trial evidence is pending. Links identify the immutable sources and preserve the historical fields, examples, decisions and attribution.
+The Owner superseded the case-study relocations and authorized the retirement batches under Issue #15 subject to their evidence conditions. The eleven framework paths below and the thirteen numbered templates were removed from the active tree. Links identify the immutable sources and preserve the historical fields, examples, decisions and attribution.
 
 | Retire after verification | Destination |
 | --- | --- |
@@ -150,7 +150,7 @@ Use [lifecycle dependencies](../framework/lifecycle.md) to locate each decision 
 
 Preserve each applicable decision and its supporting evidence. The middle column gives examples of where a reviewer might find it. No replacement file is required. Verify meaningful coverage, including negative results and exceptions, before withdrawing a legacy form.
 
-| Retire after verification | Decision family and possible evidence source | Evidence to retain |
+| Retired v2.1.0 form | Decision family and possible evidence source | Evidence to retain |
 | --- | --- | --- |
 | [templates/01_problem_definition_template.md](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/templates/01_problem_definition_template.md) | REQ · stakeholder brief or backlog | Stakeholders, need and scope |
 | [templates/02_success_metrics_risks_template.md](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/templates/02_success_metrics_risks_template.md) | REQ, RISK · outcome criteria and risk register | Outcome contract, guardrails and risk |
@@ -180,18 +180,18 @@ These F01–F09 identifiers refer to the December repository inspection, separat
 | F06 · The recommender example has no completed results | Removed both active case-study files after checking known inbound references and preserving the v2.1.0 archive and attribution. No active adopter dependency was identified in the sources inspected. The archive records the example as incomplete. |
 | F07 · Fixed evaluation data lacks a clear access and reuse decision | Child A defines [protected evaluation](../framework/verification-and-acceptance.md#protected-evaluation). The [F07 walkthrough](../framework/verification-and-acceptance.md#f07-reuse-of-a-protected-result) records how exposure during selection changes the claim and its confirmation requirement. |
 | F08 · CHANGELOG uses the former repository name | Corrected the canonical comparison and release targets in [CHANGELOG.md](../CHANGELOG.md). The comparison resolved from v2.1.0 to `dev`, and the canonical release page returned HTTP 200. The dated release entries are preserved. [Navigation evidence](references.md#child-b-navigation-checks) |
-| F09 · PR form has generic validation prompts | The local override was removed in the foundation, and the current account template still asks for verification and limitations. Destination chooser and PR prefill remain open pending signed-in preview without submission. [Destination evidence](references.md#child-b-navigation-checks) |
+| F09 · PR form has generic validation prompts | The foundation removed the local override. The shared template asks for verification and limitations. The PR #16 reviewer reported passing signed-in destination checks. Itemized chooser and PR prefill observations are unrecorded. [Destination evidence](references.md#child-b-navigation-checks) |
 
 Child A's written decision paths were independently reviewed, accepted and integrated in PR #14. The walkthroughs establish documentation evidence. Child B uses those paths when verifying coverage before retirement.
 
 ### Child B coverage and retirement checks
 
-The file, rule, gate, roadmap and template tables above identify the historical paths and the working destinations. The approved removals are recorded under [Retirement outcome](#retirement-outcome). The numbered forms still have an outstanding usability condition.
+The file, rule, gate, roadmap and template tables above identify the historical paths and the working destinations. Both authorized removal batches are recorded under [Retirement outcome](#retirement-outcome).
 
 | Material | Coverage observed in the candidate | Before retirement |
 | --- | --- | --- |
 | Eleven framework documents in [Legacy disposition](#legacy-disposition) | The methodology and lifecycle cover discovery through retirement. The catalogue, profiles and acceptance criteria carry the [rule](#rule-crosswalk), [gate](#gate-crosswalk) and [roadmap](#roadmap-continuity) mappings. The evidence guide covers [evidence and exceptions](../framework/evidence.md#handle-failures-and-limits), [metrics](../framework/evidence.md#choose-measures-and-decision-thresholds), ownership and escalation, and [case-study reporting](../framework/evidence.md#report-outcomes-and-lessons). | Removed after confirming replacement coverage and checking known inbound paths and fragments. The case study index retired in the same batch as the case study format. |
-| Thirteen forms in the [template crosswalk](#template-crosswalk) | The existing-artifact guide routes purpose, risks, data, comparison, evaluation, release, deployment, operations and restoration to reviewable records. Disclosure remains with the applicable disclosure procedure. The adoption guide separates the two optional examples by purpose. | Complete the adoption trials and check that distinctive fields such as split use, uncertainty, escalation, backup evidence and post-incident follow-up can be found. Retain the historical forms while external inbound coverage and exact retirement conditions are open. |
+| Thirteen forms in the [template crosswalk](#template-crosswalk) | The existing-artifact guide routes purpose, risks, data, comparison, evaluation, release, deployment, operations and restoration to reviewable records. Disclosure remains with its applicable authority. | Numbered forms retired after checking coverage, the original blobs and known inbound references. Practical usability remains unmeasured. |
 | `VERSIONING.md` | [Framework versioning](../CONTRIBUTING.md#framework-versioning) distinguishes corrections, compatible extensions and changes requiring migration. [CHANGELOG.md](../CHANGELOG.md) records development changes and preserves the dated v2.1.0 entry. The README now points to the consolidated guidance. | Removed. The original headings and release-line examples remain at the pinned historical destination. |
 | `case_studies/README.md` and `case_studies/ecommerce_recommender_case_study.md` | The active README routes readers to the methodology. The [historical directory](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/tree/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/case_studies) preserves the incomplete example and attribution. | Both files removed. No known external adopter link was identified. |
 
@@ -201,9 +201,9 @@ The initial local inbound scan covered tracked Markdown and the citation record.
 
 The Owner authorized the 27 paths below from `framework/01_framework_overview.md` through `VERSIONING.md`, inclusive, against candidate SHA-256 `896fe30ad45d789bde14c8df97cc3d57e24f5698388f0138a3afef35d380a54f`. `SECURITY.md` and `CODE_OF_CONDUCT.md` are outside that batch and remain in the repository. The [file](#legacy-disposition), [rule](#rule-crosswalk), [gate](#gate-crosswalk), [roadmap](#roadmap-continuity) and [template](#template-crosswalk) crosswalks preserve the source paths and technical mappings. The immutable v2.1.0 revision preserves the original notices and attribution.
 
-The table preserves the path-specific conditions of that approval. The 14 qualifying removals and the 13 retained paths are recorded in the outcome below.
+The table preserves the original conditions for the 27 authorized paths. The later [Owner decision](adoption.md#owner-decision-on-adoption-and-retirement) supersedes the trial dependency for the numbered forms. See the [retirement outcome](#retirement-outcome) for the disposition of both batches. The last two rows record current restrictions for the retained local policies.
 
-| Relative path | Replacement and coverage checked | Remaining dependency |
+| Relative path | Replacement and coverage checked | Historical retirement condition or retained-policy restriction |
 | --- | --- | --- |
 | `framework/01_framework_overview.md` | [Framework overview](../framework/README.md) connects lifecycle, profiles, criteria and evidence. The eight principles and the risk-based tailoring approach carry the useful foundations. | Common conditions. |
 | `framework/02_8_stage_lifecycle.md` | [Lifecycle](../framework/lifecycle.md) and [decision criteria](../framework/verification-and-acceptance.md#decision-criteria) cover intended use through maintenance and retirement, with dependencies and evidence in place of the fixed sequence. | Common conditions. |
@@ -246,22 +246,22 @@ The preflight checked the comments available for Issues #10, #13 and #15. It fou
 The post-approval review included the repository records, Issue #10, #13 and #15 discussions, and the PR #14 discussion. These sources identified no named downstream adopter or mutable legacy link to contact or fix. This is a bounded check. It does not establish that all public clones, bookmarks or forks are free of such links. No external repository was modified.
 
 - **Removed:** All eleven historical framework documents, both case-study files, and `VERSIONING.md`. The case study and its format were removed together. Each removed path was verified byte-for-byte against the Child A baseline before removal, with a corresponding file in the immutable v2.1.0 archive.
-- **Retained:** All thirteen numbered templates. Their retirement depends on the [remaining evidence](#numbered-template-retirement-prerequisites). Existing records and optional examples can support the same decisions.
+- **Removed in the follow-up:** All thirteen numbered templates under the [Owner decision](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/issues/15#issuecomment-7643979219). Each file matched its immutable v2.1.0 copy byte-for-byte, including its original copyright and license notice. The [template crosswalk](#template-crosswalk) preserves the individual paths and evidence mappings.
 - **Retained outside the batch:** `SECURITY.md`, `CODE_OF_CONDUCT.md` and the existing licensing and citation records. Signed-in GitHub previews and any policy inheritance decisions remain separate.
 
 If a reader arrives through a legacy branch link, direct them first to the [active methodology](../framework/README.md), then to the corresponding rule, gate, roadmap or template mapping above. For an old heading or exact released text, use the same path and fragment at the [immutable v2.1.0 tree](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/tree/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0). For the retired case study use the [pinned incomplete example](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/case_studies/ecommerce_recommender_case_study.md). For versioning use [current contribution guidance](../CONTRIBUTING.md#framework-versioning) or the [original versioning document](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/VERSIONING.md) with its original fragment.
 
 ### Numbered template retirement prerequisites
 
-The [exact retirement inventory](#exact-retirement-candidates) maps each numbered path to its current destination. Before removing any of these paths, record independent human [adoption-trial results](adoption.md#independent-trial-brief) for the exact candidate with and without examples, including limitations. Confirm applicable coverage, known inbound routes and immutable historical destinations for the path being removed. Record human review and Owner acceptance of the evidence under the existing conditional authorization. Treat an unexercised path or use condition as unobserved when interpreting a trial. Use the linked crosswalk and review evidence to assess coverage that a task did not exercise.
+The [current Owner decision](adoption.md#owner-decision-on-adoption-and-retirement) supersedes the earlier mandatory trial condition. The follow-up confirmed each numbered path's replacement in the [exact retirement inventory](#exact-retirement-candidates) and its original at the pinned v2.1.0 revision. Repository Markdown and the available Issue #10, #13 and #15 and PR #14 and #16 discussions showed no mutable inbound link to a numbered form and identified no named adopter requiring a redirect. This check is bounded to those sources. For later reports of old links, use the immutable destination or the corresponding v3 evidence mapping.
 
-| Numbered forms | Evidence still needed or to carry forward |
+| Numbered forms | Replacement evidence carried forward |
 | --- | --- |
-| 01 | Show that a new adopter can establish intended use, outcomes, assumptions and accountable decisions using existing records without an example. |
-| 02–07, 10 | Apply the common conditions. Confirm that the individual destinations still cover thresholds and risk, data lineage and readiness, comparison and protected evaluation, and authorized deployment. |
-| 08, 09, 11 | The documentation re-review found the earlier coverage gaps addressed. Carry forward the [source-to-requirement trace](knowledge-register.md#how-engineering-decisions-connect) for adversarial resilience, accessibility and user communication, and alert routing, model maintenance and revalidation. The common conditions still apply. |
-| 12 | Show that an existing adopter using project records can identify the restorable baseline, evidence that supports restoration, and the conditions and authority for invoking it. |
-| 13 | The pinned governing core §10 supplies this repository's disclosure obligation. Preserve any applicable external disclosure obligations under their own authority. The common conditions still apply. |
+| 01 | Requirements and the evidence guide carry intended use, outcomes, assumptions and accountable decisions. |
+| 02–07, 10 | Individual mappings cover thresholds and risk, data lineage and readiness, comparison and protected evaluation, and authorized deployment. |
+| 08, 09, 11 | The approved technical re-review and [source-to-requirement trace](knowledge-register.md#how-engineering-decisions-connect) cover adversarial resilience, accessibility and user communication, alert routing, model maintenance and revalidation. |
+| 12 | Deployment and change guidance cover the restorable baseline, restore evidence, trigger and authority. |
+| 13 | The pinned governing core §10 supplies this repository's disclosure obligation. Preserve adopter-specific obligations under their own authority. |
 
 ### Integrated coverage after retirement
 
@@ -273,7 +273,7 @@ The [exact retirement inventory](#exact-retirement-candidates) maps each numbere
 | DevOps and MLOps | [INT](../framework/requirements.md#int), [REL](../framework/requirements.md#rel), [DEP](../framework/requirements.md#dep) and [CHANGE](../framework/requirements.md#change) connect software, data, model or index, configuration and infrastructure revisions to promotion, exposure and revalidation. [Delivery and maintenance sources](references.md#delivery-and-maintenance-evidence) |
 | Security, privacy, reliability and operations | [RISK](../framework/requirements.md#risk), [DEP](../framework/requirements.md#dep), [OPS](../framework/requirements.md#ops) and [CHANGE](../framework/requirements.md#change) cover access, privacy, secrets, logs, service limits, monitoring, response, recovery and retirement. |
 
-The initial inspection mapped coverage at the level of framework obligations. Independent review found gaps in adversarial resilience, user-facing accessibility and communication, and operational refresh and alert routing. The Owner authorized targeted refinements and explicit data minimization in [Issue #15](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/issues/15). The [research trace](knowledge-register.md#how-engineering-decisions-connect) links each refinement to existing requirements. The amended candidate needs independent review and acceptance. Project-level configurations, tests and runbooks still depend on the adopter's environment and risk.
+The initial inspection mapped coverage at the level of framework obligations. Independent review found gaps in adversarial resilience, user-facing accessibility and communication, and operational refresh and alert routing. The Owner authorized targeted refinements and explicit data minimization in [Issue #15](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/issues/15). The [research trace](knowledge-register.md#how-engineering-decisions-connect) links each refinement to existing requirements. [PR #16](adoption.md#pr-16-review-and-integration) integrated the independently approved refinements. Project-level configurations, tests and runbooks depend on the adopter's environment and risk.
 
 ### Optional examples
 
@@ -281,11 +281,11 @@ Keep [project-adoption-record.md](../templates/project-adoption-record.md) as an
 
 Keep [existing-project-audit.md](../templates/existing-project-audit.md) as an optional transition assessment where existing decisions or recovery points need review. Its distinct output is the impact on consumers and prior evidence, plus restoration and interim restrictions. The narrowed example links to the consolidated decision instead of repeating its resolution ledger and approval history. If independent users can capture the same transition assessment without a separate form, reconsider this example on that evidence.
 
-Retain both for the forthcoming trials so each can be assessed on its own contribution. A single project record may cover both purposes. Consider consolidating the examples if observed use shows that an optional transition section or an existing change review preserves the same decisions and reduces repeat entry.
+Retain both because the adoption decision stands on its own for new projects, while the audit serves migrations that need a separate evidence-validity and recovery assessment. The adoption record links to that assessment. A single existing project record can serve both purposes. Practical use can reveal whether a combined example would reduce repeat entry without losing either decision.
 
 ### Proposed retained structure for Child C
 
-This is the proposed 23-file inventory after the remaining thirteen numbered templates meet their retirement conditions. The current candidate contains these paths and those thirteen retained templates. The two local policies remain in this inventory while inheritance and project-specific coverage are unverified. The file count describes the proposal.
+This is the 23-file working inventory after both retirement batches. The two local policies remain while effective inheritance and preservation of project-specific guidance are unverified. Verify the final retained material during Child C's integrated assessment.
 
 | Retained paths | Distinct purpose |
 | --- | --- |

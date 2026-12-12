@@ -6,7 +6,7 @@ This guide belongs to the [v3 development candidate](migration.md). Record the g
 
 Use your existing records or the [optional adoption example](../templates/project-adoption-record.md). Adapt, combine, replace or omit the examples. A traceable decision may span several systems. Preserve the evidence required by the applicable authorities, including exact pins, regardless of format. See [evidence without a prescribed format](knowledge-register.md#evidence-without-a-prescribed-format).
 
-The numbered forms are [retained v2.1.0 material](migration.md#optional-adoption-examples) pending independent adoption trials. Existing project evidence can satisfy the v3 methodology without a template, prescribed format or fixed set of artifacts.
+Existing project evidence can satisfy the v3 methodology without a template, prescribed format or fixed set of artifacts. Use the [v2.1.0 crosswalk](migration.md#template-crosswalk) when mapping evidence previously recorded on a retired form.
 
 ## Decide what applies
 

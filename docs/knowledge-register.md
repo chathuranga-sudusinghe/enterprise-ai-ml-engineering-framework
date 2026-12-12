@@ -117,7 +117,7 @@ REQ owns intended use, ARCH owns trade-offs, RISK owns safeguard criteria and EV
 
 **Design decision.** Use one [adoption entry point](project-adoption.md) to collect the applicable decisions. [Release and tag evidence](references.md#release-discovery-and-version-ordering) establishes candidate identity. Compatibility needs revision-specific review. An explicit target, a discovered update and an authorized baseline can all differ.
 
-**Decision evidence.** Have an independent engineer try both paths without coaching. Record errors, omissions, rework, decision evidence and limits. Usability trials remain pending.
+**Decision evidence.** To evaluate usability, observe an independent adopter using the relevant path without coaching. Record errors, omissions, rework, decision evidence and limits. The [Issue #15 decision](adoption.md#owner-decision-on-adoption-and-retirement) uses documentation walkthroughs, engineering coverage verification and technical review for the current acceptance assessment. Practical adoption will inform later releases.
 
 ## How engineering decisions connect
 

@@ -56,6 +56,8 @@ The published [account chooser configuration](https://github.com/chathuranga-sud
 
 The [published issue form](https://github.com/chathuranga-sudusinghe/.github/blob/dev/.github/ISSUE_TEMPLATE/bug_or_docs.yml) at blob `ee36ff5a2b8829a75aa299dfd31202689dfa0a60` requires the observed problem, expected result, and reproduction steps or affected location. The [published support policy](https://github.com/chathuranga-sudusinghe/.github/blob/dev/SUPPORT.md) at blob `047dd5589dafd31db3cd0730d9ff671be76670b3` identifies support and permissions channels. These are source observations from the same check date.
 
+The [PR #16 approval](adoption.md#pr-16-review-and-integration) subsequently reported passing signed-in destination checks. Source observations establish the expected fields, contact links and PR prompts. Itemized destination observations and availability of GitHub private reporting remain unrecorded.
+
 Rechecked on 12 December 2026 for the [conditional local policy removals](migration.md#exact-retirement-candidates). GitHub Docs, “About default community health files” and “Supported file types,” describes fallback from a public account `.github` repository for supported types when the destination has no corresponding file. Both `SECURITY.md` and `CODE_OF_CONDUCT.md` are supported. This repository has root overrides for both, so the documented fallback and published sources establish eligibility only. Effective destination inheritance still needs evidence on the intended revision. [GitHub default community health files](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file)
 
 ## Tool and platform guidance
