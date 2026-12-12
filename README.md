@@ -57,7 +57,7 @@ The [knowledge register](docs/knowledge-register.md#foundational-principles) rec
 - **New projects.** Define the intended use, affected people and success criteria. Select the applicable requirements and verification depth. Use [existing project evidence](framework/evidence.md) to connect criteria, results and accountable decisions.
 - **Existing projects.** Record the current release and approvals, then compare the proposed edition against that baseline. Use the [migration guide](docs/migration.md#what-changes-for-adopters) to decide which evidence remains valid, what needs rechecking and how to restore the accepted baseline.
 
-Follow the [unified adoption guide](docs/project-adoption.md) to resolve published releases or record an unreleased review separately. Use the optional adoption examples when they help. The numbered forms are [retained v2.1.0 material](docs/migration.md#optional-adoption-examples) pending independent adoption trials.
+Follow the [unified adoption guide](docs/project-adoption.md) to resolve published releases or record an unreleased review separately. Use your own engineering records or adapt the optional adoption examples. The [migration crosswalk](docs/migration.md#template-crosswalk) links each retired form to current evidence guidance and its original v2.1.0 file.
 
 ## Engineering and governance
 

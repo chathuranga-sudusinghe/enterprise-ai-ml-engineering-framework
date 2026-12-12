@@ -13,12 +13,14 @@ This file records notable framework and repository changes. Its structure is ins
 
 - Route v3 readers to the lifecycle, requirements, profiles, evidence and acceptance guidance.
 - Consolidate compatibility and release guidance in [CONTRIBUTING.md](CONTRIBUTING.md#framework-versioning).
+- Integrate the adaptive evidence guide and the independently reviewed engineering refinements in [PR #16](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/pull/16).
 - See the [migration inventory](docs/migration.md) for continuity with v2.1.0 and material still under review.
 
 ### Removed
 
 - Retired the legacy framework documents, incomplete case study and its index, and `VERSIONING.md` from the development tree. The [retirement record](docs/migration.md#retirement-outcome) links replacements and the original released material.
-- The foundation removed local issue and pull request template overrides in favor of shared defaults. [Destination checks](docs/adoption.md#owner-operated-github-previews) remain pending.
+- Retired the numbered v2.1.0 engineering forms. The [template crosswalk](docs/migration.md#template-crosswalk) links their original versions and shows how existing project evidence can serve the same purposes.
+- The foundation removed local issue and pull request template overrides in favor of shared defaults. The [adoption record](docs/adoption.md#pr-16-review-and-integration) records the destination check result and its limits.
 
 ## [2.1.0] - 2026-06-12
 
