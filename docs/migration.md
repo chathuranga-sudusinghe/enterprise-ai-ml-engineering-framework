@@ -10,11 +10,11 @@ Preserve problem-first engineering, credible simple comparators, early authorize
 
 ## Delivery responsibilities
 
-The Owner selected Issue #10 as the umbrella. Keep it open through integrated acceptance and the approved v3.0.0 release. Finish the current foundation candidate together. Child labels below describe workstreams, not created issues. The Owner assigns actual issues and short-lived branches from the accepted integration baseline for reviewed squash PRs to `dev`. Use non-closing references to #10. Reserve `main` for the approved release process.
+The Owner selected Issue #10 as the umbrella. Keep it open through integrated acceptance and the approved v3.0.0 release. [PR #12](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/pull/12) integrated the foundation at `9d53badfd2d74025c981cb83d858ef69af4c0c55`. [Issue #13](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/issues/13) tracks Child A. The Owner assigns issues and short-lived branches from the accepted integration baseline for reviewed squash PRs to `dev`. Use non-closing references to #10. Reserve `main` for the approved release process.
 
 | Workstream and dependency | Scope and exit evidence |
 | --- | --- |
-| Foundation · current #10 branch | Preserve the research, ecosystem, review history and approved GitHub template removals. Correct the resolver, reconcile this inventory, verify the candidate and record outstanding restrictions. |
+| Foundation · integrated via PR #12 | Preserve the research, ecosystem, review history and approved GitHub template removals. Correct the resolver, reconcile this inventory, verify the candidate and record outstanding restrictions. |
 | A · Research-driven system engineering, after foundation integration | Derive technical requirements, iterative decisions, applicability and verification methods from the knowledge register. Connect architecture, software, AI, infrastructure and operations. Trace consequential claims to sources, criteria and decision evidence. Resolve F01, F05 and F07 without assuming stage or rule counts. |
 | B · Adaptive evidence and modernization, after A | Explain how existing artifacts satisfy A’s criteria. Trial new and existing adoption with and without examples. Verify legacy coverage, links and history before retiring superseded files. Complete navigation, versioning consolidation and applicable inheritance checks. Reconcile the F04 placeholder under the [foundation disposition](adoption.md#github-community-templates). Address F06, F08 and F09. |
 | C · Rights, citation and release readiness, after B’s material inventory | Rights investigation can start earlier. Verify provenance, licensing authority, notices, attribution and citation syntax (F02). Reconcile release metadata and migration impact. Record unresolved blockers before integrated acceptance. Publication remains Owner-operated. |
@@ -32,6 +32,8 @@ The following is a purpose-based proposal. Keep only documents that answer a dis
 | Assess remaining local overrides | Prefer central `SECURITY.md` and `CODE_OF_CONDUCT.md` where compatible. Preserve necessary local guidance and repair direct links, including agent instructions, before separately authorized removal. Confirm private reporting and escalation routes. |
 | Retire active project association in B | Retire [case_studies/README.md](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/case_studies/README.md) and the [incomplete recommender example](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/case_studies/ecommerce_recommender_case_study.md). Cancel both proposed relocations. Keep historical status and attribution at the release revision. |
 | Consolidate and verify | Retire `VERSIONING.md` after consolidation. Correct `CITATION.cff` against the schema. Transition to one `LICENSE` and applicable `NOTICE` only under [rights and retirement](#rights-and-retirement). Keep historical `AI_USAGE.md` and the empty `docs/images/.gitkeep` retired. |
+
+The [Child A methodology](../framework/README.md) contains the lifecycle, catalogue, profiles and decision criteria. Detailed evidence guidance in `framework/evidence.md` remains assigned to Child B. Legacy files, historical references and the existing licensing remain in place.
 
 ### Optional engineering examples
 
@@ -83,7 +85,7 @@ The [original roadmap](https://github.com/chathuranga-sudusinghe/ai-ml-engineeri
 
 ### Rule crosswalk
 
-The legacy rule headings control this mapping. The grouped checklist is unreliable for rule identity. Resolve destination families through the [knowledge entries](knowledge-register.md#traceability-and-ownership) until the catalogue exists.
+The legacy rule headings control this mapping. The grouped checklist is unreliable for rule identity. Match each destination family ID against the [requirements catalogue](../framework/requirements.md), then follow its knowledge entries to the supporting sources. Use the [profiles](../framework/profiles.md) to decide which requirements apply.
 
 | Original rule and heading reference | Destination and evidence change |
 | --- | --- |
@@ -120,18 +122,18 @@ The legacy rule headings control this mapping. The grouped checklist is unreliab
 
 ### Gate crosswalk
 
-Use lifecycle dependencies to locate each decision and `framework/verification-and-acceptance.md` for its criteria. Stage number alone cannot identify a gate.
+Use [lifecycle dependencies](../framework/lifecycle.md) to locate each decision and the [decision criteria](../framework/verification-and-acceptance.md#decision-criteria) to assess it. Stage number alone cannot identify a gate.
 
 | Original gate | Decision destination |
 | --- | --- |
-| [1](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/framework/05_stage_completion_gates.md#gate-1-problem-and-scope) Problem and scope | Requirements and intended-use decision |
-| [2](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/framework/05_stage_completion_gates.md#gate-2-success-and-risk) Success and risk | Requirements criteria and architecture risk disposition |
-| [3](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/framework/05_stage_completion_gates.md#gate-3-data-readiness) Data readiness | Data and integration readiness |
-| [4](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/framework/05_stage_completion_gates.md#gate-4-baseline) Baseline | Comparator and experiment acceptance |
-| [5](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/framework/05_stage_completion_gates.md#gate-5-advanced-solution) Advanced solution | Architecture choice and evidence plan |
-| [6](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/framework/05_stage_completion_gates.md#gate-6-system-evaluation) System evaluation | Integrated verification and intended-use validation |
-| [7](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/framework/05_stage_completion_gates.md#gate-7-delivery-and-deployment) Delivery and deployment | Separate release acceptance and deployment authorization |
-| [8](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/framework/05_stage_completion_gates.md#gate-8-monitoring-and-maintenance) Monitoring and maintenance | Operational acceptance, followed by change, recovery and retirement decisions |
+| [1](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/framework/05_stage_completion_gates.md#gate-1-problem-and-scope) Problem and scope | **Requirements and design** for intended use and scope. |
+| [2](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/framework/05_stage_completion_gates.md#gate-2-success-and-risk) Success and risk | **Requirements and design** for success criteria and residual risk. |
+| [3](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/framework/05_stage_completion_gates.md#gate-3-data-readiness) Data readiness | **Input and integration readiness** for data readiness. |
+| [4](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/framework/05_stage_completion_gates.md#gate-4-baseline) Baseline | **Comparator or experiment acceptance** for baseline evidence. |
+| [5](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/framework/05_stage_completion_gates.md#gate-5-advanced-solution) Advanced solution | **Requirements and design** for the architecture choice and evidence plan. Use **Comparator or experiment acceptance** where experimental evidence supports the choice. |
+| [6](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/framework/05_stage_completion_gates.md#gate-6-system-evaluation) System evaluation | **Integrated verification and intended-use validation** for system evaluation. |
+| [7](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/framework/05_stage_completion_gates.md#gate-7-delivery-and-deployment) Delivery and deployment | **Release acceptance** and **Deployment authorization** for their respective decisions. |
+| [8](https://github.com/chathuranga-sudusinghe/ai-ml-engineering-framework/blob/7c8ea2ec5bb212c9aea15e47cf4212df1efd26a0/framework/05_stage_completion_gates.md#gate-8-monitoring-and-maintenance) Monitoring and maintenance | **Operational acceptance** and **Change or retirement** for monitoring, maintenance and recovery. |
 
 ### Template crosswalk
 
@@ -159,15 +161,17 @@ These F01–F09 identifiers refer to the December repository inspection, separat
 
 | Finding and evidence | Resolution and verification |
 | --- | --- |
-| F01 · Checklist group 11–15 calls advanced rules baseline experiments | Follow individual IDs above. Trace each applicable obligation to evidence and back. Test retrieval and authority records independently of comparator evidence. |
+| F01 · Checklist group 11–15 calls advanced rules baseline experiments | The [rule crosswalk](#rule-crosswalk) maps rules 11–15 individually. The [F01 walkthrough](../framework/verification-and-acceptance.md#f01-evidence-for-distinct-obligations) shows why comparator evidence leaves retrieval, generation, action and protocol checks open. |
 | F02 · Root `type: generic` in `CITATION.cff` violates the [schema](references.md#publication-and-rights-checks) | Select a truthful supported representation, retain historical citation details and validate the entire record, including the separate nested citation. |
 | F03 · README named the v3.0.1 candidate | Updated the [baseline summary](../README.md#engineering-and-governance) to distinguish bootstrap acceptance, v3.2.0 migration and engineering release status. |
 | F04 · SECURITY names a placeholder route | Open in Child B. The [verified private fallback](references.md#private-reporting-route) clears the foundation dependency. Reconcile local security and conduct guidance and confirm the project route before closure. |
-| F05 · Gate 2 covers success and risk while stage 2 is data | Use the decision mapping above. Test prerequisites and return paths, including combined or skipped activities. |
+| F05 · Gate 2 covers success and risk while stage 2 is data | The Child A lifecycle separates success and risk from input readiness. The [F05 walkthrough](../framework/verification-and-acceptance.md#f05-decisions-after-combining-or-skipping-activities) exercises combined work, a justified omission and a return path after rights change. |
 | F06 · The recommender example has no completed results | Remove the active association. Preserve the incomplete status at the historical revision and verify inbound references before retirement in B. |
-| F07 · Fixed evaluation data lacks a clear access and reuse decision | Apply the [protected evaluation design](knowledge-register.md#protected-evaluation-design) to the experiment and evaluation records. Test a contaminated-result scenario. |
+| F07 · Fixed evaluation data lacks a clear access and reuse decision | Child A defines [protected evaluation](../framework/verification-and-acceptance.md#protected-evaluation). The [F07 walkthrough](../framework/verification-and-acceptance.md#f07-reuse-of-a-protected-result) records how exposure during selection changes the claim and its confirmation requirement. |
 | F08 · CHANGELOG uses the former repository name | Verify canonical comparison and release targets, then repair destinations while retaining historical entries. Redirect behavior remains unverified. |
 | F09 · PR form has generic validation prompts | Removed the local override in favor of the [shared PR template](references.md#github-template-inheritance). Confirm actual prefill after publication. |
+
+The Child A walkthroughs assess the written decision paths. Independent human review and Owner acceptance are pending. They establish no runtime result, and Child B still verifies legacy coverage and references before retirement.
 
 ## Rights and retirement
 
