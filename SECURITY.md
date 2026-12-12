@@ -12,17 +12,13 @@ Please do not disclose sensitive data, credentials, personal information, exploi
 
 For a potentially sensitive concern:
 
-1. Open a private contact route with the maintainer, or use GitHub security advisories if enabled.
+1. Use **Report a vulnerability** in the repository’s security area if available. Otherwise use the private maintainer contact in the [account security policy](https://github.com/chathuranga-sudusinghe/.github/blob/dev/SECURITY.md). Send a sanitized summary and ask for a secure channel before sharing sensitive evidence.
 2. Describe the affected file or content and the potential impact.
 3. Include a minimal reproduction or example that does not expose sensitive information.
 4. Suggest a correction or mitigation when practical.
 5. Allow reasonable time for review before public discussion.
 
-The maintainer is:
-
-**Chathuranga Sudusinghe**
-
-This contact name is a placeholder until a dedicated private reporting channel is published.
+The account policy also covers urgent concerns such as credential exposure and unauthorized disclosure.
 
 ## In scope
 
